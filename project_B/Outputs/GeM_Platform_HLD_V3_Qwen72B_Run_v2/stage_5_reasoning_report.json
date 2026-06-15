@@ -1,0 +1,22 @@
+{
+  "candidates_scanned": 25,
+  "inferred_edges": 16,
+  "edges_summary": [
+    "Entity_6c45fc14 -> COMPLEMENTS -> Entity_d1eafaf5",
+    "Entity_11d20023 -> DEFINES -> Entity_eca41023",
+    "Entity_44b8ef7c -> COMPLEMENTS -> Entity_9d12d7eb",
+    "Entity_287f1314 -> INTERACTS_WITH -> Entity_6ebb0f88",
+    "Entity_c0c446b6 -> DECOUPLES -> Entity_14a5cf2d",
+    "Entity_67f75c91 -> INTERACTS_WITH -> Entity_6ebb0f88",
+    "Entity_6c45fc14 -> INTEGRATES_WITH -> Entity_1bc3d23b",
+    "Entity_283c7c06 -> INTERACTS_WITH -> Entity_6ebb0f88",
+    "Entity_506b520a -> IS_RELATED_TO -> Entity_f60c8360",
+    "Entity_9d12d7eb -> AUTHENTICATES -> Entity_a4fe9ce4",
+    "Entity_506b520a -> IS_RELATED_TO -> Entity_f60c8360",
+    "Entity_44b8ef7c -> INTEGRATES_WITH -> Entity_6c89c9a9",
+    "Entity_283c7c06 -> INTERACTS_WITH -> Entity_67f75c91",
+    "Entity_287f1314 -> INTERACTS_WITH -> Entity_67f75c91",
+    "Entity_4d4be22d -> INTEGRATES_WITH -> Entity_a4fe9ce4",
+    "Entity_283c7c06 -> INTERACTS_WITH -> Entity_287f1314"
+  ]
+}

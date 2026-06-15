@@ -1,0 +1,215 @@
+{
+  "page": 7,
+  "image": "page_007.png",
+  "result": [
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.1039,
+        "xmax": 0.3054950276243094,
+        "ymax": 0.1195
+      },
+      "text": "**Layer 1 – User Interface**",
+      "type": "Section-header",
+      "page_num": 7
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.1234,
+        "xmax": 0.8867337016574585,
+        "ymax": 0.1508
+      },
+      "text": "Entry points for end users via Chat, API, and Application interfaces. Technology: Azure Static Web Apps, Azure App Service, REST.",
+      "type": "Text",
+      "page_num": 7
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.1703,
+        "xmax": 0.37992817679558016,
+        "ymax": 0.1867
+      },
+      "text": "**Layer 2 – Agents & Orchestration**",
+      "type": "Section-header",
+      "page_num": 7
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.1898,
+        "xmax": 0.8145767955801105,
+        "ymax": 0.2039
+      },
+      "text": "Workflow creation leveraging platform tools, APIs, and AI services. Technology: n8n, Langfuse.",
+      "type": "Text",
+      "page_num": 7
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.2242,
+        "xmax": 0.2599701657458564,
+        "ymax": 0.2391
+      },
+      "text": "**Layer 3 – AI Layer**",
+      "type": "Section-header",
+      "page_num": 7
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.2414,
+        "xmax": 0.8967491712707182,
+        "ymax": 0.2711
+      },
+      "text": "LLM backbone (BD LLM Farm: GPT, Gemini, Claude etc.), Open Source LLMs and SLMs and AI services (Azure Translation). OpenAI-compatible endpoints with tool-calling support.",
+      "type": "Text",
+      "page_num": 7
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.2891,
+        "xmax": 0.22548508287292815,
+        "ymax": 0.3063
+      },
+      "text": "**Layer 4 – Tools**",
+      "type": "Section-header",
+      "page_num": 7
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.3086,
+        "xmax": 0.5767093922651934,
+        "ymax": 0.3234
+      },
+      "text": "MCP, Connectors (JIRA, Docupedia, SharePoint), Web Search.",
+      "type": "Text",
+      "page_num": 7
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.343,
+        "xmax": 0.2654331491712707,
+        "ymax": 0.3586
+      },
+      "text": "**Layer 5 – Data Store**",
+      "type": "Section-header",
+      "page_num": 7
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.3625,
+        "xmax": 0.8957248618784531,
+        "ymax": 0.3773
+      },
+      "text": "Persistence via Cosmos DB, Blob Storage, AI Search, PostgreSQL/pgvector, Redis. Details in Section 10.",
+      "type": "Text",
+      "page_num": 7
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.3969,
+        "xmax": 0.3010563535911602,
+        "ymax": 0.4125
+      },
+      "text": "**Layer 6 – Infrastructure**",
+      "type": "Section-header",
+      "page_num": 7
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.4148,
+        "xmax": 0.8379082872928177,
+        "ymax": 0.4297
+      },
+      "text": "AKS, Azure DevOps, IaC — container orchestration, CI/CD, backup & DR, autoscaling, monitoring.",
+      "type": "Text",
+      "page_num": 7
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.4492,
+        "xmax": 0.48668397790055246,
+        "ymax": 0.4656
+      },
+      "text": "**Cross-Cutting Pillar A – Security & Compliance**",
+      "type": "Section-header",
+      "page_num": 7
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.468,
+        "xmax": 0.771214364640884,
+        "ymax": 0.4828
+      },
+      "text": "Guardrails, IAM (SSO, RBAC, MFA), API Management (rate limiting, policies), Key Vault.",
+      "type": "Text",
+      "page_num": 7
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.5023,
+        "xmax": 0.48668397790055246,
+        "ymax": 0.518
+      },
+      "text": "**Cross-Cutting Pillar B – Monitoring & Analytics**",
+      "type": "Section-header",
+      "page_num": 7
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.5203,
+        "xmax": 0.7822541436464088,
+        "ymax": 0.5359
+      },
+      "text": "Usage monitoring, cost analytics, model governance, agent tracing (self-hosted Langfuse).",
+      "type": "Text",
+      "page_num": 7
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.5484,
+        "xmax": 0.43774475138121544,
+        "ymax": 0.5766
+      },
+      "text": "## 7 Architecture Design",
+      "type": "Section-header",
+      "page_num": 7
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.5789,
+        "xmax": 0.8533867403314916,
+        "ymax": 0.6094
+      },
+      "text": "This section decomposes the platform into its constituent subsystems and modules within the Azure deployment topology. (WIP)",
+      "type": "Text",
+      "page_num": 7
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.6117,
+        "xmax": 0.930096132596685,
+        "ymax": 0.8883
+      },
+      "text": "Figure: System Architecture Diagram\n\nThe diagram illustrates a multi-tiered, cloud-based system architecture hosted on Azure. The architecture is divided into logical layers and components, with explicit data flows and service interactions. Key elements are:\n\n1. User and Interface Layer:\n   - Authorized User: The initiator of requests.\n   - Frontend App: The user-facing interface that interacts with the API Gateway.\n\n2. API Management Layer:\n   - Azure API Management: Hosts the API Gateway, which acts as a central entry point.\n   - API Gateway: Routes requests to various backend services.\n\n3. Backend Service Layer (within Azure Virtual Network):\n   - Azure Virtual Network (VNet): Provides network isolation for services.\n   - Azure Kubernetes Service (AKS) / Azure App Service: Hosts microservices.\n   - User Service: Manages user-related metadata.\n   - Knowledge Base Service: Manages knowledge base metadata and file uploads.\n   - Data Ingestion Service: Processes chat history and generates embeddings.\n   - Chat/Query Service: Handles user queries and calls external LLMs.\n   - Monitoring Service: Queries logs for monitoring purposes.\n\n4. Data Storage Components:\n   - Azure Cosmos DB: Stores user and knowledge base metadata.\n   - Azure Blob Storage: Stores file uploads.\n   - Azure Database for PostgreSQL with pgvector: Stores embeddings and chat history.\n\n5. Logging & Monitoring Layer:\n   - Langfuse Logging Service: Aggregates logs from various services.\n   - Langfuse on Azure VM: Receives logs and stores data.\n   - Langfuse Postgres DB: Stores the logging data persistently.\n\n6. External Services:\n   - BD LLMFARM: An external Large Language Model (LLM) service called by the Chat/Query Service.\n\nData Flow:\n- User requests go through the Frontend App → API Gateway.\n- API Gateway routes to relevant services:\n  - User Service → Azure Cosmos DB.\n  - Knowledge Base Service → Azure Blob Storage and Azure PostgreSQL.\n  - Data Ingestion Service → Azure PostgreSQL (embeddings).\n  - Chat/Query Service → BD LLMFARM (LLM call) and Langfuse Logging Service.\n  - Monitoring Service → Langfuse Logging Service.\n- Langfuse Logging Service → Langfuse on Azure VM → Langfuse Postgres DB.\n\nThis architecture supports scalable, secure, and monitored services with integrated logging and external AI capabilities.",
+      "type": "Picture",
+      "page_num": 7
+    }
+  ]
+}

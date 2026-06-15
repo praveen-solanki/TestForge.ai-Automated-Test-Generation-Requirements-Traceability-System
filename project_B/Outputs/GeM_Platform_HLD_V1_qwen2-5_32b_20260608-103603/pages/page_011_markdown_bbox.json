@@ -1,0 +1,303 @@
+{
+  "page": 11,
+  "image": "page_011.png",
+  "result": [
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.1039,
+        "xmax": 0.38880552486187847,
+        "ymax": 0.1187
+      },
+      "text": "**UseCaseResponse (/api/usecases):**",
+      "type": "Section-header",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.1234,
+        "xmax": 0.7733767955801105,
+        "ymax": 0.1375
+      },
+      "text": "{ accessibleUseCases: [{ id, name, category }], lockedUseCases: [{ id, name, category }] }",
+      "type": "Text",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.157,
+        "xmax": 0.2933171270718232,
+        "ymax": 0.1719
+      },
+      "text": "**Session Object (Redis):**",
+      "type": "Section-header",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.1766,
+        "xmax": 0.5044386740331491,
+        "ymax": 0.1898
+      },
+      "text": "session:{sessionId} → { tokenRef, accessibleIds[], ttl }",
+      "type": "Text",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.2102,
+        "xmax": 0.28774033149171274,
+        "ymax": 0.225
+      },
+      "text": "**Catalog Cache (Redis):**",
+      "type": "Section-header",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.2289,
+        "xmax": 0.5611171270718232,
+        "ymax": 0.243
+      },
+      "text": "catalog:{userId} → { accessible: [...], locked: [...] } (TTL: 600s)",
+      "type": "Text",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.2641,
+        "xmax": 0.30663314917127077,
+        "ymax": 0.2781
+      },
+      "text": "**ChatCompletionRequest:**",
+      "type": "Section-header",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.2828,
+        "xmax": 0.48998453038674034,
+        "ymax": 0.2953
+      },
+      "text": "{ model, messages: [{ role, content }], stream: bool }",
+      "type": "Text",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.3172,
+        "xmax": 0.3199491712707182,
+        "ymax": 0.3312
+      },
+      "text": "**ChatCompletionResponse:**",
+      "type": "Section-header",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.3359,
+        "xmax": 0.646703867403315,
+        "ymax": 0.3492
+      },
+      "text": "{ id, object, choices: [{ index, message: { role, content }, finish\\_reason }] }",
+      "type": "Text",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.3703,
+        "xmax": 0.31323425414364636,
+        "ymax": 0.3836
+      },
+      "text": "**BatchTranslationRequest:**",
+      "type": "Section-header",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.3883,
+        "xmax": 0.6033414364640883,
+        "ymax": 0.4023
+      },
+      "text": "{ inputs: [{ source: { sourceUrl }, targets: [{ targetUrl, language }] }] }",
+      "type": "Text",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.4203,
+        "xmax": 0.4211281767955802,
+        "ymax": 0.4422
+      },
+      "text": "## 11Design Alternatives",
+      "type": "Section-header",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.4469,
+        "xmax": 0.481107182320442,
+        "ymax": 0.4617
+      },
+      "text": "**Decision 1 — Role format (decided 23/02/2026):**",
+      "type": "Section-header",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.4828,
+        "xmax": 0.8789944751381215,
+        "ymax": 0.5234
+      },
+      "text": "Option A - Use-case-specific AD roles (SELECTED): Avoids additional mapping tables; roles like SmartTranslate\\_User assigned directly in Azure AD. Trade-off: role management grows linearly with use cases and environments; token size increases.",
+      "type": "Text",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.5281,
+        "xmax": 0.8768320441988949,
+        "ymax": 0.5547
+      },
+      "text": "Option B - Generic user/admin roles with DB mapping: Simpler role maintenance but requires a user-to- usecase mapping table and manual updates that scale poorly.",
+      "type": "Text",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.5773,
+        "xmax": 0.4589138121546961,
+        "ymax": 0.5906
+      },
+      "text": "**Decision 2 — Vulnerability scanning tooling:**",
+      "type": "Section-header",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.5953,
+        "xmax": 0.9090408839779006,
+        "ymax": 0.6219
+      },
+      "text": "Grype / Snyk selected over Trivy. Rationale: Trivy has had its own published CVEs (CVE-2022-23648, CVE- 2023-1767). To be validated with Security Team.",
+      "type": "Text",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.643,
+        "xmax": 0.4577756906077348,
+        "ymax": 0.6578
+      },
+      "text": "**Decision 3 — Python package management:**",
+      "type": "Section-header",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.6617,
+        "xmax": 0.8756939226519337,
+        "ymax": 0.6875
+      },
+      "text": "uv (Astral) selected over pip/pip-tools/poetry. Rationale: deterministic locking, 10-100\\(\\times\\) faster resolution, unified workflow, auditable lock file.",
+      "type": "Text",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.7102,
+        "xmax": 0.3621734806629834,
+        "ymax": 0.7242
+      },
+      "text": "**Decision 4 — LLM observability:**",
+      "type": "Section-header",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.7281,
+        "xmax": 0.9190563535911602,
+        "ymax": 0.7688
+      },
+      "text": "Self-hosted Langfuse on Azure VM selected over vendor SaaS alternatives. Rationale: data residency control, no external data egress, customizable dashboards. Power BI under evaluation for business-user reporting layer.",
+      "type": "Text",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.7906,
+        "xmax": 0.9011878453038674,
+        "ymax": 0.8047
+      },
+      "text": "Note: All significant decisions are documented as ADRs in docs/adr/ per the governance model (Section 3).",
+      "type": "Text",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.8219,
+        "xmax": 0.3977966850828729,
+        "ymax": 0.8445
+      },
+      "text": "## 12Design Feasibility",
+      "type": "Section-header",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.8508,
+        "xmax": 0.6644585635359116,
+        "ymax": 0.8648
+      },
+      "text": "Feasibility has been validated through prototyping and incremental delivery:",
+      "type": "Text",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.8867,
+        "xmax": 0.2765867403314917,
+        "ymax": 0.8992
+      },
+      "text": "**Prototypes delivered:**",
+      "type": "Section-header",
+      "page_num": 11
+    },
+    {
+      "bbox": {
+        "xmin": 0.14547513812154697,
+        "ymin": 0.9047,
+        "xmax": 0.7456066298342542,
+        "ymax": 0.9172
+      },
+      "text": "• Streamlit chat app with SSO login and model selection (GPT-4o, GPT-4o-mini)",
+      "type": "List-item",
+      "page_num": 11
+    }
+  ]
+}

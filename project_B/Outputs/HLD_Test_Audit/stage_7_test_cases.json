@@ -1,0 +1,2505 @@
+[
+  {
+    "TC ID": "TC_8A811F",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify that the document preamble on page 1 contains a mention of 'ai_services'",
+    "Pre-conditions": "Document version containing the relevant content is available in digital format.",
+    "Test Steps": [
+      "Open the digital document and navigate to page 1.",
+      "Search for the term 'ai_services' within the text on page 1.",
+      "Verify that the search results include a mention of 'ai_services'."
+    ],
+    "Expected Result": "The search yields at least one instance where the term 'ai_services' is mentioned in the document preamble of page 1.",
+    "Test Data": "'ai_services'",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_B70B71",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify if the document preamble mentions the high-level design document",
+    "Pre-conditions": "The document Chunk (pg 1) is available and accessible.",
+    "Test Steps": [
+      "Open the document Chunk (pg 1).",
+      "Search for the term 'high-level_design_document'.",
+      "Verify if the term is mentioned."
+    ],
+    "Expected Result": "The term 'high-level_design_document' should be found in the document preamble, specifically within the general section.",
+    "Test Data": "Document Chunk (pg 1)",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_1A2381",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify if the document preamble mentions 'rag-based_use_cases' on page 1.",
+    "Pre-conditions": "Ensure that the document is available and accessible for review, with page 1 clearly visible.",
+    "Test Steps": [
+      "Open the document and navigate to page 1.",
+      "Search for the term 'rag-based_use_cases'.",
+      "Verify if the term appears on page 1."
+    ],
+    "Expected Result": "The term 'rag-based_use_cases' is mentioned or referenced on page 1 of the document preamble.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_155300",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify that the document preamble on page 1 mentions the entity 'azure_paas_services'.",
+    "Pre-conditions": "Document containing at least one page, specifically page 1, must be available for review.",
+    "Test Steps": [
+      "Open the document and navigate to page 1.",
+      "Search for the phrase 'azure_paas_services' in the text of page 1.",
+      "Verify if the term 'azure_paas_services' is mentioned on page 1."
+    ],
+    "Expected Result": "The entity 'azure_paas_services' should be mentioned at least once on page 1 of the document.",
+    "Test Data": "Document containing the phrase 'azure_paas_services' on its first page.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_BA097F",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify that the document preamble mentions the entity 'postgresql_pgvector'.",
+    "Pre-conditions": "The document containing page 1 is accessible and available for review.",
+    "Test Steps": [
+      "Open the document and navigate to page 1.",
+      "Search for the phrase 'postgresql_pgvector' in the text of page 1.",
+      "Verify that the entity 'postgresql_pgvector' is mentioned on page 1."
+    ],
+    "Expected Result": "The entity 'postgresql_pgvector' is found within the text of page 1 and clearly stated or referenced.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_5D2090",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify if the document preamble mentions the subsystem_decomposition entity",
+    "Pre-conditions": "Ensure that the document containing pg 1 is accessible and contains the relevant information.",
+    "Test Steps": [
+      "Open the document and navigate to page 1 (pg 1)",
+      "Search for the phrase 'subsystem_decomposition'",
+      "Verify if the phrase is mentioned"
+    ],
+    "Expected Result": "The search returns at least one instance of the phrase 'subsystem_decomposition' on pg 1.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_135D8D",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify if the document preamble mentions 'microservices_architecture'",
+    "Pre-conditions": "Document 'Chunk (pg 1)' is available for review.",
+    "Test Steps": [
+      "Open Document 'Chunk (pg 1)'",
+      "Search for the phrase 'microservices_architecture'"
+    ],
+    "Expected Result": "The document should contain the phrase 'microservices_architecture' or a reference to microservices architecture in its general context.",
+    "Test Data": "Document content: Chunk (pg 1)",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_3A6A15",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify the presence of 'gem_platform' in the document preamble",
+    "Pre-conditions": "Document 'Chunk (pg 1)' should be available and accessible.",
+    "Test Steps": [
+      "Open the document 'Chunk (pg 1).'",
+      "Search for the entity 'gem_platform'."
+    ],
+    "Expected Result": "'gem_platform' is mentioned in the document preamble.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_990733",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify if the document preamble on page 1 contains a mention of 'bosch'.",
+    "Pre-conditions": "Ensure that the document with the specified content exists and is accessible.",
+    "Test Steps": [
+      "Locate page 1 of the document.",
+      "Search for the term 'bosch' within the text on page 1."
+    ],
+    "Expected Result": "The term 'bosch' should be found at least once in the text of page 1, confirming its mention according to the claim.",
+    "Test Data": "Document content with pages including possible mentions of 'bosch'.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_AAB6C2",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify that the document preamble mentions the term 'architecture' on page 1.",
+    "Pre-conditions": "The document is available and accessible for review. Page 1 of the document contains text that can be read and searched.",
+    "Test Steps": [
+      "Open the document and navigate to page 1.",
+      "Perform a search or use the find function to look for the term 'architecture'.",
+      "Verify if the term 'architecture' appears in any part of the text on page 1."
+    ],
+    "Expected Result": "The term 'architecture' is found at least once on page 1 of the document.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_48B4EC",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify that the document preamble mentions the entity 'generative_ai_applications'.",
+    "Pre-conditions": "Access to the document containing chunk (pg 1) and a search function capable of identifying text content.",
+    "Test Steps": [
+      "Search for the term 'generative_ai_applications' in chunk (pg 1).",
+      "Verify that the entity is mentioned at least once in the chunk."
+    ],
+    "Expected Result": "The document preamble, specifically in chunk (pg 1), contains a reference to the entity 'generative_ai_applications'.",
+    "Test Data": "Chunk (pg 1) of the document, which includes the text content of this page.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_29753E",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify that the document preamble mentions the entity 'agent_tracing_self_hosted_langfuse'.",
+    "Pre-conditions": "The document containing page 1 should be accessible and contain the preamble section.",
+    "Test Steps": [
+      "Open the document and navigate to page 1.",
+      "Search for the phrase 'agent_tracing_self_hosted_langfuse' within the text of the preamble on page 1.",
+      "Verify that the entity is mentioned."
+    ],
+    "Expected Result": "The phrase 'agent_tracing_self_hosted_langfuse' should be found in the text of the document's preamble on page 1, indicating its mention.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_5C6D08",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify that the document preamble mentions the entity 'data_design' on page 1.",
+    "Pre-conditions": "The document is accessible and contains at least one page, specifically page 1.",
+    "Test Steps": [
+      "Open the document and navigate to page 1.",
+      "Search for the phrase 'data_design'.",
+      "Verify that the phrase appears in the text on page 1."
+    ],
+    "Expected Result": "The phrase 'data_design' is found on page 1 of the document.",
+    "Test Data": "Document content, specifically page 1",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_0F8E00",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify that the document preamble mentions 'interface_contracts' in Chunk (pg 1).",
+    "Pre-conditions": "The document being tested is available and contains at least one chunk on page 1.",
+    "Test Steps": [
+      "Open the document and navigate to Chunk (pg 1).",
+      "Search for the term 'interface_contracts'.",
+      "Check if the term appears in the text."
+    ],
+    "Expected Result": "The term 'interface_contracts' is mentioned within Chunk (pg 1) of the document.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_450968",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify that the document preamble mentions the entity 'agent_workflow_creation_tools'.",
+    "Pre-conditions": "The document containing page 1 (Chunk) should be accessible and ready for inspection.",
+    "Test Steps": [
+      "Open the document and navigate to page 1 (Chunk).",
+      "Search for the phrase 'agent_workflow_creation_tools' within the text on page 1.",
+      "Verify that the entity is mentioned in the document preamble."
+    ],
+    "Expected Result": "The search should yield at least one instance of the phrase 'agent_workflow_creation_tools', indicating its presence in the document preamble's general section.",
+    "Test Data": "Document containing page 1 (Chunk) with text including 'agent_workflow_creation_tools'.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_604253",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify that the document preamble mentions the entity 'verification_strategy'.",
+    "Pre-conditions": "The document 'Chunk (pg 1)' is available and accessible.",
+    "Test Steps": [
+      "Open the document 'Chunk (pg 1).'",
+      "Search for the phrase 'verification_strategy' within the text."
+    ],
+    "Expected Result": "The search yields at least one mention of the phrase 'verification_strategy' in the document preamble, indicating that it is referenced.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_C6313E",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify that the document preamble mentions the entity 'gem_detailed_requirements.docx'.",
+    "Pre-conditions": "Ensure that 'gem_detailed_requirements.docx' is available and referenced in Chunk (pg 1) of the Document Preamble.",
+    "Test Steps": [
+      "Locate Chunk (pg 1) within the Document Preamble module.",
+      "Search for the specific mention of 'gem_detailed_requirements.docx'.",
+      "Confirm that the entity is mentioned as expected."
+    ],
+    "Expected Result": "The document preamble in Chunk (pg 1) contains a clear and accurate reference to 'gem_detailed_requirements.docx' within the relevant context.",
+    "Test Data": "'gem_detailed_requirements.docx'",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_323DD8",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify if the document Chunk (pg 1) mentions the entity 'react_single_page_application'",
+    "Pre-conditions": "",
+    "Test Steps": [
+      "Read through the content of Chunk (pg 1)",
+      "Search for the phrase 'react_single_page_application'"
+    ],
+    "Expected Result": "The phrase 'react_single_page_application' is found in Chunk (pg 1)",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_DA40E5",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify that the document Chunk (pg 1) mentions the entity 'sso_authentication'",
+    "Pre-conditions": "Ensure that you have access to the document Chunk (pg 1).",
+    "Test Steps": [
+      "Open the document Chunk (pg 1)",
+      "Search for the term 'sso_authentication'"
+    ],
+    "Expected Result": "The document Chunk (pg 1) should contain a mention of the entity 'sso_authentication'.",
+    "Test Data": "N/A",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_B092F9",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify that the document Chunk (pg 1) mentions the entity 'dynamic_tile_rendering'",
+    "Pre-conditions": "Access to the document 'Chunk (pg 1)' is available.",
+    "Test Steps": [
+      "Open and locate page 1 of the document 'Chunk'.",
+      "Search for the phrase 'dynamic_tile_rendering' within the text on page 1."
+    ],
+    "Expected Result": "The entity 'dynamic_tile_rendering' is mentioned in at least one location on page 1 of the document.",
+    "Test Data": "None",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_4F8FFD",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify that the claim 'Chunk (pg 1) MENTIONS Entity 'n8n_workflow_automation'' is accurate.",
+    "Pre-conditions": "",
+    "Test Steps": [
+      "Locate Chunk (pg 1)",
+      "Search for the entity 'n8n_workflow_automation'"
+    ],
+    "Expected Result": "The entity 'n8n_workflow_automation' is mentioned on Chunk (pg 1).",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_19E23F",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify that the chunk on page 1 mentions the entity 'agent_tracing_self_hosted_langfuse' within the specified design scope.",
+    "Pre-conditions": "The document containing Module 2 Design Scope and Sub-Module In-scope must be available for review.",
+    "Test Steps": [
+      "Open the document containing Module 2 Design Scope and Sub-Module In-scope.",
+      "Locate page 1 of the document.",
+      "Search for the entity 'agent_tracing_self_hosted_langfuse'."
+    ],
+    "Expected Result": "The entity 'agent_tracing_self_hosted_langfuse' is mentioned on page 1 within the specified design scope.",
+    "Test Data": "N/A",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_9E4EB1",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify if the document Chunk (pg 1) contains the mention of 'open_source_llms_slms'",
+    "Pre-conditions": "",
+    "Test Steps": [
+      "Retrieve and read the content of Chunk (pg 1).",
+      "Search for the phrase 'open_source_llms_slms' within the text.",
+      "Confirm if the term is mentioned."
+    ],
+    "Expected Result": "The term 'open_source_llms_slms' should be present in the document Chunk (pg 1).",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_4DD231",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify if 'azure_document_translation' is mentioned in Chunk (pg 1)",
+    "Pre-conditions": "Ensure that the document containing Chunk (pg 1) is accessible and available for review.",
+    "Test Steps": [
+      "Open the document and locate Chunk (pg 1).",
+      "Search for the phrase 'azure_document_translation' within the text of Chunk (pg 1).",
+      "Confirm if the phrase is present or not."
+    ],
+    "Expected Result": "If 'azure_document_translation' is mentioned, it should be found in Chunk (pg 1) with its exact wording. If not, no mention of the term should be identified.",
+    "Test Data": "N/A",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_ED79B4",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify if 'microservices_communication_protocol_mcp' is mentioned in Chunk (pg 1) of Module: 2 Design Scope, Sub-Module: In-scope",
+    "Pre-conditions": "Ensure that the document for Module: 2 Design Scope, Sub-Module: In-scope is available and includes Chunk (pg 1).",
+    "Test Steps": [
+      "Open the document for Module: 2 Design Scope.",
+      "Locate Sub-Module: In-scope within the document.",
+      "Search for 'microservices_communication_protocol_mcp' in Chunk (pg 1) of Sub-Module: In-scope."
+    ],
+    "Expected Result": "'microservices_communication_protocol_mcp' is mentioned at least once in Chunk (pg 1) under Sub-Module: In-scope.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_BB4C26",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify the presence of 'jira_integration' in Chunk (pg 1) for Module: 2 Design Scope, Sub-Module: In-scope",
+    "Pre-conditions": "Access to the document containing Module: 2 Design Scope with its sub-modules and chunk pg 1.",
+    "Test Steps": [
+      "Locate Chunk (pg 1) in the document under Module: 2 Design Scope, Sub-Module: In-scope.",
+      "Search for the text 'jira_integration' within the content of Chunk (pg 1).",
+      "Confirm that 'jira_integration' is mentioned."
+    ],
+    "Expected Result": "'jira_integration' is present in the content of Chunk (pg 1) under Module: 2 Design Scope, Sub-Module: In-scope.",
+    "Test Data": "'jira_integration'",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_7CDBAE",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify if 'docupedia_integration' is mentioned in Chunk (pg 1) of the design document for Module 2, Sub-Module In-scope.",
+    "Pre-conditions": "The design document for Module 2, Sub-Module In-scope must be available and accessible.",
+    "Test Steps": [
+      "Open the design document for Module 2, Sub-Module In-scope.",
+      "Locate Chunk (pg 1) of the document.",
+      "Search for the entity 'docupedia_integration' within the text."
+    ],
+    "Expected Result": "The entity 'docupedia_integration' is mentioned in Chunk (pg 1) of the design document for Module 2, Sub-Module In-scope.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_3CA986",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify that the document mentions 'sharepoint_integration'",
+    "Pre-conditions": "The document named 'Chunk (pg 1)' is available for inspection.",
+    "Test Steps": [
+      "Open the document 'Chunk (pg 1)'",
+      "Search for the term 'sharepoint_integration'",
+      "Confirm if the term appears in the document"
+    ],
+    "Expected Result": "The term 'sharepoint_integration' is found and mentioned in the document.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_F69BD9",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify that the document Chunk (pg 1) mentions the entity 'ai_web_search'",
+    "Pre-conditions": "The document Chunk (pg 1) is available and contains text content.",
+    "Test Steps": [
+      "Search for the phrase 'ai_web_search' within the text of Chunk (pg 1).",
+      "Verify that the phrase appears at least once in the document."
+    ],
+    "Expected Result": "The phrase 'ai_web_search' is found at least once in the text of Chunk (pg 1).",
+    "Test Data": "Document Chunk (pg 1) containing textual content.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_CB71B1",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify if 'azure_cosmos_db' is mentioned in Chunk (pg 1)",
+    "Pre-conditions": "",
+    "Test Steps": [
+      "Locate and open Chunk (pg 1).",
+      "Search for the text 'azure_cosmos_db'."
+    ],
+    "Expected Result": "'azure_cosmos_db' is mentioned on Chunk (pg 1).",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_A7372C",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify if 'azure_blob_storage' is mentioned in Chunk (pg 1) of the Design Scope document for Module 2.",
+    "Pre-conditions": "The Design Scope document, specifically Module 2 Sub-Module In-scope section, must be accessible and contain text that can be searched or read.",
+    "Test Steps": [
+      "Open the Design Scope document.",
+      "Locate Chunk (pg 1) of the Module 2 Sub-Module In-scope section.",
+      "Search for the term 'azure_blob_storage' within the content."
+    ],
+    "Expected Result": "The term 'azure_blob_storage' is mentioned in Chunk (pg 1) of the Design Scope document under Module 2 Sub-Module In-scope section.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_A30266",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify that the chunk on page 1 mentions the entity 'ai_search_engine'",
+    "Pre-conditions": "The document containing the chunk on page 1 is accessible and searchable.",
+    "Test Steps": [
+      "Search for the phrase 'ai_search_engine' within the text of the chunk on page 1.",
+      "Verify that the search results contain at least one instance of the entity 'ai_search_engine'.",
+      "If no instances are found, check for variations such as 'AI search engine', 'artificial intelligence search engine', etc."
+    ],
+    "Expected Result": "At least one mention of the entity 'ai_search_engine' is found in the chunk on page 1.",
+    "Test Data": "Document text containing the chunk from page 1.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_CFF98C",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify that the document Chunk (pg 1) mentions the entity 'postgresql_pgvector'.",
+    "Pre-conditions": "Ensure that the document Chunk (pg 1) is available for review.",
+    "Test Steps": [
+      "Locate the first page of the document named 'Chunk'.",
+      "Search for the term 'postgresql_pgvector' within the text on page 1.",
+      "Verify if the term 'postgresql_pgvector' appears as expected."
+    ],
+    "Expected Result": "The term 'postgresql_pgvector' is mentioned on page 1 of Chunk (pg 1).",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_AB5908",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify that the document Chunk (pg 1) mentions the entity 'in_memory_data_store_redis'.",
+    "Pre-conditions": "Ensure that you have access to the document Chunk on page 1.",
+    "Test Steps": [
+      "Open the document Chunk and navigate to page 1.",
+      "Search for the exact phrase 'in_memory_data_store_redis' within the text.",
+      "Verify if the entity is mentioned."
+    ],
+    "Expected Result": "The entity 'in_memory_data_store_redis' should be found in the document Chunk on page 1, as claimed.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_6B8402",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify the presence of 'kubernetes_service_aks' in Chunk (pg 1) of the module documentation.",
+    "Pre-conditions": "The module documentation is available and accessible. The term 'kubernetes_service_aks' is expected to be mentioned on page 1.",
+    "Test Steps": [
+      "Open the module documentation and navigate to page 1.",
+      "Search for the term 'kubernetes_service_aks'.",
+      "Verify if the term is present in the content of page 1."
+    ],
+    "Expected Result": "The term 'kubernetes_service_aks' is found on page 1 of the module documentation.",
+    "Test Data": "Chunk (pg 1) from the module documentation where the search for 'kubernetes_service_aks' will be performed.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_FB0217",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify if the document Chunk (pg 1) mentions the entity 'azure_devops_pipeline' within the Design Scope - In-scope sub-module.",
+    "Pre-conditions": "Document Chunk (pg 1) is available and contains the relevant information about the Design Scope - In-scope sub-module.",
+    "Test Steps": [
+      "Locate the section for the Design Scope - In-scope sub-module within the document Chunk (pg 1).",
+      "Search for any mentions of 'azure_devops_pipeline' in that specific section."
+    ],
+    "Expected Result": "The entity 'azure_devops_pipeline' is mentioned in the Design Scope - In-scope sub-module.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_22A892",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify that the claim 'Chunk (pg 1) MENTIONS Entity 'infrastructure_as_code_iac'' is accurate in the specified module and sub-module.",
+    "Pre-conditions": "The document containing Chunk (pg 1) must be available for review.",
+    "Test Steps": [
+      "Locate Page 1 of the document referred to as 'Chunk'.",
+      "Search for the term 'infrastructure_as_code_iac' on the page.",
+      "Confirm whether the term is mentioned in the context of the specified module and sub-module."
+    ],
+    "Expected Result": "The term 'infrastructure_as_code_iac' should be found on Page 1, specifically within the scope of Module: 2 Design Scope and Sub-Module: In-scope.",
+    "Test Data": "Document containing Chunk (pg 1), Search terms: infrastructure_as_code_iac, Modules: 2 Design Scope, Sub-Module: In-scope.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_82A92C",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify that the document Chunk (pg 1) mentions the entity 'security_and_compliance'",
+    "Pre-conditions": "Document Chunk (pg 1) must be accessible and in a readable format.",
+    "Test Steps": [
+      "Search for the term 'security_and_compliance' within the first page of the document.",
+      "Verify that the term is present on the first page.",
+      "Note the location or context where the term appears."
+    ],
+    "Expected Result": "The term 'security_and_compliance' is mentioned at least once on the first page of the document, with its specific location noted.",
+    "Test Data": "Document Chunk (pg 1)",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_B83004",
+    "Module": "2 Design Scope",
+    "Sub-Module": "**In-scope:**",
+    "Test Scenario": "Verify that the document Chunk (pg 1) mentions the entity 'monitoring_and_analytics' as in-scope for In-scope: **In-scope** module.",
+    "Pre-conditions": "Document Chunk (pg 1) is available and contains the relevant text.",
+    "Test Steps": [
+      "Search for the phrase 'monitoring_and_analytics' within the document Chunk (pg 1).",
+      "Verify that the term appears under the section labeled 'In-scope:'."
+    ],
+    "Expected Result": "The term 'monitoring_and_analytics' is found and clearly mentioned under the 'In-scope:' section.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_B7F089",
+    "Module": "3 Design Methodology",
+    "Sub-Module": "**Development process:**",
+    "Test Scenario": "Verify that the document chunk on page 1 contains the mentioned entity 'ge_m_platform'.",
+    "Pre-conditions": "The document containing the development process description for Module 3, Sub-Module: Development process, must be available.",
+    "Test Steps": [
+      "Open the document and navigate to page 1 of the specified module.",
+      "Search for the phrase 'ge_m_platform' within the text on page 1.",
+      "Verify that the entity 'ge_m_platform' is mentioned in the chunk."
+    ],
+    "Expected Result": "The entity 'ge_m_platform' is found and clearly mentioned in the document chunk of page 1, Module: 3 Design Methodology, Sub-Module: Development process.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_A83247",
+    "Module": "3 Design Methodology",
+    "Sub-Module": "**Development process:**",
+    "Test Scenario": "Verify that the 'microservices_architecture_pattern' is mentioned in Chunk (pg 1) of Module: 3 Design Methodology, Sub-Module: Development process.",
+    "Pre-conditions": "The document containing Chunk (pg 1) of Module: 3 Design Methodology, Sub-Module: Development process must be accessible and readable.",
+    "Test Steps": [
+      "Open the document and navigate to Chunk (pg 1) of Module: 3 Design Methodology, Sub-Module: Development process.",
+      "Search for the exact phrase 'microservices_architecture_pattern' within the text.",
+      "Verify that the phrase is present in the specified chunk."
+    ],
+    "Expected Result": "The phrase 'microservices_architecture_pattern' is found and mentioned in Chunk (pg 1) of Module: 3 Design Methodology, Sub-Module: Development process.",
+    "Test Data": "Chunk (pg 1) of Module: 3 Design Methodology, Sub-Module: Development process",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_C2BEB8",
+    "Module": "3 Design Methodology",
+    "Sub-Module": "**Development process:**",
+    "Test Scenario": "Verify that the claim 'Chunk (pg 1) MENTIONS Entity 'security_and_compliance_guardrails'' is accurate within the specified module and sub-module.",
+    "Pre-conditions": "Access to the document containing Chunk (pg 1), which covers Module: 3 Design Methodology, Sub-Module: Development process.",
+    "Test Steps": [
+      "Open the document and locate Chunk (pg 1).",
+      "Search for the phrase 'security_and_compliance_guardrails'.",
+      "Verify if the term is mentioned in the context of the specified module and sub-module."
+    ],
+    "Expected Result": "The term 'security_and_compliance_guardrails' is found in Chunk (pg 1) within the context of Module: 3 Design Methodology, Sub-Module: Development process.",
+    "Test Data": "Document containing Chunk (pg 1), which covers Module: 3 Design Methodology, Sub-Module: Development process.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_445A90",
+    "Module": "3 Design Methodology",
+    "Sub-Module": "**Development process:**",
+    "Test Scenario": "Verify that the phrase 'agile_scrum_sprints' is correctly mentioned in Chunk (pg 1) of Module: 3 Design Methodology, Sub-Module: Development process.",
+    "Pre-conditions": "Access to the document containing Module: 3 Design Methodology and its sub-modules, specifically Chunk (pg 1).",
+    "Test Steps": [
+      "Locate Chunk (pg 1) in Module: 3 Design Methodology.",
+      "Search for the phrase 'agile_scrum_sprints' within the chunk.",
+      "Confirm that the phrase is present and contextually relevant."
+    ],
+    "Expected Result": "The phrase 'agile_scrum_sprints' is found in Chunk (pg 1) of Module: 3 Design Methodology, Sub-Module: Development process, and it is correctly mentioned in relation to agile development methodologies.",
+    "Test Data": "Document content of Module: 3 Design Methodology, specifically focusing on the first page.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_D434DD",
+    "Module": "3 Design Methodology",
+    "Sub-Module": "**Development process:**",
+    "Test Scenario": "Verify that the document Chunk (pg 1) contains a mention of the entity 'branching_strategies_wip_convention' within the module on Development process.",
+    "Pre-conditions": "The document Chunk (pg 1) and the section on Development process must be accessible and readable.",
+    "Test Steps": [
+      "Search for the phrase 'branching_strategies_wip_convention' in the text of Chunk (pg 1).",
+      "Check if the term is mentioned within the context of the module titled **Development process:\u201d."
+    ],
+    "Expected Result": "The document should contain a mention of the entity 'branching_strategies_wip_convention' within the specified sub-module on Development process.",
+    "Test Data": "Chunk (pg 1) content and the exact phrase 'branching_strategies_wip_convention'.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_E07DAA",
+    "Module": "3 Design Methodology",
+    "Sub-Module": "**Development process:**",
+    "Test Scenario": "Verify that the claim 'Chunk (pg 1) MENTIONS Entity 'security_and_compliance'' is accurately reflected in the document.",
+    "Pre-conditions": "The document for Module: 3 Design Methodology, Sub-Module: Development process must be accessible and contain page numbers.",
+    "Test Steps": [
+      "Locate Chunk on page 1 of the document.",
+      "Search for the entity 'security_and_compliance' within the content of Chunk.",
+      "Verify if the entity is mentioned."
+    ],
+    "Expected Result": "The entity 'security_and_compliance' is found in the text of Chunk on page 1.",
+    "Test Data": "Chunk (pg 1)",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_A3637D",
+    "Module": "3 Design Methodology",
+    "Sub-Module": "**Development process:**",
+    "Test Scenario": "Verify that the document mentions 'devsecops_practices' in Module 3, Sub-Module: Development process.",
+    "Pre-conditions": "The document containing Chunk (pg 1) and all necessary content related to Module 3 - Design Methodology is accessible.",
+    "Test Steps": [
+      "Search for the term 'devsecops_practices' within the specified sub-module: Development process of Module 3, Design Methodology.",
+      "Verify that the term appears at least once in the document.",
+      "Record the page number or location where the term is mentioned."
+    ],
+    "Expected Result": "The term 'devsecops_practices' is found and mentioned within the specified sub-module: Development process of Module 3, Design Methodology.",
+    "Test Data": "Chunk (pg 1) of the document related to Module 3 - Design Methodology.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_284D5D",
+    "Module": "3 Design Methodology",
+    "Sub-Module": "**Development process:**",
+    "Test Scenario": "Verify if the document Chunk (pg 1) contains the mention of 'ci_cd_automation' in the context of Module: 3 Design Methodology, Sub-Module: Development process.",
+    "Pre-conditions": "Document Chunk (pg 1) is available and accessible.",
+    "Test Steps": [
+      "Search for the term 'ci_cd_automation' within the text content of Chunk (pg 1).",
+      "Check if the term appears in the context of Module: 3 Design Methodology, Sub-Module: Development process.",
+      "Record the presence or absence of the term and its context."
+    ],
+    "Expected Result": "The term 'ci_cd_automation' is mentioned within the context of Module: 3 Design Methodology, Sub-Module: Development process.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_F5645B",
+    "Module": "3 Design Methodology",
+    "Sub-Module": "**Development process:**",
+    "Test Scenario": "Verify if the term 'infrastructure_as_code_iac' is mentioned in Chunk (pg 1) of the Module: 3 Design Methodology, Sub-Module: Development process.",
+    "Pre-conditions": "Access to the document containing the specified chunk and sub-module content.",
+    "Test Steps": [
+      "Locate Chunk (pg 1) within Module: 3 Design Methodology, Sub-Module: Development process.",
+      "Search for the term 'infrastructure_as_code_iac' in the located text.",
+      "Document the presence or absence of the term."
+    ],
+    "Expected Result": "The term 'infrastructure_as_code_iac' is either present or absent as claimed in Chunk (pg 1). If present, it should be mentioned at least once. If absent, there will be no reference to this term.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_E5F0BA",
+    "Module": "3 Design Methodology",
+    "Sub-Module": "**Development process:**",
+    "Test Scenario": "Verify if the claim 'Chunk (pg 1) MENTIONS Entity 'iam_sso_rbac_mfa'' is accurate in the given module and sub-module.",
+    "Pre-conditions": "The document for Module: 3 Design Methodology, Sub-Module: Development process must be available and accessible.",
+    "Test Steps": [
+      "Open the document for Module: 3 Design Methodology.",
+      "Search for 'Chunk (pg 1)' within the document.",
+      "Check if the entity 'iam_sso_rbac_mfa' is mentioned in Chunk (pg 1)."
+    ],
+    "Expected Result": "'iam_sso_rbac_mfa' is found and mentioned in Chunk (pg 1) of the Development process section of Module: 3 Design Methodology.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_F3EEEB",
+    "Module": "3 Design Methodology",
+    "Sub-Module": "**Development process:**",
+    "Test Scenario": "Verify that the claim 'Chunk (pg 1) MENTIONS Entity 'monitoring_and_analytics'' is accurately reflected in the document.",
+    "Pre-conditions": "Document containing Module: 3 Design Methodology, Sub-Module: Development process, and Chapter Chunk (pg 1).",
+    "Test Steps": [
+      "Search for the phrase 'monitoring_and_analytics' within the text of Chunk (pg 1) in the specified document.",
+      "Verify that the term is present and correctly mentioned.",
+      "Document the location or sentence where the term appears."
+    ],
+    "Expected Result": "The term 'monitoring_and_analytics' is found in Chunk (pg 1) and is accurately referenced within the context of the Development process sub-module.",
+    "Test Data": "The document containing Module: 3 Design Methodology, Sub-Module: Development process, and specifically Chunk (pg 1).",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_B95D97",
+    "Module": "3 Design Methodology",
+    "Sub-Module": "**Development process:**",
+    "Test Scenario": "Verify that the term 'deployment_strategies_environment_parity' is mentioned in Chunk (pg 1) of the module 3 Design Methodology, sub-module: Development process.",
+    "Pre-conditions": "The document containing Chunk (pg 1) of Module 3 Design Methodology must be accessible and contain the specified sub-module.",
+    "Test Steps": [
+      "Open the document and navigate to Chunk (pg 1) of Module 3 Design Methodology, sub-module: Development process.",
+      "Search for the term 'deployment_strategies_environment_parity' within this chunk.",
+      "Verify that the term is present in the content."
+    ],
+    "Expected Result": "The term 'deployment_strategies_environment_parity' is found in Chunk (pg 1) of Module 3 Design Methodology, sub-module: Development process.",
+    "Test Data": "N/A",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_185DCB",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify that the document preamble mentions the entity 'system_architecture_diagram' as stated in Chunk (pg 2).",
+    "Pre-conditions": "Access to the document and a reference copy of Chunk (pg 2) containing the relevant text.",
+    "Test Steps": [
+      "Locate Chunk (pg 2) within the document preamble.",
+      "Search for the entity 'system_architecture_diagram' in the text of Chunk (pg 2).",
+      "Verify that the entity is mentioned."
+    ],
+    "Expected Result": "The entity 'system_architecture_diagram' is explicitly mentioned or referenced in Chunk (pg 2) of the document preamble.",
+    "Test Data": "Document version: [insert version number], Chunk (pg 2): [insert relevant text from Chunk (pg 2)]",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_1A9141",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify if the document preamble mentions 'sequence_diagram_uml' in Chunk (pg 2).",
+    "Pre-conditions": "The document and its chunks must be available for review.",
+    "Test Steps": [
+      "Locate Chunk (pg 2) of the document.",
+      "Search for the phrase 'sequence_diagram_uml' within the chunk."
+    ],
+    "Expected Result": "If the phrase 'sequence_diagram_uml' is found, it should be clearly mentioned in the text of Chunk (pg 2). If not, there should be no reference to this term.",
+    "Test Data": "The document containing the specified chunk and the search phrase 'sequence_diagram_uml'.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_759483",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify that the document preamble, specifically on page 2, mentions the entity 'deployment_strategy_diagrams'.",
+    "Pre-conditions": "Document containing content from page 1 to page 3 is available for review.",
+    "Test Steps": [
+      "Open the document and navigate to page 2.",
+      "Search for the phrase 'deployment_strategy_diagrams' within the text or annotations on the page.",
+      "Record whether the term appears in any form."
+    ],
+    "Expected Result": "The term 'deployment_strategy_diagrams' is mentioned on page 2 of the document.",
+    "Test Data": "Page content from the document (specifically focusing on page 2)",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_C4493A",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify that the 'tech_stack_mapping_table' entity is mentioned in the document preamble, specifically on page 2.",
+    "Pre-conditions": "The document containing pages and a table of contents must be available for review. The document should include at least two pages to ensure accurate page numbering.",
+    "Test Steps": [
+      "Open the document and navigate to page 2.",
+      "Search for the text 'tech_stack_mapping_table'.",
+      "Verify that the entity 'tech_stack_mapping_table' is present on page 2."
+    ],
+    "Expected Result": "The text 'tech_stack_mapping_table' is found and mentioned in the document preamble on page 2.",
+    "Test Data": {
+      "Document Name": "Project Document v1.0",
+      "Page Number to Verify": 2
+    },
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_898362",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify that the responsibility_matrix_raci entity is mentioned in the Document Preamble, Sub-Module: General on page 2.",
+    "Pre-conditions": "Access to the document containing the specified content and a tool or method for text search.",
+    "Test Steps": [
+      "Search for the phrase 'responsibility_matrix_raci' within the Document Preamble, specifically in the Sub-Module: General section of page 2.",
+      "Confirm that the phrase appears on page 2.",
+      "Verify that the context around the phrase is relevant to the document's purpose."
+    ],
+    "Expected Result": "The phrase 'responsibility_matrix_raci' is found and mentioned on page 2 in the Document Preamble, Sub-Module: General. The surrounding text supports its relevance to the module content.",
+    "Test Data": "Document containing the specified content.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_7FDF40",
+    "Module": "Document Preamble",
+    "Sub-Module": "General",
+    "Test Scenario": "Verify that the document preamble mentions the 'architecture_decision_record_adr' entity.",
+    "Pre-conditions": "Ensure access to the document on page 2, specifically within the module labeled 'Document Preamble > General'.",
+    "Test Steps": [
+      "Locate page 2 of the document and navigate to the 'General' section under 'Document Preamble'.",
+      "Search for the phrase 'architecture_decision_record_adr' in the text.",
+      "Verify that the term is mentioned on the specified page."
+    ],
+    "Expected Result": "The term 'architecture_decision_record_adr' is found within the text of the document on page 2, under the 'Document Preamble > General' section.",
+    "Test Data": "Chunk (pg 2) MENTIONS Entity 'architecture_decision_record_adr'",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_01D3F5",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Functionality:**",
+    "Test Scenario": "Verify that the document Chunk (pg 2) mentions the entity 'open_source_llms_slms' as part of its content.",
+    "Pre-conditions": "Access to the document 'Chunk (pg 2)' and a method for text search or pattern matching to identify specific entities within the text.",
+    "Test Steps": [
+      "Search for the phrase 'open_source_llms_slms' in the document 'Chunk (pg 2).'",
+      "Verify that the entity 'open_source_llms_slms' is mentioned in the document."
+    ],
+    "Expected Result": "The search yields at least one occurrence of the phrase 'open_source_llms_slms' within the text of Chunk (pg 2).",
+    "Test Data": {
+      "Document": "Chunk (pg 2)",
+      "Search Phrase": "open_source_llms_slms"
+    },
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_05873A",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Functionality:**",
+    "Test Scenario": "Verify that the text 'azure_document_translation' is mentioned in Chunk (pg 2) of Module: 5 Design Considerations, Sub-Module: Functionality.",
+    "Pre-conditions": "Access to the document containing Module: 5 Design Considerations with at least Chunk (pg 2).",
+    "Test Steps": [
+      "Locate Chunk (pg 2) in Module: 5 Design Considerations.",
+      "Search for the exact phrase 'azure_document_translation' within the chunk.",
+      "Confirm that the term is present."
+    ],
+    "Expected Result": "The text 'azure_document_translation' is found and mentioned in Chunk (pg 2).",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_F2E0F5",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Functionality:**",
+    "Test Scenario": "Verify the mention of 'single_sign_on_sso' in Chunk (pg 2) of Module: 5 Design Considerations, Sub-Module: Functionality.",
+    "Pre-conditions": "Access to the document containing Module: 5 Design Considerations with specific focus on Chunk (pg 2).",
+    "Test Steps": [
+      "Open the document and locate Chunk (pg 2) of Module: 5 Design Considerations, Sub-Module: Functionality.",
+      "Search for the phrase 'single_sign_on_sso' within the text.",
+      "Verify if the term is mentioned in any part of the chunk."
+    ],
+    "Expected Result": "The phrase 'single_sign_on_sso' should be found and highlighted within Chunk (pg 2) under Sub-Module: Functionality.",
+    "Test Data": "Document containing Module: 5 Design Considerations, specifically focusing on Chunk (pg 2).",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_EDA693",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Functionality:**",
+    "Test Scenario": "Verify that the claim 'Chunk (pg 2) MENTIONS Entity 'iam_sso_rbac_mfa'' is accurate within the context of Module: 5 Design Considerations, Sub-Module: Functionality.",
+    "Pre-conditions": "Access to the document containing the text from Chunk (pg 2) and a method for searching or reading the relevant section.",
+    "Test Steps": [
+      "Search for the phrase 'iam_sso_rbac_mfa' in the specified chunk of the document.",
+      "Record whether the entity is mentioned on page 2 within the context of Module: 5 Design Considerations, Sub-Module: Functionality."
+    ],
+    "Expected Result": "The entity 'iam_sso_rbac_mfa' is found and correctly mentioned in Chunk (pg 2) under the specified module.",
+    "Test Data": "'iam_sso_rbac_mfa'",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_C1E026",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Functionality:**",
+    "Test Scenario": "Verify the presence of 'agent_tracing_self_hosted_langfuse' in Chunk (pg 2) under Module: 5 Design Considerations, Sub-Module: Functionality.",
+    "Pre-conditions": "Assume access to the document containing the specified module and sub-module.",
+    "Test Steps": [
+      "Locate Chunk (pg 2) within Module: 5 Design Considerations.",
+      "Search for 'agent_tracing_self_hosted_langfuse' in the content of Chunk (pg 2).",
+      "Verify if the term is mentioned."
+    ],
+    "Expected Result": "The term 'agent_tracing_self_hosted_langfuse' should be present within the specified chunk and sub-module.",
+    "Test Data": "'Chunk (pg 2)', Module: 5 Design Considerations, Sub-Module: Functionality",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_245CDB",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Functionality:**",
+    "Test Scenario": "Verify if the document_chunk mentions the entity 'knowledge_graph_langgraph' in module 5, sub-module Functionality.",
+    "Pre-conditions": "The document_chunk variable contains the text of page 2 from the specified document.",
+    "Test Steps": [
+      "Extract all instances of entities mentioned on page 2.",
+      "Check if 'knowledge_graph_langgraph' is present in the extracted content."
+    ],
+    "Expected Result": "'knowledge_graph_langgraph' should be identified as an entity mentioned on page 2 under sub-module Functionality.",
+    "Test Data": "Document_chunk: 'Chunk (pg 2) MENTIONS Entity 'knowledge_graph_langgraph''",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_B1FED4",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Functionality:**",
+    "Test Scenario": "Verify that the document Chunk (pg 2) mentions the entity 'automated_code_engine_crewai' in the context of Module 5 Design Considerations, Sub-Module: Functionality.",
+    "Pre-conditions": "The document Chunk (pg 2) is accessible and contains content related to Module 5 Design Considerations, specifically the sub-module on functionality.",
+    "Test Steps": [
+      "Search for the entity 'automated_code_engine_crewai' in the text of Chunk (pg 2).",
+      "Check if the entity appears within the context of Module 5 Design Considerations and Sub-Module: Functionality."
+    ],
+    "Expected Result": "The entity 'automated_code_engine_crewai' is found mentioned at least once within the context of Module 5 Design Considerations, specifically in the sub-module on functionality.",
+    "Test Data": "Chunk (pg 2) text content related to Module 5 Design Considerations and Sub-Module: Functionality.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_F72093",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Functionality:**",
+    "Test Scenario": "Verify if 'language_model_integration_langchain' is mentioned in Chunk (pg 2) under Module: 5 Design Considerations, Sub-Module: Functionality",
+    "Pre-conditions": "Document containing the specified module and sub-module must be available for review.",
+    "Test Steps": [
+      "Locate Module: 5 Design Considerations within the document.",
+      "Navigate to Sub-Module: **Functionality** within Module 5.",
+      "Search for 'language_model_integration_langchain' in this section."
+    ],
+    "Expected Result": "'language_model_integration_langchain' is mentioned on Chunk (pg 2).",
+    "Test Data": "Chunk (pg 2) of the document containing Module: 5 Design Considerations, Sub-Module: Functionality.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_77D6C9",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Functionality:**",
+    "Test Scenario": "Verify that the document correctly mentions the entity 'front_end_load_balancer_azure' in Module 5, Sub-Module: Functionality.",
+    "Pre-conditions": "The document must be available for review. The page number should be set to 2.",
+    "Test Steps": [
+      "Open the document and navigate to page 2.",
+      "Search for the term 'front_end_load_balancer_azure' within the text on that page.",
+      "Verify if the entity is mentioned in the context of Module 5, Sub-Module: Functionality."
+    ],
+    "Expected Result": "The entity 'front_end_load_balancer_azure' should be found and correctly mentioned in the context of Module 5, Sub-Module: Functionality.",
+    "Test Data": "Page number: 2. Search term: front_end_load_balancer_azure. Sub-module reference: Functionality.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_484BBF",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Functionality:**",
+    "Test Scenario": "Verify that the document Chunk (pg 2) mentions the entity 'in_memory_data_store_redis' in the context of Module 5 Design Considerations, Sub-Module: Functionality.",
+    "Pre-conditions": "Access to the document Chunk (pg 2) and knowledge of the context related to Module 5 Design Considerations, specifically the sub-module focusing on functionality.",
+    "Test Steps": [
+      "Search for the term 'in_memory_data_store_redis' in the text of Chunk (pg 2).",
+      "Note the context and relevance of this term within the specified module and sub-module.",
+      "Verify that the term is correctly mentioned without any typographical errors."
+    ],
+    "Expected Result": "The term 'in_memory_data_store_redis' is found in Chunk (pg 2) under Module 5 Design Considerations, specifically in the context of Functionality. The term is accurately used and referenced within the appropriate sub-module.",
+    "Test Data": "Chunk (pg 2) content, focusing on Module 5 Design Considerations, Sub-Module: Functionality.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_B9BB4B",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Functionality:**",
+    "Test Scenario": "Verify that Chunk (pg 2) mentions the Entity 'javascript_ms_auth_library_msaljs'",
+    "Pre-conditions": "",
+    "Test Steps": [
+      "Locate Chunk on page 2 of the Module: 5 Design Considerations, Sub-Module: Functionality.",
+      "Search for the text 'javascript_ms_auth_library_msaljs' within the content."
+    ],
+    "Expected Result": "The entity 'javascript_ms_auth_library_msaljs' is mentioned in Chunk (pg 2) of the Module: 5 Design Considerations, Sub-Module: Functionality.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_D28581",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Functionality:**",
+    "Test Scenario": "Verify that the document Chunk (pg 2) correctly mentions the entity 'api_management_ratelimiting' in the sub-module related to functionality.",
+    "Pre-conditions": "Access to the document Chunk (pg 2), and the ability to perform a text search for 'api_management_ratelimiting'.",
+    "Test Steps": [
+      "Search for the phrase 'api_management_ratelimiting' within the specified page of the document.",
+      "Confirm that the entity is mentioned in the sub-module related to functionality."
+    ],
+    "Expected Result": "The term 'api_management_ratelimiting' is found and correctly mentioned in the sub-module **Functionality: Module 5 Design Considerations**.",
+    "Test Data": "'api_management_ratelimiting'",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_D2C844",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Functionality:**",
+    "Test Scenario": "Verify that the document mentions 'kubernetes_service_aks' in the specified module and sub-module.",
+    "Pre-conditions": "Document 'Chunk (pg 2)' is accessible and contains information related to Module: 5 Design Considerations, Sub-Module: Functionality.",
+    "Test Steps": [
+      "Search for the keyword 'kubernetes_service_aks' within the text of Chunk (pg 2).",
+      "Verify that the keyword appears in the specified module (Module: 5 Design Considerations) and sub-module (Functionality)."
+    ],
+    "Expected Result": "The keyword 'kubernetes_service_aks' is found mentioned in Module: 5 Design Considerations, Sub-Module: Functionality.",
+    "Test Data": {
+      "Document Location": "Chunk (pg 2)",
+      "Search Keyword": "kubernetes_service_aks",
+      "Module Name": "Design Considerations",
+      "Sub-Module Name": "Functionality"
+    },
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_763233",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Functionality:**",
+    "Test Scenario": "Verify that the claim 'Chunk (pg 2) MENTIONS Entity 'n8n_workflow_automation'' is accurate in the context of Module: 5 Design Considerations, Sub-Module: Functionality.",
+    "Pre-conditions": "The document containing Chunk (pg 2) and Module: 5 Design Considerations must be available for review.",
+    "Test Steps": [
+      "Locate Chunk (pg 2) in the provided document.",
+      "Search for the entity 'n8n_workflow_automation' within Chunk (pg 2).",
+      "Confirm if the entity is mentioned or referenced."
+    ],
+    "Expected Result": "The entity 'n8n_workflow_automation' should be explicitly mentioned in Chunk (pg 2) of Module: 5 Design Considerations, Sub-Module: Functionality.",
+    "Test Data": "Document containing Chunk (pg 2) and relevant sections from Module: 5 Design Considerations.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_F43A07",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Functionality:**",
+    "Test Scenario": "Verify if 'postgresql_pgvector' is mentioned in the Chunk (pg 2) of Module: 5 Design Considerations, Sub-Module: Functionality",
+    "Pre-conditions": "The document containing Module: 5 Design Considerations with its sub-modules and chunks should be available.",
+    "Test Steps": [
+      "Locate Chunk (pg 2) within the Module: 5 Design Considerations, Sub-Module: Functionality.",
+      "Search for the mention of 'postgresql_pgvector' in the text of the chunk."
+    ],
+    "Expected Result": "'postgresql_pgvector' is mentioned in the Chunk (pg 2) within the specified sub-module and module.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_AAFA29",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Error handling & resilience:**",
+    "Test Scenario": "Verify that the documentation Chunk (pg 3) mentions the entity 'api_management' in the context of error handling and resilience.",
+    "Pre-conditions": "The document containing Module 5, Sub-Module: Error handling & resilience is available for review.",
+    "Test Steps": [
+      "Locate Page 3 of the document.",
+      "Search for the term 'api_management' within the content of Page 3.",
+      "Verify that the entity 'api_management' is mentioned in relation to error handling and resilience."
+    ],
+    "Expected Result": "The term 'api_management' should be found on Page 3, specifically within the context of discussing error handling or resilience strategies for API management systems.",
+    "Test Data": "Chunk (pg 3) containing Module: 5 Design Considerations, Sub-Module: Error handling & resilience.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_AC47CF",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Error handling & resilience:**",
+    "Test Scenario": "Verify that the system correctly handles a case where 'redis_cache' is mentioned in Chunk (pg 3) and ensures error handling and resilience.",
+    "Pre-conditions": "Ensure that the system is initialized with proper configuration for error handling, including support for Redis cache. Ensure that there are test cases prepared to simulate scenarios involving 'redis_cache'.",
+    "Test Steps": [
+      "Locate Chunk (pg 3) in the document or codebase and identify where it mentions 'redis_cache'.",
+      "Simulate an error condition where the system encounters a reference to 'redis_cache' but fails to find it due to cache failure or misconfiguration.",
+      "Verify that the system logs appropriate error messages and handles the error gracefully according to predefined resilience strategies."
+    ],
+    "Expected Result": "The system should log detailed error messages indicating the issue with 'redis_cache', and it should handle the error without crashing. The system should continue operating normally, possibly falling back to alternative methods or configurations if necessary.",
+    "Test Data": "Sample error logs, configuration settings for Redis cache, and test scripts that simulate missing or unavailable 'redis_cache'.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_CE7BEA",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Error handling & resilience:**",
+    "Test Scenario": "Verify that the design document mentions 'postgresql' in the context of error handling and resilience.",
+    "Pre-conditions": "The user has access to the module documentation for Design Considerations, specifically Sub-Module Error handling & resilience.",
+    "Test Steps": [
+      "Search for the keyword 'postgresql' within the specified sub-module text.",
+      "Verify that the term appears on page 3 and is related to error handling or resilience."
+    ],
+    "Expected Result": "The term 'postgresql' is found in the context of error handling and resilience on page 3, as claimed in Chunk (pg 3).",
+    "Test Data": {
+      "Page Number": "3",
+      "Module Name": "Design Considerations - Error handling & resilience",
+      "Keyword": "postgresql"
+    },
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_7A36F3",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Error handling & resilience:**",
+    "Test Scenario": "Verify that the system correctly handles the 'session_expiry' entity mentioned in Chunk (pg 3) under the module 5 Design Considerations, Sub-Module Error handling & resilience.",
+    "Pre-conditions": "Ensure the system is running and a user session has been established. The session should be configured to have an expiry time as specified in the system settings.",
+    "Test Steps": [
+      "Simulate the end of the session by allowing the predefined 'session_expiry' period to elapse.",
+      "Observe if the system triggers the appropriate error handling mechanism related to 'session_expiry'.",
+      "Verify that the user is prompted with a notification or redirected to the login page as expected."
+    ],
+    "Expected Result": "The system should trigger an appropriate error handling response related to 'session_expiry', such as displaying a session timeout message, redirecting the user to the login page, and possibly logging an event.",
+    "Test Data": {
+      "Session Expiry Time": "<Duration specified in Chunk (pg 3) of module 5 Design Considerations>",
+      "Error Handling Mechanism": "<Specific mechanism mentioned in Chunk (pg 3) or the expected behavior>"
+    },
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_268AB0",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Error handling & resilience:**",
+    "Test Scenario": "Verify the mention of 'tracing_service_langfuse' in Chunk (pg 3) under Module: 5 Design Considerations, Sub-Module: Error handling & resilience.",
+    "Pre-conditions": "The document containing Chunk (pg 3) and the specific sub-module should be available for review.",
+    "Test Steps": [
+      "Open the document to page 3 of Chunk.",
+      "Locate Module: 5 Design Considerations, Sub-Module: Error handling & resilience.",
+      "Search for the mention of 'tracing_service_langfuse'."
+    ],
+    "Expected Result": "The term 'tracing_service_langfuse' is mentioned in the specified sub-module on page 3 of Chunk (pg 3).",
+    "Test Data": "Document containing Chunk (pg 3) and specific sub-module.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_7124B3",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Error handling & resilience:**",
+    "Test Scenario": "Verify that the document mentions 'aks_horizontal_pod_autoscaling' in the context of error handling and resilience.",
+    "Pre-conditions": "Access to the document containing the claim, specifically page 3 and the section titled 'Module: 5 Design Considerations / Sub-Module: Error handling & resilience'.",
+    "Test Steps": [
+      "Locate page 3 of the document.",
+      "Search for the sub-module 'Error handling & resilience' within the specified module.",
+      "Check if the phrase 'aks_horizontal_pod_autoscaling' is mentioned in this section."
+    ],
+    "Expected Result": "The phrase 'aks_horizontal_pod_autoscaling' should be found on page 3 under the sub-module 'Error handling & resilience'.",
+    "Test Data": "Document content, specifically focusing on page 3 and the designated module/sub-module.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_EC6581",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Error handling & resilience:**",
+    "Test Scenario": "Verify that the document_chunk mentions the entity 'front_end_load_balancer_azure'",
+    "Pre-conditions": "Document containing module '5 Design Considerations' and sub-module 'Error handling & resilience:' is available",
+    "Test Steps": [
+      "Locate page number 3 of the document",
+      "Search for the term 'front_end_load_balancer_azure'"
+    ],
+    "Expected Result": "The term 'front_end_load_balancer_azure' is mentioned on page 3 under the specified module and sub-module",
+    "Test Data": "Chunk (pg 3) MENTIONS Entity 'front_end_load_balancer_azure'",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_3C2717",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Error handling & resilience:**",
+    "Test Scenario": "Verify that the documentation mentions 'in_memory_data_store_redis' in the context of error handling and resilience",
+    "Pre-conditions": "",
+    "Test Steps": [
+      "Locate section **Error handling & resilience** under Sub-Module in Module: 5 Design Considerations.",
+      "Search for the mention of 'in_memory_data_store_redis'."
+    ],
+    "Expected Result": "The phrase 'in_memory_data_store_redis' is found within the text discussing error handling and resilience, specifically on page 3 (Chunk).",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_87ABB3",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Error handling & resilience:**",
+    "Test Scenario": "Verify that the documentation mentions 'azure_cosmos_db' in Module 5, Sub-Module Error handling & resilience.",
+    "Pre-conditions": "Access to the document containing the claim and sub-module details is available.",
+    "Test Steps": [
+      "Locate the section for Module 5, Design Considerations, specifically the Sub-Module: Error handling & resilience.",
+      "Search within this subsection for any mention of 'azure_cosmos_db'.",
+      "Verify if the word 'azure_cosmos_db' appears in the text."
+    ],
+    "Expected Result": "'azure_cosmos_db' is mentioned at least once under the specified sub-module in Module 5.",
+    "Test Data": {
+      "Document Section": "Module 5, Design Considerations -> Sub-Module: Error handling & resilience",
+      "Search Term": "azure_cosmos_db"
+    },
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_D22707",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Error handling & resilience:**",
+    "Test Scenario": "Verify that the documentation for Module 5, Sub-Module 'Error handling & resilience:' mentions the entity 'stateless_microservices'.",
+    "Pre-conditions": "Access to the document containing the text from Chunk (pg 3) of the specified module.",
+    "Test Steps": [
+      "Search for the term 'stateless_microservices' in the text of Chunk (pg 3).",
+      "Verify if the entity is mentioned within the context of error handling and resilience.",
+      "Document the presence or absence of the entity."
+    ],
+    "Expected Result": "The entity 'stateless_microservices' should be mentioned on Chunk (pg 3) in the context of Error handling & resilience.",
+    "Test Data": "Chunk (pg 3) of Module 5, Sub-Module 'Error handling & resilience:'",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_AFF444",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Error handling & resilience:**",
+    "Test Scenario": "Verify that the document Chunk (pg 3) mentions 'javascript_ms_auth_library_msaljs' in the context of error handling and resilience.",
+    "Pre-conditions": "Assume access to the document Chunk (pg 3) which is part of Module: 5 Design Considerations, Sub-Module: Error handling & resilience.",
+    "Test Steps": [
+      "Locate the section or sentence on page 3 related to error handling and resilience.",
+      "Search for the phrase 'javascript_ms_auth_library_msaljs' within that context."
+    ],
+    "Expected Result": "The document Chunk (pg 3) should mention the phrase 'javascript_ms_auth_library_msaljs' in the context of error handling and resilience.",
+    "Test Data": "Chunk (pg 3), Module: 5 Design Considerations, Sub-Module: Error handling & resilience.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_3BE44F",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Error handling & resilience:**",
+    "Test Scenario": "Verify that the module 'Error handling & resilience' correctly identifies and handles errors related to 'sse_streaming'",
+    "Pre-conditions": "The system should be in a stable state, and the 'sse_streaming' entity is available on page 3 of Chunk.",
+    "Test Steps": [
+      "1. Locate the mention of 'sse_streaming' in Chunk (pg 3).",
+      "2. Check if the module 'Error handling & resilience' includes specific error handling for 'sse_streaming'.",
+      "3. Validate that any related error messages or fallback mechanisms are documented.",
+      "Expected Result: The documentation for the 'Error handling & resilience' module should explicitly mention and handle errors related to 'sse_streaming'.",
+      "Test Data: N/A"
+    ],
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_A7B2A3",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Error handling & resilience:**",
+    "Test Scenario": "Verify that the documentation mentions 'rolling_deployments' in the context of error handling and resilience.",
+    "Pre-conditions": "Access to the document containing Chunk (pg 3) is available.",
+    "Test Steps": [
+      "Search for the term 'rolling_deployments' in Chunk on page 3.",
+      "Note whether the term appears in the context of error handling or resilience.",
+      "Verify that the mention relates to the sub-module Error handling & resilience."
+    ],
+    "Expected Result": "The term 'rolling_deployments' is found and mentioned in the context of error handling and resilience within the sub-module Error handling & resilience on Chunk (pg 3).",
+    "Test Data": {
+      "Chunk Page Number": 3,
+      "Sub-Module Name": "Error handling & resilience"
+    },
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_2C23F2",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Error handling & resilience:**",
+    "Test Scenario": "Verify that the claim 'Chunk (pg 3) MENTIONS Entity 'immutable_container_images'' is accurate.",
+    "Pre-conditions": "Ensure that the document '5 Design Considerations' and specifically page 3 are accessible.",
+    "Test Steps": [
+      "Open the document '5 Design Considerations'.",
+      "Locate page 3 of the document.",
+      "Search for the phrase 'immutable_container_images'."
+    ],
+    "Expected Result": "The term 'immutable_container_images' is found on page 3, specifically within the context related to error handling & resilience.",
+    "Test Data": "'5 Design Considerations', page 3, phrase: 'immutable_container_images'",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_B7A868",
+    "Module": "5 Design Considerations",
+    "Sub-Module": "**Error handling & resilience:**",
+    "Test Scenario": "Verify if 'session_lifecycle' is mentioned in Chunk (pg 3) of the document under Module: 5 Design Considerations, Sub-Module: Error handling & resilience.",
+    "Pre-conditions": "Ensure that you have access to the document and can locate Chunk (pg 3).",
+    "Test Steps": [
+      "Open the document and navigate to Chunk (pg 3).",
+      "Search for the term 'session_lifecycle'.",
+      "Verify if the term is present."
+    ],
+    "Expected Result": "'session_lifecycle' is mentioned in Chunk (pg 3) of the document under Module: 5 Design Considerations, Sub-Module: Error handling & resilience.",
+    "Test Data": "Document containing Chunk (pg 3)",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_2B489A",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the document Chunk (pg 3) mentions the entity 'ge_m_platform' in the specified module and sub-module.",
+    "Pre-conditions": "Access to the document Chunk on page 3 and familiarity with the structure of Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface.",
+    "Test Steps": [
+      "Locate Chunk (pg 3) within the document.",
+      "Search for the entity 'ge_m_platform' in the specified sub-module section."
+    ],
+    "Expected Result": "The entity 'ge_m_platform' is found mentioned on Chunk (pg 3) under Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface.",
+    "Test Data": "Chunk (pg 3), Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_6B2FAF",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the document mentions 'static_web_app_service' in the specified section",
+    "Pre-conditions": "The document containing Chunk (pg 3) and the text 'Layer 1 \u2013 User Interface' must be available.",
+    "Test Steps": [
+      "Search for 'static_web_app_service' within the content of Chunk (pg 3).",
+      "Verify that the term is mentioned in the context related to Layer 1 \u2013 User Interface."
+    ],
+    "Expected Result": "'static_web_app_service' is found and correctly referenced under the section of Layer 1 \u2013 User Interface.",
+    "Test Data": "Document content, specifically Chunk (pg 3) and 'Layer 1 \u2013 User Interface'",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_7B99BD",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify the presence of 'web_app_service_azure' in the Chunk (pg 3) related to Entity 'web_app_service_azure'",
+    "Pre-conditions": "Ensure that the Design overview module, specifically Layer 1 \u2013 User Interface section, is accessible and contains the Chunk (pg 3).",
+    "Test Steps": [
+      "Locate Chunk (pg 3) within the Layer 1 \u2013 User Interface section.",
+      "Search for the Entity 'web_app_service_azure' in the text of Chunk (pg 3)."
+    ],
+    "Expected Result": "The entity 'web_app_service_azure' is mentioned or referenced in the text of Chunk (pg 3) within the Layer 1 \u2013 User Interface section.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_E65039",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify the presence of 'rest_api' in Layer 1 \u2013 User Interface documentation",
+    "Pre-conditions": "Access to Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface document on page 3.",
+    "Test Steps": [
+      "Locate Page 3 of the document.",
+      "Search for the term 'rest_api'."
+    ],
+    "Expected Result": "'rest_api' is mentioned in the text on Page 3.",
+    "Test Data": "Chunk (pg 3)",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_739041",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify if the claim about 'n8n_workflow_automation' in Chunk (pg 3) is correctly mentioned.",
+    "Pre-conditions": "Ensure that the document for Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface, and specifically Chunk (pg 3) are accessible.",
+    "Test Steps": [
+      "Review the content of Chunk (pg 3) in the specified module and sub-module.",
+      "Search for the mention of 'n8n_workflow_automation'."
+    ],
+    "Expected Result": "The phrase 'n8n_workflow_automation' is found mentioned on Chunk (pg 3).",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_A5AB27",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the claim 'Chunk (pg 3) MENTIONS Entity 'agent_tracing_self_hosted_langfuse'' is accurately reflected in the Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface.",
+    "Pre-conditions": "Ensure access to the document containing the specified module and sub-module details.",
+    "Test Steps": [
+      "Locate Chunk (pg 3) in the Module: 6 Design overview.",
+      "Search for the entity 'agent_tracing_self_hosted_langfuse' within Chunk (pg 3).",
+      "Verify that the entity is mentioned."
+    ],
+    "Expected Result": "The entity 'agent_tracing_self_hosted_langfuse' should be found and accurately mentioned in Chunk (pg 3) of Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface.",
+    "Test Data": "Document containing the specified module and sub-module details.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_0B4F7B",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify if the claim about 'open_source_llms_slms' in Chunk (pg 3) is correctly mentioned in the User Interface.",
+    "Pre-conditions": "Ensure that the design overview document, specifically Layer 1 \u2013 User Interface section, has been reviewed and that Chunk (pg 3) of the document is accessible for verification.",
+    "Test Steps": [
+      "Locate Chunk (pg 3) within Layer 1 \u2013 User Interface section of the document.",
+      "Search for the term 'open_source_llms_slms' in the content of Chunk (pg 3).",
+      "Verify if the entity 'open_source_llms_slms' is mentioned as claimed."
+    ],
+    "Expected Result": "The term 'open_source_llms_slms' should be found and correctly mentioned in Chunk (pg 3) within Layer 1 \u2013 User Interface section of the document.",
+    "Test Data": "Document containing the design overview, specifically the section related to Layer 1 \u2013 User Interface.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_94CA6C",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the text 'azure_document_translation' is mentioned in Chunk (pg 3) of Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface.",
+    "Pre-conditions": "Access to the document containing Module: 6 Design overview and its sub-modules.",
+    "Test Steps": [
+      "Locate Chunk (pg 3) in Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface.",
+      "Search for the text 'azure_document_translation' within the chunk.",
+      "Verify if the text is present."
+    ],
+    "Expected Result": "The text 'azure_document_translation' is mentioned in Chunk (pg 3) of Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_0533C8",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the documentation for Module 6, Sub-Module Layer 1 \u2013 User Interface mentions 'open_api_endpoints' in Chunk (pg 3)",
+    "Pre-conditions": "",
+    "Test Steps": [
+      "Locate Chunk (pg 3) of the document.",
+      "Search for the term 'open_api_endpoints'."
+    ],
+    "Expected Result": "The term 'open_api_endpoints' is mentioned in Chunk (pg 3).",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_DBC25C",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify the mention of 'api_tool_integration' in Chunk (pg 3) within Layer 1 \u2013 User Interface",
+    "Pre-conditions": "Access to the document containing Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface, and specifically Chunk (pg 3).",
+    "Test Steps": [
+      "Locate Chunk (pg 3) in the specified sub-module.",
+      "Search for the term 'api_tool_integration' within the text of Chunk (pg 3)."
+    ],
+    "Expected Result": "'api_tool_integration' is mentioned or referenced in Chunk (pg 3).",
+    "Test Data": "Chunk (pg 3) content from Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_43EF02",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify the presence of 'microservices_communication_protocol_mcp' in Chunk (pg 3) related to Layer 1 \u2013 User Interface within Module: 6 Design overview",
+    "Pre-conditions": "Ensure access to the document containing Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface, and specifically Chunk (pg 3).",
+    "Test Steps": [
+      "Locate Chunk (pg 3) in the document.",
+      "Search for the entity 'microservices_communication_protocol_mcp' within the content of Chunk (pg 3)."
+    ],
+    "Expected Result": "The entity 'microservices_communication_protocol_mcp' is mentioned in Chunk (pg 3) under Layer 1 \u2013 User Interface, Module: 6 Design overview.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_53B135",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the document mentions 'jira_integration' in the specified module and sub-module.",
+    "Pre-conditions": "Access to the document containing Chunk (pg 3) and have it open for reference.",
+    "Test Steps": [
+      "Search for the phrase 'jira_integration' within the document on page 3, specifically focusing on the section of Layer 1 \u2013 User Interface and Sub-Module: **Layer 1 \u2013 User Interface**.",
+      "Record whether the term 'jira_integration' is present in this area of the document."
+    ],
+    "Expected Result": "The phrase 'jira_integration' should be mentioned in Chunk (pg 3) under Layer 1 \u2013 User Interface and Sub-Module: **Layer 1 \u2013 User Interface**.",
+    "Test Data": "Chunk (pg 3) MENTIONS Entity 'jira_integration'; Module: 6 Design overview; Sub-Module: **Layer 1 \u2013 User Interface**",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_FA43BE",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the documentation mentions 'docupedia_integration' in Layer 1 \u2013 User Interface of Module 6 Design overview, specifically on Chunk pg 3.",
+    "Pre-conditions": "Access to the document containing Module 6 Design overview with its sub-modules and chunks.",
+    "Test Steps": [
+      "Locate Chunk pg 3 within Module 6 Design overview, Sub-Module Layer 1 \u2013 User Interface.",
+      "Search for the term 'docupedia_integration' in the content of Chunk pg 3."
+    ],
+    "Expected Result": "The term 'docupedia_integration' is found mentioned on Chunk pg 3 within the specified module and sub-module.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_6C62B4",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify the presence of 'sharepoint_integration' in the Chunk (pg 3) MENTIONS section of Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface",
+    "Pre-conditions": "Access to the document containing the claim and module details.",
+    "Test Steps": [
+      "Locate Chunk (pg 3) in the Module: 6 Design overview.",
+      "Search for the mention of 'sharepoint_integration' within the text."
+    ],
+    "Expected Result": "'sharepoint_integration' is mentioned in the Chunk (pg 3) MENTIONS section of the specified module and sub-module.",
+    "Test Data": "Chunk (pg 3) MENTIONS Entity 'sharepoint_integration'",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_0544D0",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify the presence of 'ai_web_search' entity in the Layer 1 \u2013 User Interface description.",
+    "Pre-conditions": "Ensure that the document containing the Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface is accessible and contains the Chunk (pg 3) mentioned in the claim.",
+    "Test Steps": [
+      "Locate Chunk (pg 3) within the document.",
+      "Search for the mention of 'ai_web_search' entity within the text.",
+      "Confirm whether the entity is present or not."
+    ],
+    "Expected Result": "The 'ai_web_search' entity is mentioned in the description of Layer 1 \u2013 User Interface under Chunk (pg 3).",
+    "Test Data": "Chunk (pg 3) MENTIONS Entity 'ai_web_search'",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_CAC0D1",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the module mentions 'azure_cosmos_db' in Chunk (pg 3)",
+    "Pre-conditions": "Access to the document containing Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface",
+    "Test Steps": [
+      "Locate Chunk (pg 3) of the specified sub-module",
+      "Search for the entity 'azure_cosmos_db' within the text"
+    ],
+    "Expected Result": "'azure_cosmos_db' is mentioned in Chunk (pg 3)",
+    "Test Data": "Chunk (pg 3) from Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_CB560F",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the documentation correctly mentions 'azure_blob_storage' in Layer 1 \u2013 User Interface",
+    "Pre-conditions": "Access to the module '6 Design overview', sub-module 'Layer 1 \u2013 User Interface', and a copy of the document containing page 3.",
+    "Test Steps": [
+      "Locate Page 3 of Module 6, Sub-Module Layer 1 \u2013 User Interface",
+      "Search for the term 'azure_blob_storage'",
+      "Verify that the term is mentioned in the text"
+    ],
+    "Expected Result": "'azure_blob_storage' is found and correctly mentioned on page 3.",
+    "Test Data": "Page 3 of Module 6, Sub-Module Layer 1 \u2013 User Interface",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_677C75",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the chunk on page 3 of Module 6, Sub-Module Layer 1 \u2013 User Interface, correctly mentions the entity 'ai_search_engine'.",
+    "Pre-conditions": "Access to the document containing Module 6 Design overview, specifically Sub-Module Layer 1 \u2013 User Interface.",
+    "Test Steps": [
+      "Locate page 3 of the document.",
+      "Search for and verify that the term 'ai_search_engine' is mentioned on this page."
+    ],
+    "Expected Result": "The term 'ai_search_engine' is clearly mentioned on page 3, as stated in the claim.",
+    "Test Data": "'ai_search_engine'",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_935052",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the chunk on page 3 of Module 6 Design overview, Sub-Module Layer 1 \u2013 User Interface mentions 'postgresql_pgvector'.",
+    "Pre-conditions": "Access to the document containing Module 6 Design overview.",
+    "Test Steps": [
+      "Locate the chunk on page 3 of Module 6 Design overview, Sub-Module Layer 1 \u2013 User Interface.",
+      "Verify if the term 'postgresql_pgvector' is mentioned in the identified chunk."
+    ],
+    "Expected Result": "'postgresql_pgvector' is clearly mentioned in the specified chunk on page 3 of Module 6 Design overview, Sub-Module Layer 1 \u2013 User Interface.",
+    "Test Data": "Chunk (pg 3) MENTIONS Entity 'postgresql_pgvector'",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_FD4FEC",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the document mentions 'in_memory_data_store_redis' in the specified section",
+    "Pre-conditions": "Access to the document titled 'Chunk (pg 3)' which contains the design overview for Module 6, Sub-Module Layer 1 \u2013 User Interface.",
+    "Test Steps": [
+      "Locate the page 3 of the document 'Chunk'.",
+      "Search for the phrase 'in_memory_data_store_redis' within the content of Page 3, specifically in the context of Module 6 Design overview and Sub-Module Layer 1 \u2013 User Interface."
+    ],
+    "Expected Result": "The text 'in_memory_data_store_redis' is mentioned on page 3, within the context of Module 6 Design overview and Sub-Module Layer 1 \u2013 User Interface.",
+    "Test Data": "'Chunk (pg 3)', Module 6 Design overview, Sub-Module Layer 1 \u2013 User Interface",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_DC58D0",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the claim 'Chunk (pg 3) MENTIONS Entity 'kubernetes_service_aks'' is correct within the context of Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface",
+    "Pre-conditions": "Access to the document or module content where Chunk (pg 3) resides.",
+    "Test Steps": [
+      "Locate Chunk on page 3 of the specified module.",
+      "Search for the entity 'kubernetes_service_aks' within Chunk."
+    ],
+    "Expected Result": "The entity 'kubernetes_service_aks' is mentioned in Chunk (pg 3).",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_BB664D",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the module text correctly mentions the entity 'azure_devops_pipeline' as claimed.",
+    "Pre-conditions": "The document containing Module: 6 Design overview and Sub-Module: Layer 1 \u2013 User Interface is available.",
+    "Test Steps": [
+      "Search for the mention of 'azure_devops_pipeline' within the text of Chunk (pg 3) in the specified module and sub-module.",
+      "Compare the found mention with the claim to ensure accuracy."
+    ],
+    "Expected Result": "The text on Chunk (pg 3) under Module: 6 Design overview and Sub-Module: Layer 1 \u2013 User Interface correctly mentions the entity 'azure_devops_pipeline'.",
+    "Test Data": "Chunk (pg 3) of the document, claim that 'azure_devops_pipeline' is mentioned.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_ABA4B9",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the claim 'Chunk (pg 3) MENTIONS Entity 'infrastructure_as_code_iac'' is accurately captured in the Design overview - Layer 1 \u2013 User Interface",
+    "Pre-conditions": "The document containing Module 6, Sub-Module Layer 1 \u2013 User Interface must be accessible.",
+    "Test Steps": [
+      "Search for the phrase 'Chunk (pg 3)' within the document.",
+      "Check if the entity 'infrastructure_as_code_iac' is mentioned in relation to Chunk (pg 3).",
+      "Verify that the mention of 'infrastructure_as_code_iac' aligns with the claim."
+    ],
+    "Expected Result": "The entity 'infrastructure_as_code_iac' is explicitly mentioned as being referenced or discussed within Chunk (pg 3) related to Layer 1 \u2013 User Interface.",
+    "Test Data": "Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_F301FA",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the claim about 'continuous_integration_continuous_delivery_ci_cd' in Chunk (pg 3) is accurately referenced.",
+    "Pre-conditions": "Assume the design overview document has been prepared and includes a reference to 'continuous_integration_continuous_delivery_ci_cd'.",
+    "Test Steps": [
+      "Locate the section of Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface, Chunk (pg 3).",
+      "Search for the mention of 'continuous_integration_continuous_delivery_ci_cd' within this chunk.",
+      "Confirm that the term is correctly mentioned or referenced."
+    ],
+    "Expected Result": "The term 'continuous_integration_continuous_delivery_ci_cd' is found in Chunk (pg 3) and is correctly used or referenced according to the claim.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_424469",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the term 'disaster_recovery_backup_strategies' is mentioned in Chunk (pg 3) of Module 6 Design Overview, Sub-Module Layer 1 \u2013 User Interface.",
+    "Pre-conditions": "Access to the document containing Module 6 Design Overview with Sub-Module Layer 1 \u2013 User Interface, specifically Chunk (pg 3).",
+    "Test Steps": [
+      "Locate Chunk (pg 3) of Module 6 Design Overview.",
+      "Search for the term 'disaster_recovery_backup_strategies' within the content of Chunk (pg 3)."
+    ],
+    "Expected Result": "The term 'disaster_recovery_backup_strategies' is found in Chunk (pg 3) as claimed.",
+    "Test Data": "Module 6 Design Overview, Sub-Module Layer 1 \u2013 User Interface, specifically Chunk (pg 3)",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_2BF436",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the document mentions 'auto_scaling_services' in Chunk (pg 3) under Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface.",
+    "Pre-conditions": "",
+    "Test Steps": [
+      "Locate Chunk (pg 3) in Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface.",
+      "Search for the term 'auto_scaling_services' within this chunk of text.",
+      "Record whether the term is found or not."
+    ],
+    "Expected Result": "The term 'auto_scaling_services' should be mentioned in Chunk (pg 3) under Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_313659",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that 'application_monitoring' is mentioned in the document for Layer 1 \u2013 User Interface",
+    "Pre-conditions": "Document chunk from page 3 of Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface should be accessible.",
+    "Test Steps": [
+      "Search for the term 'application_monitoring' within the text of the document chunk on page 3.",
+      "Verify that the term is mentioned in any part of the text related to Layer 1 \u2013 User Interface."
+    ],
+    "Expected Result": "The term 'application_monitoring' is found and clearly mentioned in a relevant section describing Layer 1 \u2013 User Interface.",
+    "Test Data": {
+      "Document Chunk Page Number": 3,
+      "Module Name": "6 Design overview",
+      "Sub-Module Name": "Layer 1 \u2013 User Interface"
+    },
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_6E185B",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the Entity 'security_and_compliance_guardrails' is mentioned in Chunk (pg 3) of Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface",
+    "Pre-conditions": "Access to the document containing Chunk (pg 3) of Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface",
+    "Test Steps": [
+      "Locate Chunk (pg 3) in the specified module and sub-module.",
+      "Search for the mention of 'security_and_compliance_guardrails' within the text."
+    ],
+    "Expected Result": "'security_and_compliance_guardrails' is mentioned at least once in Chunk (pg 3).",
+    "Test Data": "Document containing Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_FCE80F",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the claim 'Chunk (pg 3) MENTIONS Entity 'identity_management_iam_sso_rbac_mfa'' is accurate within Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface",
+    "Pre-conditions": "Access to the document or digital version of the module with the specified page and section.",
+    "Test Steps": [
+      "Locate Page 3 in the 'Design Overview' module.",
+      "Search for the term 'identity_management_iam_sso_rbac_mfa' within the content on Page 3, specifically within the context of 'Layer 1 \u2013 User Interface'."
+    ],
+    "Expected Result": "The term 'identity_management_iam_sso_rbac_mfa' is found and clearly mentioned within the text describing 'Layer 1 \u2013 User Interface' on Page 3.",
+    "Test Data": "'Chunk (pg 3) MENTIONS Entity 'identity_management_iam_sso_rbac_mfa''",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_60C776",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify the presence of 'api_management_ratelimiting' in Chunk (pg 3) of Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface",
+    "Pre-conditions": "Access to the document containing the specified module and sub-module. Document should be in a readable format.",
+    "Test Steps": [
+      "Locate Chunk (pg 3) within Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface.",
+      "Search for the term 'api_management_ratelimiting' within the identified chunk."
+    ],
+    "Expected Result": "'api_management_ratelimiting' is mentioned in Chunk (pg 3) of Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_7A789E",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the document mentions 'azure_key_vault' in the specified section.",
+    "Pre-conditions": "Have access to the document containing Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface, and page 3.",
+    "Test Steps": [
+      "Search for 'azure_key_vault' on page 3 of the document.",
+      "Confirm that 'azure_key_vault' is mentioned in the text."
+    ],
+    "Expected Result": "'azure_key_vault' is mentioned in the specified section of the document.",
+    "Test Data": "Chunk (pg 3)",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_B51725",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the document mentions 'cloud_usage_monitoring' in the specified module and sub-module.",
+    "Pre-conditions": "Access to the document containing Chunk (pg 3) with Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface.",
+    "Test Steps": [
+      "Search for the term 'cloud_usage_monitoring' within the text of Chunk (pg 3).",
+      "Verify that the term is mentioned in the specified sub-module: Layer 1 \u2013 User Interface."
+    ],
+    "Expected Result": "The term 'cloud_usage_monitoring' is found and explicitly mentioned under Sub-Module: Layer 1 \u2013 User Interface.",
+    "Test Data": "Chunk (pg 3) MENTIONS Entity 'cloud_usage_monitoring'",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_8B6743",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify the presence of 'cost_optimization_analysis' in Chunk (pg 3) of Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface",
+    "Pre-conditions": "Document containing Module: 6 Design overview with Sub-Module: Layer 1 \u2013 User Interface and Chunk (pg 3)",
+    "Test Steps": [
+      "Locate Chunk (pg 3) in the document.",
+      "Search for the term 'cost_optimization_analysis'."
+    ],
+    "Expected Result": "'cost_optimization_analysis' is mentioned in Chunk (pg 3).",
+    "Test Data": "Chunk (pg 3) of Module: 6 Design overview, Sub-Module: Layer 1 \u2013 User Interface",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_FE59E0",
+    "Module": "6 Design overview",
+    "Sub-Module": "**Layer 1 \u2013 User Interface**",
+    "Test Scenario": "Verify that the chunk on page 3 of Module 6 Design overview, Sub-Module Layer 1 \u2013 User Interface mentions the entity 'ml_model_governance'",
+    "Pre-conditions": "Access to the document containing the specified module and sub-module. Knowledge of the content on page 3.",
+    "Test Steps": [
+      "Locate the chunk on page 3 of Module 6 Design overview, Sub-Module Layer 1 \u2013 User Interface.",
+      "Search for the entity 'ml_model_governance' within the text of that chunk.",
+      "Confirm if the entity is mentioned."
+    ],
+    "Expected Result": "The entity 'ml_model_governance' is mentioned in the specified chunk on page 3.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_C21F53",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the document Chunk (pg 4) contains a mention of 'virtual_network_service_azure'",
+    "Pre-conditions": "Document Chunk (pg 4) is available and accessible.",
+    "Test Steps": [
+      "Locate page 4 of the document Chunk",
+      "Search for the phrase 'virtual_network_service_azure' within the text on page 4"
+    ],
+    "Expected Result": "The phrase 'virtual_network_service_azure' is found at least once in the text on page 4.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_BFC830",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify the presence of 'user_management_service' in Chunk (pg 4) under Platform Core Services (Azure VNet)",
+    "Pre-conditions": "The document containing the Architecture Design, specifically Chunk (pg 4), must be available and accessible.",
+    "Test Steps": [
+      "Locate Chunk on page 4 of the Architecture Design document.",
+      "Search for the mention of 'user_management_service' within this chunk.",
+      "Confirm whether 'user_management_service' is mentioned or not."
+    ],
+    "Expected Result": "'user_management_service' is either explicitly mentioned or not mentioned in Chunk (pg 4) under Platform Core Services (Azure VNet).",
+    "Test Data": "Chunk on page 4 of the Architecture Design document focusing on Platform Core Services (Azure VNet)",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_5DEEEB",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the document Chunk (pg 4) contains a mention of 'knowledge_repository_service' in the context of Platform Core Services (Azure VNet).",
+    "Pre-conditions": "Document Chunk (pg 4) is available for review.",
+    "Test Steps": [
+      "Locate the section related to Platform Core Services (Azure VNet) on page 4 of the document.",
+      "Search for the term 'knowledge_repository_service' within this section.",
+      "Record whether the term is mentioned or not."
+    ],
+    "Expected Result": "The term 'knowledge_repository_service' is mentioned in the context of Platform Core Services (Azure VNet).",
+    "Test Data": "Document Chunk (pg 4)",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_1C2F7C",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the document mentions 'data_ingest_pipeline' related to Platform Core Services (Azure VNet) in Module 7 Architecture Design, Sub-Module: Platform Core Services (Azure VNet).",
+    "Pre-conditions": "The document containing information about Module 7 Architecture Design and its sub-module Platform Core Services (Azure VNet), including Chunk pg 4.",
+    "Test Steps": [
+      "Locate Chunk on page 4 of the specified module and submodule.",
+      "Search for the mention of 'data_ingest_pipeline' within this chunk."
+    ],
+    "Expected Result": "'data_ingest_pipeline' is mentioned in Chunk on page 4, related to Platform Core Services (Azure VNet).",
+    "Test Data": "Document content from Module 7 Architecture Design, Sub-Module: Platform Core Services (Azure VNet), specifically Chunk pg 4.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_19F427",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify if the chunk on page 4 of Module: 7 Architecture Design, Sub-Module: Platform Core Services (Azure VNet) mentions 'conversational_chat_service'.",
+    "Pre-conditions": "Ensure that you have access to the document containing the specified module and sub-module.",
+    "Test Steps": [
+      "Locate page 4 of Module: 7 Architecture Design.",
+      "Search for the term 'conversational_chat_service' on this page."
+    ],
+    "Expected Result": "The term 'conversational_chat_service' is mentioned on page 4, under the sub-module Platform Core Services (Azure VNet).",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_771E51",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the document Chunk (pg 4) mentions the entity 'application_monitoring' within the context of Platform Core Services (Azure VNet).",
+    "Pre-conditions": "Access to the document Chunk, specifically page 4, and knowledge of the module structure including Platform Core Services (Azure VNet).",
+    "Test Steps": [
+      "Locate page 4 of the document Chunk.",
+      "Search for the entity 'application_monitoring' in the context of Platform Core Services (Azure VNet)."
+    ],
+    "Expected Result": "The entity 'application_monitoring' is mentioned on page 4 within the section or discussion related to Platform Core Services (Azure VNet).",
+    "Test Data": "Document Chunk, specifically page 4.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_6D2306",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the document mentions 'logging_and_tracing_langfuse' in the context of Chunk (pg 4) under Platform Core Services (Azure VNet).",
+    "Pre-conditions": "Access to the document for Module: 7 Architecture Design, Sub-Module: Platform Core Services (Azure VNet).",
+    "Test Steps": [
+      "Locate Chunk on page 4.",
+      "Search for the term 'logging_and_tracing_langfuse' within the content of Chunk.",
+      "Verify if the term is present and in context with Platform Core Services (Azure VNet)."
+    ],
+    "Expected Result": "The term 'logging_and_tracing_langfuse' should be found on page 4, specifically mentioning its relevance to Platform Core Services (Azure VNet).",
+    "Test Data": "Chunk content from page 4 of the document.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_020501",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the document Chunk (pg 4) mentions the entity 'api_gateway_azure_frontdoor' in the context of Platform Core Services (Azure VNet).",
+    "Pre-conditions": "Ensure that you have access to the document 'Chunk' and that page 4 is available for review.",
+    "Test Steps": [
+      "Open Chunk and navigate to page 4.",
+      "Search for the phrase 'api_gateway_azure_frontdoor'.",
+      "Verify that the term 'api_gateway_azure_frontdoor' appears in the context of Platform Core Services (Azure VNet)."
+    ],
+    "Expected Result": "The document should mention the entity 'api_gateway_azure_frontdoor' on page 4 within the section related to Platform Core Services (Azure VNet).",
+    "Test Data": "Document Chunk, specifically page 4 and relevant sections of Platform Core Services (Azure VNet)",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_15FF80",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify if 'secure_http_api_requests' is mentioned in Chunk (pg 4) of the Platform Core Services (Azure VNet) module.",
+    "Pre-conditions": "Access to the document containing Chunk (pg 4) of Module 7, Sub-Module: Platform Core Services (Azure VNet).",
+    "Test Steps": [
+      "Locate Chunk (pg 4) in the specified module.",
+      "Search for the mention of 'secure_http_api_requests' within the content of Chunk (pg 4)."
+    ],
+    "Expected Result": "'secure_http_api_requests' is explicitly mentioned in Chunk (pg 4) of the Platform Core Services (Azure VNet) module.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_F13A88",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the document Chunk (pg 4) mentions the entity 'jwt_bearer_token_authentication' within the context of Platform Core Services (Azure VNet).",
+    "Pre-conditions": "Access to the document Chunk on page 4 and familiarity with Azure VNet architecture.",
+    "Test Steps": [
+      "Locate Page 4 of the document Chunk.",
+      "Search for the phrase 'jwt_bearer_token_authentication' within the context of Platform Core Services (Azure VNet)."
+    ],
+    "Expected Result": "The entity 'jwt_bearer_token_authentication' is mentioned on Page 4 in the section related to Platform Core Services (Azure VNet).",
+    "Test Data": "Document Chunk, specifically page 4, focusing on sections related to Azure VNet and Platform Core Services.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_F25FA2",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the document_management_system is correctly referenced in Chunk (pg 4) of the Architecture Design Module, Sub-Module: Platform Core Services (Azure VNet).",
+    "Pre-conditions": "The Architecture Design document, specifically Chunk (pg 4), must be available for review.",
+    "Test Steps": [
+      "Locate Chunk (pg 4) in the Architecture Design document.",
+      "Search for and confirm that 'document_management_system' is mentioned within this chunk.",
+      "Document the exact location and context of the mention."
+    ],
+    "Expected Result": "'document_management_system' is clearly mentioned on Chunk (pg 4) within the context of Platform Core Services (Azure VNet).",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_458D07",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the Chunk (pg 4) mentions the entity 'restful_json_response' in the context of Platform Core Services (Azure VNet).",
+    "Pre-conditions": "Ensure that the document or module being referred to is accessible and contains the relevant section describing Platform Core Services (Azure VNet).",
+    "Test Steps": [
+      "Locate Chunk (pg 4) in the document.",
+      "Search for mentions of 'restful_json_response' within the context of Platform Core Services (Azure VNet)."
+    ],
+    "Expected Result": "The term 'restful_json_response' should be mentioned at least once in Chunk (pg 4) as part of the description or discussion related to Platform Core Services (Azure VNet).",
+    "Test Data": "Chunk (pg 4) of Module: 7 Architecture Design, Sub-Module: Platform Core Services (Azure VNet)",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_D8AF95",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify if 'auth_session_management' is mentioned in Chunk (pg 4) of the document related to Platform Core Services (Azure VNet)",
+    "Pre-conditions": "Document containing Module: 7 Architecture Design, Sub-Module: Platform Core Services (Azure VNet), and specifically Chunk (pg 4) should be available.",
+    "Test Steps": [
+      "Locate Chunk (pg 4) of the document",
+      "Search for the mention of 'auth_session_management'"
+    ],
+    "Expected Result": "'auth_session_management' is explicitly mentioned in Chunk (pg 4)",
+    "Test Data": "Document content related to Module: 7 Architecture Design, Sub-Module: Platform Core Services (Azure VNet), and specifically Chunk (pg 4)",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_C5B293",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the document Chunk (pg 4) mentions the entity 'data_caching_service' in the context of Platform Core Services (Azure VNet).",
+    "Pre-conditions": "Access to the document Chunk on page 4 and knowledge of the term 'data_caching_service'.",
+    "Test Steps": [
+      "Search for the term 'data_caching_service' on page 4 of the document.",
+      "Verify if the entity is mentioned in relation to Platform Core Services (Azure VNet)."
+    ],
+    "Expected Result": "The term 'data_caching_service' should be found on page 4 and should be related to Platform Core Services, specifically under the sub-module Azure VNet.",
+    "Test Data": "Chunk (pg 4), term: 'data_caching_service', context: 'Platform Core Services (Azure VNet)'",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_CC75A9",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the chunk on page 4 of the document mentions the entity 'tracing_service_langfuse' within the context of Platform Core Services (Azure VNet).",
+    "Pre-conditions": "Ensure access to the document with the architecture design for Module 7, specifically Sub-Module: Platform Core Services (Azure VNet).",
+    "Test Steps": [
+      "Locate page 4 of the document.",
+      "Search for and verify the presence of the entity 'tracing_service_langfuse' within the context of Platform Core Services (Azure VNet)."
+    ],
+    "Expected Result": "The chunk on page 4 should contain a mention of the entity 'tracing_service_langfuse', specifically in relation to Platform Core Services, particularly Azure VNet.",
+    "Test Data": "Document: Architecture Design for Module 7, Sub-Module: Platform Core Services (Azure VNet), Page 4.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_AC437C",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify the presence of 'vector_embedding_model' mention in Chunk (pg 4) within Module: 7 Architecture Design, Sub-Module: Platform Core Services (Azure VNet).",
+    "Pre-conditions": "Access to the document containing Chunk (pg 4), Module: 7 Architecture Design, and Sub-Module: Platform Core Services (Azure VNet).",
+    "Test Steps": [
+      "Open the document and navigate to Chunk (pg 4) within the specified module and sub-module.",
+      "Search for the exact phrase 'vector_embedding_model' in the text.",
+      "Verify that the phrase is mentioned."
+    ],
+    "Expected Result": "The phrase 'vector_embedding_model' is found on Chunk (pg 4) within Module: 7 Architecture Design, Sub-Module: Platform Core Services (Azure VNet).",
+    "Test Data": "Document content of Module: 7 Architecture Design, specifically focusing on Chunk (pg 4) in the section related to Platform Core Services (Azure VNet).",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_BE9D53",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the claim 'Chunk (pg 4) MENTIONS Entity 'postgresql_pgvector'' is accurate in the context of Module: 7 Architecture Design, Sub-Module: Platform Core Services (Azure VNet).",
+    "Pre-conditions": "Ensure access to the document or text containing Chunk pg 4.",
+    "Test Steps": [
+      "Locate Chunk pg 4 within the specified document.",
+      "Search for and identify if 'postgresql_pgvector' is mentioned in Chunk pg 4.",
+      "Document the presence or absence of the entity."
+    ],
+    "Expected Result": "The entity 'postgresql_pgvector' should be present in Chunk pg 4 as claimed.",
+    "Test Data": "Chunk pg 4 from the document related to Module: 7 Architecture Design, Sub-Module: Platform Core Services (Azure VNet).",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_F2644C",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the Chunk (pg 4) contains a mention of 'kubernetes_application_services_aks' in the context of Platform Core Services (Azure VNet).",
+    "Pre-conditions": "Ensure access to the document covering Module: 7 Architecture Design, Sub-Module: Platform Core Services (Azure VNet).",
+    "Test Steps": [
+      "Locate Chunk (pg 4) within the document.",
+      "Search for and confirm the presence of 'kubernetes_application_services_aks' in relation to Azure VNet."
+    ],
+    "Expected Result": "The term 'kubernetes_application_services_aks' is found on Chunk (pg 4) and is associated with a description or reference to Platform Core Services related to Azure VNet.",
+    "Test Data": "Document text of Module: 7 Architecture Design, Sub-Module: Platform Core Services (Azure VNet).",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_D5E4A5",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify if the document Chunk (pg 4) contains the entity 'ai_api_integration_module'",
+    "Pre-conditions": "Access to the document Chunk on page 4 and a method to search for specific text.",
+    "Test Steps": [
+      "Search for the term 'ai_api_integration_module' in Chunk (pg 4).",
+      "Verify if the term is mentioned anywhere in the text."
+    ],
+    "Expected Result": "The entity 'ai_api_integration_module' should be found at least once in the text of Chunk (pg 4).",
+    "Test Data": "Chunk (pg 4)",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_FFF139",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify the presence of 'secure_authenticated_request' in Chunk (pg 4) related to Platform Core Services (Azure VNet)",
+    "Pre-conditions": "Ensure that you have access to Chunk (pg 4) and it includes information about Platform Core Services, specifically Azure VNet.",
+    "Test Steps": [
+      "Locate Chunk (pg 4).",
+      "Search for the mention of 'secure_authenticated_request'."
+    ],
+    "Expected Result": "'secure_authenticated_request' is explicitly mentioned in Chunk (pg 4) within the context of Platform Core Services (Azure VNet).",
+    "Test Data": "Chunk (pg 4), content related to Platform Core Services and Azure VNet.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_EE25C9",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the Chunk (pg 4) of the document mentions the entity 'embedding_requests' in the context of Platform Core Services (Azure VNet).",
+    "Pre-conditions": "Access to the document and understanding of its content, especially the section related to Platform Core Services (Azure VNet).",
+    "Test Steps": [
+      "Locate Chunk (pg 4) of the document.",
+      "Search for the phrase 'embedding_requests' within the context of Platform Core Services (Azure VNet)."
+    ],
+    "Expected Result": "The entity 'embedding_requests' is mentioned in Chunk (pg 4) within the section related to Platform Core Services (Azure VNet).",
+    "Test Data": "Chunk (pg 4) content and relevant sections on Azure VNet and embedding_requests.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_3A3904",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the chunk on page 4 of the document mentions the entity 'translation_documents'.",
+    "Pre-conditions": "The document should be available and the specific page (page 4) should contain relevant text.",
+    "Test Steps": [
+      "Open the document and navigate to page 4.",
+      "Search for the phrase 'translation_documents' within the text on page 4.",
+      "Verify that the entity 'translation_documents' is mentioned."
+    ],
+    "Expected Result": "The entity 'translation_documents' should be found in the text of page 4, confirming its mention according to the claim.",
+    "Test Data": "Document content from page 4",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_C1DD33",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the chunk on page 4 of Module 7, Sub-Module Platform Core Services (Azure VNet) mentions the entity 'chat_completions_streaming_non-streaming'.",
+    "Pre-conditions": "Access to the document containing Module 7, Sub-Module Platform Core Services (Azure VNet), specifically the chunk on page 4.",
+    "Test Steps": [
+      "Locate the chunk on page 4 of Module 7, Sub-Module Platform Core Services (Azure VNet).",
+      "Search for and confirm the presence of the entity 'chat_completions_streaming_non-streaming' in the text.",
+      "Document the location and context of the mentioned entity."
+    ],
+    "Expected Result": "The entity 'chat_completions_streaming_non-streaming' is clearly mentioned on page 4 within the chunk related to Platform Core Services (Azure VNet). The mention provides specific details or descriptions about the entity in context.",
+    "Test Data": "Document containing Module 7, Sub-Module Platform Core Services (Azure VNet), specifically the chunk on page 4.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_83421D",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the documentChunk mentions the entity 'embedding_vectors' as stated in the claim.",
+    "Pre-conditions": "Ensure that the documentChunk from page 4 of the Architecture Design module, Sub-Module: Platform Core Services (Azure VNet), is available for review.",
+    "Test Steps": [
+      "Locate and read the text on page 4 of the Architecture Design module, specifically under the sub-module 'Platform Core Services (Azure VNet).'",
+      "Search for the exact phrase 'embedding_vectors' in the content of the document chunk."
+    ],
+    "Expected Result": "The documentChunk from page 4 under the specified sub-module should contain the exact phrase 'embedding_vectors'.",
+    "Test Data": "Document Chunk from Page 4, Module: Architecture Design, Sub-Module: Platform Core Services (Azure VNet)",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_ED2721",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify if the document mentions 'translation_status' in the context of Platform Core Services (Azure VNet).",
+    "Pre-conditions": "Document Chunk from page 4 is available and searchable.",
+    "Test Steps": [
+      "Search for the term 'translation_status' within the text of Document Chunk on page 4.",
+      "Verify if the term appears in the context of Platform Core Services (Azure VNet)."
+    ],
+    "Expected Result": "The term 'translation_status' is found and directly related to or mentioned in the context of Platform Core Services (Azure VNet) within the text of Document Chunk on page 4.",
+    "Test Data": "Document Chunk from page 4.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_88DA64",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the document mentions 'model_listings' in the context of Platform Core Services (Azure VNet)",
+    "Pre-conditions": "Have access to the document containing page 4 and the section on Platform Core Services (Azure VNet).",
+    "Test Steps": [
+      "Locate page 4 of the document.",
+      "Search for the term 'model_listings' within the text related to Platform Core Services (Azure VNet)."
+    ],
+    "Expected Result": "The term 'model_listings' is mentioned in the context of Platform Core Services (Azure VNet) on page 4 of the document.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_93AF58",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the document Chunk (pg 4) contains a mention of 'azure_ad_tokens_id_access' in the context of Platform Core Services (Azure VNet).",
+    "Pre-conditions": "The document Chunk (pg 4) is available and accessible.",
+    "Test Steps": [
+      "Search for the term 'azure_ad_tokens_id_access' within the document Chunk (pg 4).",
+      "Verify that the term appears in the context of Platform Core Services (Azure VNet)."
+    ],
+    "Expected Result": "The term 'azure_ad_tokens_id_access' is found and mentioned in relation to Platform Core Services, specifically in the context of Azure VNet.",
+    "Test Data": "Document Chunk (pg 4)",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_E48BE9",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the document Chunk (pg 4) mentions the entity 'session_ids' in the context of Platform Core Services (Azure VNet).",
+    "Pre-conditions": "Access to the document Chunk on page 4 and understanding of the content related to Platform Core Services, specifically Azure VNet.",
+    "Test Steps": [
+      "Open the document Chunk and navigate to page 4.",
+      "Search for the term 'session_ids' within the context of Platform Core Services (Azure VNet).",
+      "Verify if the term is mentioned."
+    ],
+    "Expected Result": "The entity 'session_ids' should be mentioned in the context of Platform Core Services, specifically related to Azure VNet on page 4.",
+    "Test Data": "Document Chunk, page 4; content related to Platform Core Services and Azure VNet.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_4629A1",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the document Chunk (pg 4) contains a mention of 'role_claims' within the context of Platform Core Services (Azure VNet).",
+    "Pre-conditions": "Access to the document Chunk on page 4, and familiarity with Azure VNet architecture.",
+    "Test Steps": [
+      "Locate the section or paragraph in Chunk (pg 4) related to Platform Core Services (Azure VNet).",
+      "Search for the term 'role_claims' within that context.",
+      "Verify if the term is mentioned as expected."
+    ],
+    "Expected Result": "The term 'role_claims' should be found and correctly referenced within the discussion of Platform Core Services, specifically related to Azure VNet.",
+    "Test Data": "Document Chunk (pg 4) and its content related to Platform Core Services (Azure VNet).",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_5B30FC",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the chunk on page 4 of the document mentions the entity 'validated_user_context' within the context of Platform Core Services (Azure VNet).",
+    "Pre-conditions": "Access to the document containing the architecture design, specifically the section related to Platform Core Services (Azure VNet), and a search capability for the term 'validated_user_context'.",
+    "Test Steps": [
+      "Locate page 4 of the provided document.",
+      "Search for the entity 'validated_user_context' within the text on page 4.",
+      "Verify that the term is mentioned in the context of Platform Core Services (Azure VNet)."
+    ],
+    "Expected Result": "The term 'validated_user_context' is found and referenced in a sentence or paragraph discussing Platform Core Services, specifically related to Azure Virtual Network (VNet) configurations or services.",
+    "Test Data": "'validated_user_context'",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_32A260",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the document Chunk (pg 4) mentions the Entity 'redis_session_objects' within the context of Platform Core Services (Azure VNet).",
+    "Pre-conditions": "Access to the document Chunk (pg 4) and knowledge of the relevant sections regarding Platform Core Services (Azure VNet).",
+    "Test Steps": [
+      "Locate the section discussing Platform Core Services (Azure VNet) in the document.",
+      "Search for the mention of 'redis_session_objects' within this context."
+    ],
+    "Expected Result": "'redis_session_objects' is mentioned as part of the discussion on Platform Core Services (Azure VNet).",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_03685A",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the document mentions 'use_case_entitlement_lists' in Chunk (pg 4)",
+    "Pre-conditions": "Document containing Chunk (pg 4) is available.",
+    "Test Steps": [
+      "Locate Chunk (pg 4) within the document.",
+      "Search for the phrase 'use_case_entitlement_lists'.",
+      "Verify if the term appears in any text or context."
+    ],
+    "Expected Result": "The phrase 'use_case_entitlement_lists' should be found and mentioned in Chunk (pg 4). If it is not present, an alert message indicating its absence will be logged.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_47AAC2",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify if the document Chunk (pg 4) contains the mentioned entity 'msal_js_azure_ad'.",
+    "Pre-conditions": "Ensure access to the document Chunk on page 4 and familiarity with the terminology used in Platform Core Services (Azure VNet).",
+    "Test Steps": [
+      "Open the document Chunk and navigate to page 4.",
+      "Search for the entity 'msal_js_azure_ad' within the content of the page.",
+      "Verify if the entity is mentioned."
+    ],
+    "Expected Result": "The entity 'msal_js_azure_ad' should be present on page 4 as claimed.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_235CD4",
+    "Module": "7 Architecture Design",
+    "Sub-Module": "**Platform Core Services (Azure VNet)**",
+    "Test Scenario": "Verify that the claim 'Chunk (pg 4) MENTIONS Entity 'usecasecatalog'' is accurate within the context of Module: 7 Architecture Design, Sub-Module: Platform Core Services (Azure VNet).",
+    "Pre-conditions": "Access to the document containing 'Chunk (pg 4)' and verification tools.",
+    "Test Steps": [
+      "Locate 'Chunk (pg 4)' in the document.",
+      "Search for the term 'usecasecatalog' within 'Chunk (pg 4).'",
+      "Confirm if the term is mentioned or referenced."
+    ],
+    "Expected Result": "'usecasecatalog' is found and mentioned in 'Chunk (pg 4)'.",
+    "Test Data": "'Chunk (pg 4)' of the document related to Module: 7 Architecture Design, Sub-Module: Platform Core Services (Azure VNet).",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_7465FE",
+    "Module": "8 Use case Design",
+    "Sub-Module": "**User Accesses the Platform**",
+    "Test Scenario": "Verify that the platform documentation mentions 'https' when describing user access methods.",
+    "Pre-conditions": "The user has access to page 5 of the Chunk module document and the document contains information about user access methods.",
+    "Test Steps": [
+      "Open the Chunk module document (pg 5).",
+      "Search for the term 'https' in the section related to user access methods."
+    ],
+    "Expected Result": "The search should yield at least one mention of 'https' in the context of user access methods, indicating that HTTPS is used or recommended for secure user access.",
+    "Test Data": "Chunk module document (pg 5), search term: 'https'",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_A6CA84",
+    "Module": "8 Use case Design",
+    "Sub-Module": "**User Accesses the Platform**",
+    "Test Scenario": "Verify that the term 'front_end_load_balancer_azure' is mentioned in Chunk (pg 5) during User Access to the Platform.",
+    "Pre-conditions": "The user has access to the platform and is navigating through the documentation or codebase relevant to Module 8, Use case Design, Sub-Module: User Accesses the Platform.",
+    "Test Steps": [
+      "Navigate to Chunk (pg 5) of the document or codebase related to Module 8, Use case Design, Sub-Module: User Accesses the Platform.",
+      "Search for the term 'front_end_load_balancer_azure'.",
+      "Verify that the term is mentioned."
+    ],
+    "Expected Result": "The term 'front_end_load_balancer_azure' is found and mentioned in Chunk (pg 5).",
+    "Test Data": "Chunk (pg 5) of Module 8, Use case Design, Sub-Module: User Accesses the Platform.",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_E093FC",
+    "Module": "8 Use case Design",
+    "Sub-Module": "**User Accesses the Platform**",
+    "Test Scenario": "Verify that the platform documentation mentions 'tls_1_2' in the Chunk (pg 5) section.",
+    "Pre-conditions": "Ensure the latest version of the module document, specifically Chunk (pg 5), is accessible.",
+    "Test Steps": [
+      "Open the module document and navigate to Chunk (pg 5).",
+      "Search for the term 'tls_1_2' in the text.",
+      "Verify if the term 'tls_1_2' is mentioned."
+    ],
+    "Expected Result": "The term 'tls_1_2' should be found within the text of Chunk (pg 5) in the module document.",
+    "Test Data": "",
+    "Priority": "Medium",
+    "Status": "Not Run"
+  },
+  {
+    "TC ID": "TC_88A03F",
+    "Module": "8 Use case Design",
+    "Sub-Module": "**User Accesses the Platform**",
+    "Test Scenario": "Verify that the 'waf_inspection' entity is mentioned in Chunk (pg 5) of the document related to User Accesses the Platform.",
+    "Pre-conditions": "Have access to the document containing Chunk (pg 5), and ensure that it is relevant to the User Accesses the Platform use case.",
+    "Test Steps": [
+      "Locate Chunk (pg 5) in the document.",
+      "Search for the term 'waf_inspection' within the content of Chunk (pg 5).",
+      "Record whether the term is found or not."
+    ],
+    "Expected Result": "The term 'waf_inspection' should be present in Chunk (pg 5) as it relates to the User Accesses the Platform use case.",
+    "Test Data": {
+      "Chunk Location": "Page 5 of the document",
+      "Search Term": "waf_inspection"
+    },
+    "Priority": "Medium",
+    "Status": "Not Run"
+  }
+]

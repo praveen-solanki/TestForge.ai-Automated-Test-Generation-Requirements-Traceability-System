@@ -1,0 +1,259 @@
+{
+  "page": 6,
+  "image": "page_006.png",
+  "result": [
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.1062,
+        "xmax": 0.15879116022099446,
+        "ymax": 0.1164
+      },
+      "text": "**Reuse:**",
+      "type": "Section-header",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.1242,
+        "xmax": 0.9123414364640883,
+        "ymax": 0.1492
+      },
+      "text": "Leverages Azure PaaS, BD LLM Farm, and open-source tools (Langfuse, n8n, pgvector) rather than custom- built equivalents.",
+      "type": "Text",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.1727,
+        "xmax": 0.1754077348066298,
+        "ymax": 0.1852
+      },
+      "text": "**Security:**",
+      "type": "Section-header",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.1898,
+        "xmax": 0.8967491712707182,
+        "ymax": 0.2156
+      },
+      "text": "Zero-trust ingress via Azure Front Door; JWT validation at APIM; RBAC and pod security at AKS level; Key Vault for secrets. Full details in Architecture Design (Section 7).",
+      "type": "Text",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.2398,
+        "xmax": 0.4099745856353591,
+        "ymax": 0.2492
+      },
+      "text": "**Database & data store considerations:**",
+      "type": "Section-header",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.257,
+        "xmax": 0.914617679558011,
+        "ymax": 0.2687
+      },
+      "text": "Multi-store strategy with per-user scoping. Full data store catalogue and schema in Data Design (Section 10).",
+      "type": "Text",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.293,
+        "xmax": 0.3232497237569061,
+        "ymax": 0.3047
+      },
+      "text": "**Error handling & resilience:**",
+      "type": "Section-header",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.14661325966850827,
+        "ymin": 0.3102,
+        "xmax": 0.8489480662983424,
+        "ymax": 0.3219
+      },
+      "text": "• API Management returns structured error responses (4xx/5xx) with correlation IDs for tracing",
+      "type": "List-item",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.14661325966850827,
+        "ymin": 0.3281,
+        "xmax": 0.8367701657458564,
+        "ymax": 0.3391
+      },
+      "text": "• Redis cache miss triggers transparent fallback to PostgreSQL with automatic cache backfill",
+      "type": "List-item",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.14661325966850827,
+        "ymin": 0.3453,
+        "xmax": 0.8045613259668508,
+        "ymax": 0.3563
+      },
+      "text": "• Session expiry (30 min idle) forces re-authentication; prevents stale authorization state",
+      "type": "List-item",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.14661325966850827,
+        "ymin": 0.3625,
+        "xmax": 0.7856685082872927,
+        "ymax": 0.3734
+      },
+      "text": "• Langfuse traces tagged with severity (error, warning, info) for differentiated retention",
+      "type": "List-item",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.3977,
+        "xmax": 0.19213812154696133,
+        "ymax": 0.4094
+      },
+      "text": "**Scalability:**",
+      "type": "Section-header",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.14661325966850827,
+        "ymin": 0.4148,
+        "xmax": 0.8067237569060773,
+        "ymax": 0.4258
+      },
+      "text": "• AKS horizontal pod autoscaling based on CPU/memory utilization for backend services",
+      "type": "List-item",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.14661325966850827,
+        "ymin": 0.4328,
+        "xmax": 0.5722707182320442,
+        "ymax": 0.4437
+      },
+      "text": "• Azure Front Door distributes load across POPs globally",
+      "type": "List-item",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.14661325966850827,
+        "ymin": 0.45,
+        "xmax": 0.6000408839779006,
+        "ymax": 0.4602
+      },
+      "text": "• Redis and Cosmos DB scale independently of compute tier",
+      "type": "List-item",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.14661325966850827,
+        "ymin": 0.4664,
+        "xmax": 0.5888872928176795,
+        "ymax": 0.4758
+      },
+      "text": "• Stateless microservices enable linear horizontal scale-out",
+      "type": "List-item",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.5023,
+        "xmax": 0.26440883977900553,
+        "ymax": 0.5141
+      },
+      "text": "**Dynamic behaviour:**",
+      "type": "Section-header",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.14661325966850827,
+        "ymin": 0.5195,
+        "xmax": 0.5555403314917127,
+        "ymax": 0.5305
+      },
+      "text": "• Silent SSO token acquisition and refresh via MSAL.js",
+      "type": "List-item",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.14661325966850827,
+        "ymin": 0.5367,
+        "xmax": 0.5333469613259668,
+        "ymax": 0.5477
+      },
+      "text": "• SSE streaming for chat completions (stream: true)",
+      "type": "List-item",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.14661325966850827,
+        "ymin": 0.5547,
+        "xmax": 0.5611171270718232,
+        "ymax": 0.5656
+      },
+      "text": "• Rolling deployments with immutable container images",
+      "type": "List-item",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.14661325966850827,
+        "ymin": 0.5719,
+        "xmax": 0.6667348066298343,
+        "ymax": 0.5828
+      },
+      "text": "• Session lifecycle: created on login, flushed on logout or token expiry",
+      "type": "List-item",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.6039,
+        "xmax": 0.3789038674033149,
+        "ymax": 0.6242
+      },
+      "text": "## 6 Design overview",
+      "type": "Section-header",
+      "page_num": 6
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.6305,
+        "xmax": 0.7367292817679557,
+        "ymax": 0.643
+      },
+      "text": "The GeM Platform is organized into six functional layers with two cross-cutting pillars.",
+      "type": "Text",
+      "page_num": 6
+    }
+  ]
+}

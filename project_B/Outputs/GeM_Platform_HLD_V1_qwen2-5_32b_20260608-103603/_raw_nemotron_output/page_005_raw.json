@@ -1,0 +1,336 @@
+{
+  "page": 5,
+  "image": "page_005.png",
+  "result": [
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.0406,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.0852
+      },
+      "text": "**Page 5 of 14** **QST-SWE-20** **BOSCH** # Quality System Template **Object Orientated Design - HLD** **Version 1**",
+      "type": "Page-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.1195,
+        "xmax": 0.3600110497237569,
+        "ymax": 0.1352
+      },
+      "text": "**Guiding DevSecOps principles:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.13102099447513815,
+        "ymin": 0.1398,
+        "xmax": 0.9279337016574585,
+        "ymax": 0.1672
+      },
+      "text": "\\(\\bullet\\) Security by Design - Security controls are embedded at every stage of the SDLC -- not bolted on after development.",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.13102099447513815,
+        "ymin": 0.1688,
+        "xmax": 0.8001226519337017,
+        "ymax": 0.182
+      },
+      "text": "\\(\\bullet\\) Shift Left - Detect defects, vulnerabilities, and misconfigurations as early as possible.",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.13102099447513815,
+        "ymin": 0.1844,
+        "xmax": 0.9134795580110497,
+        "ymax": 0.2102
+      },
+      "text": "\\(\\bullet\\) Automation First- Manual processes are error-prone and non-scalable. Automate everything that can be automated.",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.13102099447513815,
+        "ymin": 0.2133,
+        "xmax": 0.7667756906077349,
+        "ymax": 0.2266
+      },
+      "text": "\\(\\bullet\\) Defence in Depth - No single control is sufficient. Layer multiple security controls.",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.13102099447513815,
+        "ymin": 0.2297,
+        "xmax": 0.8334696132596685,
+        "ymax": 0.2422
+      },
+      "text": "\\(\\bullet\\) Immutable Infrastructure - Never patch running containers. Build new images and replace.",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.13102099447513815,
+        "ymin": 0.2453,
+        "xmax": 0.7100972375690608,
+        "ymax": 0.257
+      },
+      "text": "\\(\\bullet\\) Least Privilege - Grant only the minimum permissions required for a task.",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.13102099447513815,
+        "ymin": 0.2609,
+        "xmax": 0.8111624309392266,
+        "ymax": 0.2734
+      },
+      "text": "\\(\\bullet\\) Traceability & Auditability - Every change must be traceable from commit to production.",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.13102099447513815,
+        "ymin": 0.2766,
+        "xmax": 0.8822950276243094,
+        "ymax": 0.2898
+      },
+      "text": "\\(\\bullet\\) Environment Parity- Dev, staging, and production environments must be as identical as possible.",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.3063,
+        "xmax": 0.38880552486187847,
+        "ymax": 0.3305
+      },
+      "text": "## 4 Design Notations",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.3359,
+        "xmax": 0.9056265193370167,
+        "ymax": 0.3492
+      },
+      "text": "The following diagram types and notations are used throughout this HLD and its companion design artifacts:",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.3531,
+        "xmax": 0.6700353591160221,
+        "ymax": 0.3664
+      },
+      "text": "\\(\\bullet\\) Architecture block diagrams -- layered platform views (Section 6, 7)",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.3703,
+        "xmax": 0.7444685082872927,
+        "ymax": 0.3836
+      },
+      "text": "\\(\\bullet\\) UML sequence diagrams -- user interaction flows, login-to-landing (Section 8)",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.3875,
+        "xmax": 0.6111944751381215,
+        "ymax": 0.4008
+      },
+      "text": "\\(\\bullet\\) Deployment diagrams -- Azure service topology (Section 7)",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.4047,
+        "xmax": 0.6522806629834255,
+        "ymax": 0.418
+      },
+      "text": "\\(\\bullet\\) Technology mapping tables -- solution building blocks (Section 6)",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.4219,
+        "xmax": 0.41885193370165746,
+        "ymax": 0.4352
+      },
+      "text": "\\(\\bullet\\) RACI matrices -- **To be updated**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.4391,
+        "xmax": 0.41885193370165746,
+        "ymax": 0.4531
+      },
+      "text": "\\(\\bullet\\) ADR template -- **To be Updated**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.4695,
+        "xmax": 0.4689292817679558,
+        "ymax": 0.493
+      },
+      "text": "## 5 Design Considerations",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.4984,
+        "xmax": 0.21774585635359114,
+        "ymax": 0.5117
+      },
+      "text": "**Functionality:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.5156,
+        "xmax": 0.914617679558011,
+        "ymax": 0.557
+      },
+      "text": "OpenAI-compatible endpoints from BD LLM Farm (chat, embeddings, models), Azure Document Translation, SSO authentication, role-based access control, and LLM observability via Langfuse. Tool-calling supports agenic frameworks (LangGraph, CrewAI, LangChain).",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.5781,
+        "xmax": 0.19213812154696133,
+        "ymax": 0.5922
+      },
+      "text": "**Reliability:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.5961,
+        "xmax": 0.925657458563536,
+        "ymax": 0.6242
+      },
+      "text": "Azure Front Door provides DDoS protection (L3/L4), WAF (OWASP Top 10), and CDN caching. Redis session management with TTL-based expiration ensures cache-first lookups minimize database load.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.6445,
+        "xmax": 0.183260773480663,
+        "ymax": 0.6586
+      },
+      "text": "**Usability:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.6633,
+        "xmax": 0.9212187845303867,
+        "ymax": 0.6914
+      },
+      "text": "Seamless SSO via MSAL.js with silent token acquisition. Dynamic, role-aware landing page: interactive tiles for accessible use cases, greyed-out tiles with guidance popups for locked ones. Optimized for minimal clicks.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.7109,
+        "xmax": 0.19327624309392266,
+        "ymax": 0.7258
+      },
+      "text": "**Efficiency:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.7289,
+        "xmax": 0.8822950276243094,
+        "ymax": 0.757
+      },
+      "text": "Redis catalog cache (600s TTL) eliminates redundant database queries. CDN serves static assets from nearest POP. API Management enforces per user (100 req/min) and per-BU (1000 req/min) rate limiting.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.7789,
+        "xmax": 0.19657679558011049,
+        "ymax": 0.7922
+      },
+      "text": "**Portability:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.7969,
+        "xmax": 0.8978872928176796,
+        "ymax": 0.8367
+      },
+      "text": "Containerized microservices on AKS with laC-provisioned infrastructure. Environment parity: identical base images and Helm charts across Dev, Staging, and Production; environment-specific values via ConfigMaps/Secrets only.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.8586,
+        "xmax": 0.2843259668508287,
+        "ymax": 0.8727
+      },
+      "text": "**Cohesion & Coupling:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.8766,
+        "xmax": 0.9190563535911602,
+        "ymax": 0.9172
+      },
+      "text": "Microservices are independently deployable (User, Knowledge Base, Data Ingestion, Chat/Query, Monitoring, Langfuse Logging). API Management decouples frontend from backend services. Each service owns its data boundary.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.23663867403314917,
+        "ymin": 0.9211,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.9586
+      },
+      "text": "© This is the exclusive property of BGSW/BGSV. Without their consent, it may not be reproduced or given to third parties. If printed, this document is an uncontrolled copy. 14/04/2026 Internal GeM\\_Platform\\_HLD\\_V1.docx",
+      "type": "Page-footer"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.0398,
+        "xmax": 0.13432154696132595,
+        "ymax": 0.0625
+      },
+      "text": "",
+      "type": "Picture"
+    }
+  ]
+}

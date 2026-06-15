@@ -1,0 +1,316 @@
+{
+  "page": 1,
+  "image": "page_001.png",
+  "result": [
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.0469,
+        "xmax": 0.930096132596685,
+        "ymax": 0.0852
+      },
+      "text": "**BOSCH** # Quality System Template **QST-SWE-20** # Object Orientated Design - HLD **Page 1 of 14 Version 1**",
+      "type": "Page-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.1219,
+        "xmax": 0.3565966850828729,
+        "ymax": 0.1469
+      },
+      "text": "**Status: In Progress**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.1766,
+        "xmax": 0.2843259668508287,
+        "ymax": 0.2211
+      },
+      "text": "**Approved by:** **Released by:**",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.2758,
+        "xmax": 0.6600198895027624,
+        "ymax": 0.2992
+      },
+      "text": "**Internal / Confidential / Strictly Confidential**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.3398,
+        "xmax": 0.45663756906077346,
+        "ymax": 0.3617
+      },
+      "text": "# Document Revision History",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.4828,
+        "xmax": 0.30993370165745854,
+        "ymax": 0.5062
+      },
+      "text": "## Abbreviations",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.5414,
+        "xmax": 0.39665856353591167,
+        "ymax": 0.557
+      },
+      "text": "AD Azure Active Directory",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.5602,
+        "xmax": 0.4444596685082873,
+        "ymax": 0.5734
+      },
+      "text": "ADR Architecture Decision Record",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.5766,
+        "xmax": 0.4221524861878453,
+        "ymax": 0.5906
+      },
+      "text": "AKS Azure Kubernetes Service",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.5938,
+        "xmax": 0.48440773480662985,
+        "ymax": 0.6086
+      },
+      "text": "API Application Programming Interface",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.6109,
+        "xmax": 0.4066740331491712,
+        "ymax": 0.6258
+      },
+      "text": "APIM Azure API Management",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.6289,
+        "xmax": 0.424428729281768,
+        "ymax": 0.643
+      },
+      "text": "ARB Architecture Review Board",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.6469,
+        "xmax": 0.41885193370165746,
+        "ymax": 0.6602
+      },
+      "text": "CDN Content Delivery Network",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.6633,
+        "xmax": 0.5877491712707181,
+        "ymax": 0.6773
+      },
+      "text": "CI/CD Continuous Integration / Continuous Deployment",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.6813,
+        "xmax": 0.45993812154696134,
+        "ymax": 0.6945
+      },
+      "text": "CORS Cross-Origin Resource Sharing",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.6984,
+        "xmax": 0.5211690607734807,
+        "ymax": 0.7117
+      },
+      "text": "CVE Common Vulnerabilities and Exposures",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.7156,
+        "xmax": 0.4388828729281768,
+        "ymax": 0.7289
+      },
+      "text": "DDoS Distributed Denial of Service",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.7328,
+        "xmax": 0.3644497237569061,
+        "ymax": 0.7453
+      },
+      "text": "DR Disaster Recovery",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.7492,
+        "xmax": 0.3644497237569061,
+        "ymax": 0.7633
+      },
+      "text": "HLD High Level Design",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.7672,
+        "xmax": 0.39438232044198895,
+        "ymax": 0.7805
+      },
+      "text": "IaC Infrastructure as ",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.7836,
+        "xmax": 0.47439226519337013,
+        "ymax": 0.7977
+      },
+      "text": "IAM Identity and Access Management",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.8008,
+        "xmax": 0.3621734806629834,
+        "ymax": 0.8148
+      },
+      "text": "JWT JSON Web Token",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.818,
+        "xmax": 0.3977966850828729,
+        "ymax": 0.832
+      },
+      "text": "LLM Large Language Model",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.8352,
+        "xmax": 0.39995911602209944,
+        "ymax": 0.8492
+      },
+      "text": "MCP Model Context Protocol",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.8531,
+        "xmax": 0.42886740331491713,
+        "ymax": 0.8664
+      },
+      "text": "MFA Multi-Factor Authentication",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.8695,
+        "xmax": 0.4610762430939226,
+        "ymax": 0.8836
+      },
+      "text": "MSAL Microsoft Authentication Library",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.8875,
+        "xmax": 0.4010972375690608,
+        "ymax": 0.9016
+      },
+      "text": "OOD Object Oriented Design",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.9062,
+        "xmax": 0.5611171270718232,
+        "ymax": 0.9187
+      },
+      "text": "OWASP Open Worldwide Application Security Project",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.23663867403314917,
+        "ymin": 0.9219,
+        "xmax": 0.930096132596685,
+        "ymax": 0.9586
+      },
+      "text": "© This is the exclusive property of BGSW/BGSV. Without their consent, it may not be reproduced or given to third parties. If printed, this document is an uncontrolled copy. 14/04/2026 Internal GeM\\_Platform\\_HLD\\_V1.docx",
+      "type": "Page-footer"
+    },
+    {
+      "bbox": {
+        "xmin": 0.11099005524861877,
+        "ymin": 0.3625,
+        "xmax": 0.9479646408839778,
+        "ymax": 0.4383
+      },
+      "text": "\\begin{tabular}{cccc}\n**Ver.** & **Date** & **Changed by** & **Modifications** \\\\ 1.0 & 14/04/2026 & GeM Platform Team & Initial HLD from baseline architecture documents \\\\ \\end{tabular}",
+      "type": "Table"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.0422,
+        "xmax": 0.13432154696132595,
+        "ymax": 0.0617
+      },
+      "text": "",
+      "type": "Picture"
+    }
+  ]
+}

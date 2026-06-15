@@ -1,0 +1,336 @@
+{
+  "page": 9,
+  "image": "page_009.png",
+  "result": [
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.0406,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.0844
+      },
+      "text": "**Page 9 of 14** **QST-SWE-20** # Quality System Template **Object Orientated Design - HLD** **Version 1**",
+      "type": "Page-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.0867,
+        "xmax": 0.8990254143646409,
+        "ymax": 0.1297
+      },
+      "text": "Azure AD recognizes the enterprise SSO session and issues ID Token (identity) and Access Token (role claims, use-case entitlements such as SmartTranslate\\_User, BasicChatbot\\_Admin). If expired, redirects to corporate login.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.1469,
+        "xmax": 0.3465812154696133,
+        "ymax": 0.1633
+      },
+      "text": "### Token Decode & API Request",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.1664,
+        "xmax": 0.925657458563536,
+        "ymax": 0.1953
+      },
+      "text": "MSAL.js decodes JWT, extracts roles[]. SPA calls GET /api/usecases?roles=...&env=Prod through Browser \\(\\rightarrow\\) Front Door (WAF) \\(\\rightarrow\\) APIM (JWT validation, rate limiting) \\(\\rightarrow\\) App Service.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.2148,
+        "xmax": 0.37776574585635364,
+        "ymax": 0.2313
+      },
+      "text": "### Catalog Query & Cache Hydration",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.2336,
+        "xmax": 0.9234950276243095,
+        "ymax": 0.2625
+      },
+      "text": "Backend queries UseCaseCatalog (PGSQL) matching roles against configured\\_roles. Returns accessible and locked sets. Free use cases always accessible. Results cached in Redis (SETEX catalog:{userId} 600).",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.2812,
+        "xmax": 0.24654033149171267,
+        "ymax": 0.2969
+      },
+      "text": "### Session Creation",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.3,
+        "xmax": 0.922356906077348,
+        "ymax": 0.3289
+      },
+      "text": "POST /api/session creates server-side session in Redis: { tokenRef, accessibleIds[], ttl }. Flushed on logout or 30-min idle timeout.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.3484,
+        "xmax": 0.28774033149171274,
+        "ymax": 0.3641
+      },
+      "text": "### Dynamic UI Rendering",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.3664,
+        "xmax": 0.925657458563536,
+        "ymax": 0.3961
+      },
+      "text": "Accessible tiles: interactive elements. Locked tiles: greyed-out with guidance popup (description, unlock steps, contact card, pre-filled email). Clicking accessible tile validates session via Redis before launching workspace.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.4102,
+        "xmax": 0.38220441988950277,
+        "ymax": 0.4383
+      },
+      "text": "## 9 Interface Design",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.4523,
+        "xmax": 0.3155104972375691,
+        "ymax": 0.4727
+      },
+      "text": "### 9.1 User Interface",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.4773,
+        "xmax": 0.4521988950276243,
+        "ymax": 0.493
+      },
+      "text": "React SPA hosted on Azure Static Web Apps.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.5109,
+        "xmax": 0.269985635359116,
+        "ymax": 0.5266
+      },
+      "text": "**Key characteristics:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14319889502762428,
+        "ymin": 0.5305,
+        "xmax": 0.6210961325966851,
+        "ymax": 0.5437
+      },
+      "text": "\\(\\bullet\\) SSO login via MSAL.js with Azure AD; silent token acquisition",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14319889502762428,
+        "ymin": 0.5477,
+        "xmax": 0.5555403314917127,
+        "ymax": 0.5609
+      },
+      "text": "\\(\\bullet\\) Role-aware landing page with dynamic tile rendering",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14319889502762428,
+        "ymin": 0.5648,
+        "xmax": 0.6366883977900553,
+        "ymax": 0.5789
+      },
+      "text": "\\(\\bullet\\) Admin view: accessible tiles + consumption cost dashboard link",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14319889502762428,
+        "ymin": 0.582,
+        "xmax": 0.6200718232044199,
+        "ymax": 0.5953
+      },
+      "text": "\\(\\bullet\\) User view: accessible tiles; locked tiles with guidance popups",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14319889502762428,
+        "ymin": 0.5992,
+        "xmax": 0.39882099447513814,
+        "ymax": 0.6125
+      },
+      "text": "\\(\\bullet\\) Responsive,minimal click count",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14319889502762428,
+        "ymin": 0.6164,
+        "xmax": 0.6900662983425415,
+        "ymax": 0.6312
+      },
+      "text": "\\(\\bullet\\) Dynamic UI generation from access token claims (minimal hardcoding)",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.6461,
+        "xmax": 0.39438232044198895,
+        "ymax": 0.6664
+      },
+      "text": "### 9.2 Component Interface",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.6703,
+        "xmax": 0.41668950276243094,
+        "ymax": 0.6844
+      },
+      "text": "**API Gateway (Azure API Management):**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14319889502762428,
+        "ymin": 0.6883,
+        "xmax": 0.778953591160221,
+        "ymax": 0.7008
+      },
+      "text": "\\(\\bullet\\) Deployed in VNet; inbound policies: validate-jwt, rate-limit-by-key, cors, set-header",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14319889502762428,
+        "ymin": 0.7055,
+        "xmax": 0.7234132596685083,
+        "ymax": 0.718
+      },
+      "text": "\\(\\bullet\\) Path-based versioning (/v1/, /v2/); per-BU subscription keys for chargeback",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14319889502762428,
+        "ymin": 0.7227,
+        "xmax": 0.564417679558011,
+        "ymax": 0.7352
+      },
+      "text": "\\(\\bullet\\) Throttling: 100 req/min per user, 1000 req/min per BU",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14319889502762428,
+        "ymin": 0.7398,
+        "xmax": 0.5322088397790055,
+        "ymax": 0.7523
+      },
+      "text": "\\(\\bullet\\) Application Insights integration for request tracing",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.7734,
+        "xmax": 0.228785635359116,
+        "ymax": 0.7898
+      },
+      "text": "**API Endpoints:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.8102,
+        "xmax": 0.23208618784530388,
+        "ymax": 0.825
+      },
+      "text": "**Authentication:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14319889502762428,
+        "ymin": 0.8289,
+        "xmax": 0.7311524861878452,
+        "ymax": 0.8422
+      },
+      "text": "\\(\\bullet\\) GET /api/v1/auth/guide -- Public integration guide (tenant, client IDs, flows)",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14319889502762428,
+        "ymin": 0.8453,
+        "xmax": 0.8523624309392266,
+        "ymax": 0.8594
+      },
+      "text": "\\(\\bullet\\) POST /api/v1/auth/login -- Validate Bearer token; return user context (delegated + app-only)",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14319889502762428,
+        "ymin": 0.8633,
+        "xmax": 0.6177955801104973,
+        "ymax": 0.8766
+      },
+      "text": "\\(\\bullet\\) GET /api/v1/auth/me -- Authenticated user profile from JWT",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.8969,
+        "xmax": 0.14991381215469612,
+        "ymax": 0.9125
+      },
+      "text": "**LLM:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.23663867403314917,
+        "ymin": 0.9211,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.9586
+      },
+      "text": "© This is the exclusive property of BGSW/BGSV. Without their consent, it may not be reproduced or given to third parties. If printed, this document is an uncontrolled copy. 14/04/2026 Internal GeM\\_Platform\\_HLD\\_V1.docx",
+      "type": "Page-footer"
+    }
+  ]
+}

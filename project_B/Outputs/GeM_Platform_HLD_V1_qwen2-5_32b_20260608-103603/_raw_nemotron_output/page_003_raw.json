@@ -1,0 +1,296 @@
+{
+  "page": 3,
+  "image": "page_003.png",
+  "result": [
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.0469,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.0875
+      },
+      "text": "**BOSCH** # Quality System Template **QST-SWE-20** **Object Orientated Design - HLD** **Page 3 of 14 Version 1**",
+      "type": "Page-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.1086,
+        "xmax": 0.39882099447513814,
+        "ymax": 0.1328
+      },
+      "text": "TABLE OF CONTENTS",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.1484,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.1641
+      },
+      "text": "**1 INTRODUCTION ..... 4**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.1859,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.2008
+      },
+      "text": "**2 DESIGN SCOPE ..... 4**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.2195,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.2414
+      },
+      "text": "**3 DESIGN METHODOLOGY ..... 4**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.2555,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.2773
+      },
+      "text": "**4 DESIGN NOTATIONS ..... 5**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.2906,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.3125
+      },
+      "text": "**5 DESIGN CONSIDERATIONS ..... 5**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.325,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.3477
+      },
+      "text": "**6 DESIGN OVERVIEW ..... 6**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.3602,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.382
+      },
+      "text": "**7 ARCHITECTURE DESIGN ..... 7**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.3828,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.4047
+      },
+      "text": "**7.1 Subsystem 1 ..... 8**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.13876022099447513,
+        "ymin": 0.4,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.4195
+      },
+      "text": "7.1.1 Module 1 ..... 8",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.13876022099447513,
+        "ymin": 0.4172,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.4383
+      },
+      "text": "7.1.2 Module 2 ..... 8",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.4508,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.4742
+      },
+      "text": "**8 USE CASE DESIGN ..... 8**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.4844,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.5094
+      },
+      "text": "**9 INTERFACE DESIGN ..... 9**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.11986740331491716,
+        "ymin": 0.507,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.5297
+      },
+      "text": "**9.1 User Interface ..... 9**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.11986740331491716,
+        "ymin": 0.5273,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.5508
+      },
+      "text": "**9.2 Component Interface ..... 9**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.5617,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.5852
+      },
+      "text": "**10 DATA DESIGN ..... 10**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.11986740331491716,
+        "ymin": 0.582,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.607
+      },
+      "text": "**10.1 Database (applicable if Database Design involved) ..... 10**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.11986740331491716,
+        "ymin": 0.6039,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.6281
+      },
+      "text": "**10.2 Data structure (data types, arrays, and structures) ..... 10**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.6383,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.6609
+      },
+      "text": "**11 DESIGN ALTERNATIVES ..... 11**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.6742,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.6969
+      },
+      "text": "**12 DESIGN FEASIBILITY ..... 11**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.7055,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.725
+      },
+      "text": "**13 DESIGN TOOLS USED ..... 12**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.7414,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.7586
+      },
+      "text": "**14 ADDITIONAL HARDWARE AND SOFTWARE REQUIRED ..... 12**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.7727,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.7937
+      },
+      "text": "**15 VERIFICATION CRITERIA ..... 13**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.11986740331491716,
+        "ymin": 0.793,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.8164
+      },
+      "text": "**15.1 Testing Strategy ..... Error! Bookmark not defined.**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.11986740331491716,
+        "ymin": 0.8141,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.8375
+      },
+      "text": "**15.2 Review Strategy ..... Error! Bookmark not defined.**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.8469,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.8703
+      },
+      "text": "**16 TRACEABILITY MATRIX ..... 13**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.8828,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.907
+      },
+      "text": "**17 REFERENCES ..... 14**",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.23880110497237572,
+        "ymin": 0.9133,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.9586
+      },
+      "text": "© This is the exclusive property of BGSW/BGSV. Without their consent, it may not be reproduced or given to third parties. If printed, this document is an uncontrolled copy. 14/04/2026 Internal GeM_Platform_HLD_V1.docx",
+      "type": "Page-footer"
+    }
+  ]
+}

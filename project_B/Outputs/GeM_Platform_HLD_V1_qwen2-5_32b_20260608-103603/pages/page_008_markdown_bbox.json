@@ -1,0 +1,369 @@
+{
+  "page": 8,
+  "image": "page_008.png",
+  "result": [
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.0891,
+        "xmax": 0.2954795580110497,
+        "ymax": 0.1047
+      },
+      "text": "## 7.1 Subsystem 1",
+      "type": "Section-header",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.1117,
+        "xmax": 0.39438232044198895,
+        "ymax": 0.1234
+      },
+      "text": "**Platform Core Services (Azure VNet)**",
+      "type": "Section-header",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.1484,
+        "xmax": 0.7322906077348067,
+        "ymax": 0.1594
+      },
+      "text": "Inputs: HTTPS requests via Front Door/APIM; Bearer tokens (JWT); user documents",
+      "type": "Text",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.1656,
+        "xmax": 0.8400707182320442,
+        "ymax": 0.1766
+      },
+      "text": "Outputs: JSON API responses; session tokens; cached catalog data; Langfuse traces; embeddings",
+      "type": "Text",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.1828,
+        "xmax": 0.5344850828729282,
+        "ymax": 0.1938
+      },
+      "text": "Scope: Platform backbone -- shared across all use cases",
+      "type": "Text",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.2,
+        "xmax": 0.6411270718232045,
+        "ymax": 0.2109
+      },
+      "text": "Reusability: Yes -- all services expose REST APIs for authorized clients",
+      "type": "Text",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.2359,
+        "xmax": 0.42556685082872925,
+        "ymax": 0.2469
+      },
+      "text": "**Microservices within AKS / App Service:**",
+      "type": "Text",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.1476375690607735,
+        "ymin": 0.2531,
+        "xmax": 0.7033823204419889,
+        "ymax": 0.2641
+      },
+      "text": "• User Service -- authentication; stores user & KB metadata (Cosmos DB)",
+      "type": "List-item",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.1476375690607735,
+        "ymin": 0.2695,
+        "xmax": 0.7833922651933702,
+        "ymax": 0.2812
+      },
+      "text": "• Knowledge Base Service -- file uploads (Blob Storage); KB metadata (Cosmos DB)",
+      "type": "List-item",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.1476375690607735,
+        "ymin": 0.2875,
+        "xmax": 0.8712552486187846,
+        "ymax": 0.3117
+      },
+      "text": "• Data Ingestion Service -- document processing; embeddings (PostgreSQL/pgvector); Langfuse",
+      "type": "List-item",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.1476375690607735,
+        "ymin": 0.318,
+        "xmax": 0.9156419889502763,
+        "ymax": 0.3289
+      },
+      "text": "• Chat/Query Service -- RAG: retrieves embeddings, calls LLM Farm, stores chat history (Cosmos DB)",
+      "type": "List-item",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.1476375690607735,
+        "ymin": 0.3352,
+        "xmax": 0.5811480662983426,
+        "ymax": 0.3469
+      },
+      "text": "• Monitoring Service -- queries Langfuse Logging Service",
+      "type": "List-item",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.1476375690607735,
+        "ymin": 0.3531,
+        "xmax": 0.6422651933701657,
+        "ymax": 0.3641
+      },
+      "text": "• Langfuse Logging Service -- aggregates traces from all services",
+      "type": "List-item",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.3836,
+        "xmax": 0.25097900552486185,
+        "ymax": 0.3937
+      },
+      "text": "### 7.1.1 Module 1",
+      "type": "Section-header",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.4039,
+        "xmax": 0.26657127071823206,
+        "ymax": 0.4148
+      },
+      "text": "**AI Layer API Module**",
+      "type": "Section-header",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.4398,
+        "xmax": 0.7878309392265193,
+        "ymax": 0.4508
+      },
+      "text": "Inputs: Authenticated requests; chat messages; embedding requests; translation documents",
+      "type": "Text",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.457,
+        "xmax": 0.9011878453038674,
+        "ymax": 0.468
+      },
+      "text": "Outputs: Chat completions (streaming/non-streaming); embedding vectors; translation status; model listings",
+      "type": "Text",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.4742,
+        "xmax": 0.36991270718232044,
+        "ymax": 0.4852
+      },
+      "text": "Scope: AI gateway for all use cases",
+      "type": "Text",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.4914,
+        "xmax": 0.22434696132596682,
+        "ymax": 0.5023
+      },
+      "text": "Reusability: Yes",
+      "type": "Text",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.5273,
+        "xmax": 0.922356906077348,
+        "ymax": 0.5523
+      },
+      "text": "Provides a unified, OpenAI-compatible interface to BD LLM Farm and Azure AI Services. Supports chat\ncompletions, embeddings, model discovery, and document translation with Langfuse logging on every request.",
+      "type": "Text",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.5719,
+        "xmax": 0.2521171270718232,
+        "ymax": 0.582
+      },
+      "text": "### 7.1.2 Module 2",
+      "type": "Section-header",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.5922,
+        "xmax": 0.3710508287292818,
+        "ymax": 0.6008
+      },
+      "text": "**Authentication & Session Module**",
+      "type": "Section-header",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.6281,
+        "xmax": 0.5666939226519337,
+        "ymax": 0.6391
+      },
+      "text": "Inputs: Azure AD tokens (ID, Access); session IDs; role claims",
+      "type": "Text",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.6453,
+        "xmax": 0.7078209944751381,
+        "ymax": 0.6562
+      },
+      "text": "Outputs: Validated user context; Redis session objects; use-case entitlement lists",
+      "type": "Text",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.6625,
+        "xmax": 0.3710508287292818,
+        "ymax": 0.6742
+      },
+      "text": "Scope: Shared across all use cases",
+      "type": "Text",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.6805,
+        "xmax": 0.22434696132596682,
+        "ymax": 0.6906
+      },
+      "text": "Reusability: Yes",
+      "type": "Text",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.7156,
+        "xmax": 0.8768320441988949,
+        "ymax": 0.7406
+      },
+      "text": "Handles SSO via MSAL.js/Azure AD, JWT validation at APIM, session lifecycle in Redis, and role-based\naccess control against the UseCaseCatalog.",
+      "type": "Text",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.7617,
+        "xmax": 0.37992817679558016,
+        "ymax": 0.7812
+      },
+      "text": "## 8 Use case Design",
+      "type": "Section-header",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.7891,
+        "xmax": 0.7600607734806629,
+        "ymax": 0.8
+      },
+      "text": "The primary use case covers the user journey from login to use-case workspace access.",
+      "type": "Text",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.8063,
+        "xmax": 0.8934486187845304,
+        "ymax": 0.8187
+      },
+      "text": "The sequence diagram is visible here <u>UserInterfaceFlow-Logintolanding-GeM-DocupediaII</u>",
+      "type": "Text",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.825,
+        "xmax": 0.3255259668508288,
+        "ymax": 0.8336
+      },
+      "text": "**User Accesses the Platform**",
+      "type": "Section-header",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.8414,
+        "xmax": 0.8689790055248618,
+        "ymax": 0.8664
+      },
+      "text": "HTTPS request hits Azure Front Door: TLS 1.2 termination, WAF inspection (OWASP Top 10), DDoS\nprotection (L3/L4), CDN cache check. React SPA loads; MSAL.js checks for cached Azure AD session.",
+      "type": "Text",
+      "page_num": 8
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.8914,
+        "xmax": 0.3377038674033149,
+        "ymax": 0.9
+      },
+      "text": "**Silent SSO & Token Issuance**",
+      "type": "Section-header",
+      "page_num": 8
+    }
+  ]
+}

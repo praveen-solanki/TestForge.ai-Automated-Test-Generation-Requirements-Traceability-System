@@ -1,0 +1,17 @@
+REQ-001 | The system must convert single BMP images to PNG format without data loss.
+REQ-002 | The system must convert multiple BMP images to PNG format in batch mode.
+REQ-003 | Image format conversion must preserve pixel content and visual fidelity.
+REQ-004 | The system must generate low-resolution (LR) images from high-resolution (HR) images using bicubic downsampling.
+REQ-005 | Downsampling must preserve the original image aspect ratio.
+REQ-006 | The system must process multiple images during downsampling without failure.
+REQ-007 | Original train/validation/test dataset split counts must be preserved after preprocessing.
+REQ-008 | The system must prevent data leakage between train, validation, and test splits.
+REQ-009 | Corresponding mask files must be copied to the processed output directory when available.
+REQ-010 | Mask filenames must exactly match their corresponding image filenames.
+REQ-011 | The system must generate a metadata CSV file for the processed dataset.
+REQ-012 | The metadata CSV must include all required fields (image path, split, resolution, mask availability).
+REQ-013 | HR images must be validated for expected dimensions prior to processing.
+REQ-014 | The system must detect and report incorrect image dimensions.
+REQ-015 | LR and HR image pairs must be spatially aligned and validated.
+REQ-016 | Images used for SegFormer training must be resized to 512×512 resolution.
+REQ-017 | The dataset preparation pipeline must support complete end-to-end execution without manual intervention.

@@ -1,0 +1,346 @@
+{
+  "page": 10,
+  "image": "page_010.png",
+  "result": [
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.0406,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.0844
+      },
+      "text": "**Page 10 of 14** **QST-SWE-20** # Quality System Template **Object Orientated Design - HLD** **Version 1**",
+      "type": "Page-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.0867,
+        "xmax": 0.7478828729281769,
+        "ymax": 0.1016
+      },
+      "text": "\\(\\bullet\\) GET /api/v1/llm/models -- List registered models (OpenAI-compatible format)",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.1039,
+        "xmax": 0.8878718232044199,
+        "ymax": 0.1187
+      },
+      "text": "\\(\\bullet\\) POST /api/v1/llm/chat/completions -- Chat completion via LLM Farm; supports stream:true (SSE)",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.1383,
+        "xmax": 0.20431602209944752,
+        "ymax": 0.1531
+      },
+      "text": "**Translation:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.157,
+        "xmax": 0.8857093922651934,
+        "ymax": 0.1727
+      },
+      "text": "\\(\\bullet\\) POST /api/v1/translate/{full_path:path} -- Proxy to Azure Document Translation; Langfuse traced",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.1914,
+        "xmax": 0.3710508287292818,
+        "ymax": 0.2062
+      },
+      "text": "**Secrets Management (Key Vault):**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.2102,
+        "xmax": 0.6478419889502762,
+        "ymax": 0.2234
+      },
+      "text": "\\(\\bullet\\) Stores connection strings, Redis keys, API keys, TLS certificates",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.2273,
+        "xmax": 0.7334287292817679,
+        "ymax": 0.2422
+      },
+      "text": "\\(\\bullet\\) Diagnostic logging to Log Analytics; auto-rotation every 90 days (production)",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.2586,
+        "xmax": 0.3110718232044199,
+        "ymax": 0.2828
+      },
+      "text": "## 10Data design",
+      "type": "Title"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.2992,
+        "xmax": 0.7133977900552486,
+        "ymax": 0.3195
+      },
+      "text": "### 10.1 Database (applicable if Database Design involved)",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.3227,
+        "xmax": 0.8467856353591161,
+        "ymax": 0.3383
+      },
+      "text": "The platform uses a polyglot persistence strategy. Each store is selected for its data access pattern:",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.3586,
+        "xmax": 0.32882651933701657,
+        "ymax": 0.3734
+      },
+      "text": "**Azure Cosmos DB (NoSQL):**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.3766,
+        "xmax": 0.8934486187845304,
+        "ymax": 0.4055
+      },
+      "text": "User profiles, Knowledge Base metadata, chat history. Chosen for flexible schema, global distribution, and low-latency point reads.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.425,
+        "xmax": 0.47883093922651937,
+        "ymax": 0.4398
+      },
+      "text": "**Azure Database for PostgreSQL with pgvector:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.443,
+        "xmax": 0.892310497237569,
+        "ymax": 0.4719
+      },
+      "text": "Vector embeddings for semantic search/RAG. Langfuse persistent logging. Chosen for pgvector extension support and relational query capability.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.4922,
+        "xmax": 0.26770939226519336,
+        "ymax": 0.507
+      },
+      "text": "**Azure Blob Storage:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.5102,
+        "xmax": 0.8901480662983426,
+        "ymax": 0.5258
+      },
+      "text": "Uploaded documents, hourly Langfuse trace exports. Chosen for cost-effective unstructured data storage.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.5461,
+        "xmax": 0.28887845303867404,
+        "ymax": 0.5594
+      },
+      "text": "**Azure Cache for Redis:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.5633,
+        "xmax": 0.8912861878453039,
+        "ymax": 0.5906
+      },
+      "text": "Session store (session:{sessionId} → tokenRef, accessibleIds[], TTL) and catalog cache (catalog:{userId}, 600s TTL). Chosen for sub-millisecond latency.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.6117,
+        "xmax": 0.2421016574585635,
+        "ymax": 0.6258
+      },
+      "text": "**Azure AI Search:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.6297,
+        "xmax": 0.741167955801105,
+        "ymax": 0.6445
+      },
+      "text": "Knowledge base search index. Chosen for integrated vector + keyword hybrid search.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.6648,
+        "xmax": 0.38436685082872923,
+        "ymax": 0.6789
+      },
+      "text": "**UseCaseCatalog schema (PGSQL):**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.6828,
+        "xmax": 0.3932441988950276,
+        "ymax": 0.6961
+      },
+      "text": "\\(\\bullet\\) id (INT PK) -- unique identifier",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.7008,
+        "xmax": 0.42772928176795577,
+        "ymax": 0.7133
+      },
+      "text": "\\(\\bullet\\) name (VARCHAR) -- display name",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.718,
+        "xmax": 0.41668950276243094,
+        "ymax": 0.7305
+      },
+      "text": "\\(\\bullet\\) category (VARCHAR) -- grouping",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.7352,
+        "xmax": 0.5322088397790055,
+        "ymax": 0.7477
+      },
+      "text": "\\(\\bullet\\) configured_roles (JSON) -- roles granting access",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.7523,
+        "xmax": 0.4344441988950276,
+        "ymax": 0.7648
+      },
+      "text": "\\(\\bullet\\) message (TEXT) -- denial guidance",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.7695,
+        "xmax": 0.4589138121546961,
+        "ymax": 0.782
+      },
+      "text": "\\(\\bullet\\) environment (TEXT) -- Dev / QA / Prod",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.7875,
+        "xmax": 0.4344441988950276,
+        "ymax": 0.7992
+      },
+      "text": "\\(\\bullet\\) pricing_model (TEXT) -- Free / Paid",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.818,
+        "xmax": 0.7100972375690608,
+        "ymax": 0.8359
+      },
+      "text": "## 10.2 Data structure (data types, arrays, and structures)",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.8398,
+        "xmax": 0.5711325966850829,
+        "ymax": 0.8539
+      },
+      "text": "Principal data contracts exchanged across service boundaries:",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.8758,
+        "xmax": 0.4388828729281768,
+        "ymax": 0.8898
+      },
+      "text": "**UserInfoResponse (/auth/login, /auth/me):**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.8938,
+        "xmax": 0.526632044198895,
+        "ymax": 0.9078
+      },
+      "text": "{ oid, name, email, roles[], scopes, token_type, claims{} }",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.23663867403314917,
+        "ymin": 0.9211,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.9586
+      },
+      "text": "© This is the exclusive property of BGSW/BGSV. Without their consent, it may not be reproduced or given to third parties. If printed, this document is an uncontrolled copy. 14/04/2026 Internal GeM\\_Platform\\_HLD\\_V1.docx",
+      "type": "Page-footer"
+    }
+  ]
+}

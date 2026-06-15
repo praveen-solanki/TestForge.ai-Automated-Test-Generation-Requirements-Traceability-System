@@ -1,0 +1,316 @@
+{
+  "page": 13,
+  "image": "page_013.png",
+  "result": [
+    {
+      "bbox": {
+        "xmin": 0.10427513812154696,
+        "ymin": 0.0492,
+        "xmax": 0.9279337016574585,
+        "ymax": 0.0844
+      },
+      "text": "**Page 13 of 14** **QST-SWE-20** # Quality System Template **Object Orientated Design - HLD** **Version 1**",
+      "type": "Page-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.0883,
+        "xmax": 0.12544419889502761,
+        "ymax": 0.0977
+      },
+      "text": "**AI:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.1062,
+        "xmax": 0.8045613259668508,
+        "ymax": 0.1172
+      },
+      "text": "BD LLM Farm (GPT-4o, GPT-4o-mini, Gemini, Claude, Mistral), Azure AI Service (Translation)",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.1414,
+        "xmax": 0.19543867403314918,
+        "ymax": 0.1523
+      },
+      "text": "**Monitoring:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.1586,
+        "xmax": 0.7679138121546961,
+        "ymax": 0.1703
+      },
+      "text": "Langfuse (self-hosted, VM + PostgreSQL), Application Insights, Log Analytics Workspace",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.1065513812154696,
+        "ymin": 0.1914,
+        "xmax": 0.41771381215469616,
+        "ymax": 0.207
+      },
+      "text": "**15Verification Criteria**",
+      "type": "Title"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.2328,
+        "xmax": 0.3176729281767956,
+        "ymax": 0.2477
+      },
+      "text": "**15.1 Testing Strategy**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.2555,
+        "xmax": 0.20545414364640882,
+        "ymax": 0.2664
+      },
+      "text": "**Unit Testing:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.2727,
+        "xmax": 0.9056265193370167,
+        "ymax": 0.2969
+      },
+      "text": "Framework: pytest. Minimum 80% line coverage enforced as CI quality gate. GeM 2UT extension used for Al-assisted test generation.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.3031,
+        "xmax": 0.41111270718232046,
+        "ymax": 0.3141
+      },
+      "text": "Dependency & Vulnerability Scanning:",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.3211,
+        "xmax": 0.911203314917127,
+        "ymax": 0.3453
+      },
+      "text": "Dependencies pinned via uv.lock. pip-audit / safety run pre-push. CI blocks merge on CRITICAL/HIGH CVEs (Grype / Snyk). SBOM generated per build (syft / cyclonedx-bom).",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.3695,
+        "xmax": 0.35329613259668513,
+        "ymax": 0.3812
+      },
+      "text": "**Static Analysis &  Quality:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.3875,
+        "xmax": 0.9234950276243095,
+        "ymax": 0.4125
+      },
+      "text": "Linting (ruff), formatting (black/ruff-format), type checking (mypy). SonarQube quality gate: 0 new bugs/vulnerabilities, ≤3% duplication, maintainability ≥ A. Cyclomatic complexity ≤10, cognitive complexity ≤15.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.4367,
+        "xmax": 0.2599701657458564,
+        "ymax": 0.4453
+      },
+      "text": "**Pre-Commit Hooks:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.4539,
+        "xmax": 0.9134795580110497,
+        "ymax": 0.4789
+      },
+      "text": "Mandatory .pre-commit-config.yaml: ruff, ruff-format, mypy, gitleaks, pytest (coverage gate). CI also runs pre- commit run --all-files as a backstop.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.5031,
+        "xmax": 0.2599701657458564,
+        "ymax": 0.5125
+      },
+      "text": "**Test Environments:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.5203,
+        "xmax": 0.9090408839779006,
+        "ymax": 0.5453
+      },
+      "text": "Dev, QA, Production with environment parity (same base images, Helm charts). Environment-specific values only via ConfigMaps/Secrets.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.5656,
+        "xmax": 0.3166486187845304,
+        "ymax": 0.5813
+      },
+      "text": "**15.2 Review Strategy**",
+      "type": "Title"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.5883,
+        "xmax": 0.20545414364640882,
+        "ymax": 0.5969
+      },
+      "text": "**HLD Review:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.6055,
+        "xmax": 0.8568011049723756,
+        "ymax": 0.6305
+      },
+      "text": "This document is reviewed by the Architecture Review Board (ARB) as part of the bi-weekly cadence. Approval requires sign-off from Platform Architect and Security Manager.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.6547,
+        "xmax": 0.32768839779005526,
+        "ymax": 0.6664
+      },
+      "text": "**Pull Request Requirements:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.1487756906077348,
+        "ymin": 0.6727,
+        "xmax": 0.5067149171270718,
+        "ymax": 0.6836
+      },
+      "text": "• Target dev branch; never push directly to main",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.1487756906077348,
+        "ymin": 0.6898,
+        "xmax": 0.537785635359116,
+        "ymax": 0.7
+      },
+      "text": "• Minimum: 1 peer reviewer + 1 Tech Lead approver",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.1487756906077348,
+        "ymin": 0.707,
+        "xmax": 0.6978055248618784,
+        "ymax": 0.718
+      },
+      "text": "• uv.lock changes must document dependency rationale in PR description",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.7422,
+        "xmax": 0.2576939226519337,
+        "ymax": 0.7531
+      },
+      "text": "**Exception process:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.7594,
+        "xmax": 0.9123414364640883,
+        "ymax": 0.7844
+      },
+      "text": "Waivers for quality gates require ARB approval (max 90 days). CRITICAL vulnerabilities and secret exposure are non-negotiable blockers with no waiver path.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.1065513812154696,
+        "ymin": 0.8047,
+        "xmax": 0.40325966850828726,
+        "ymax": 0.825
+      },
+      "text": "**16Traceability Matrix**",
+      "type": "Title"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.8328,
+        "xmax": 0.46449060773480666,
+        "ymax": 0.8445
+      },
+      "text": "Requirements baseline: <u>GeM_Requirement_doc</u>",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.8688,
+        "xmax": 0.4433215469613259,
+        "ymax": 0.8797
+      },
+      "text": "**Traceability mechanisms: (TO be updated)**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.23880110497237572,
+        "ymin": 0.9234,
+        "xmax": 0.9279337016574585,
+        "ymax": 0.9563
+      },
+      "text": "© This is the exclusive property of BGSW/BGSV. Without their consent, it may not be reproduced or given to third parties. If printed, this document is an uncontrolled copy. 14/04/2026 Internal GeM_Platform_HLD_V1.docx",
+      "type": "Page-footer"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.0422,
+        "xmax": 0.13215911602209945,
+        "ymax": 0.0609
+      },
+      "text": "",
+      "type": "Picture"
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "page": 4,
+  "image": "page_004.png",
+  "result": [
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.0406,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.0852
+      },
+      "text": "**Page 4 of 14** **QST-SWE-20** **BOSCH** # Quality System Template **Object Orientated Design - HLD** **Version 1**",
+      "type": "Page-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.1,
+        "xmax": 0.3232497237569061,
+        "ymax": 0.125
+      },
+      "text": "## 1 Introduction",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.1289,
+        "xmax": 0.9234950276243095,
+        "ymax": 0.1578
+      },
+      "text": "The GeM Platform provides a standardized, enterprise-grade foundation for building, deploying, and operating Generative AI applications within Bosch.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.1602,
+        "xmax": 0.9101790055248619,
+        "ymax": 0.2023
+      },
+      "text": "This High-Level Design document describes the overall architecture, subsystem decomposition, interface contracts, data design, and verification strategy for the GeM Platform. It serves as the reference architecture for all teams developing on or integrating with the platform.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.2047,
+        "xmax": 0.9190563535911602,
+        "ymax": 0.2469
+      },
+      "text": "The platform follows a microservices architecture using Azure PaaS services, Langfuse for LLM observability, and pgvector for semantic search. The architecture supports RAG-based use cases and will evolve to accommodate additional AI services and agent workflow creation tools.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.25,
+        "xmax": 0.5533779005524863,
+        "ymax": 0.2648
+      },
+      "text": "Requirements baseline: GeM\\_Detailed\\_Requirements.docx.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.2805,
+        "xmax": 0.3444187845303867,
+        "ymax": 0.3055
+      },
+      "text": "## 2 Design Scope",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.3102,
+        "xmax": 0.183260773480663,
+        "ymax": 0.3234
+      },
+      "text": "**In-scope:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.3273,
+        "xmax": 0.7000817679558011,
+        "ymax": 0.3406
+      },
+      "text": "• User Interface layer (React SPA, SSO, dynamic use-case tile rendering)",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.3453,
+        "xmax": 0.5578165745856354,
+        "ymax": 0.3578
+      },
+      "text": "• Agents & Orchestration layer (n8n, Langfuse tracing)",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.3625,
+        "xmax": 0.5699944751381215,
+        "ymax": 0.375
+      },
+      "text": "• AI Layer (BD LLM Farm, Azure AI Translation Service)",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.3797,
+        "xmax": 0.7355911602209945,
+        "ymax": 0.3922
+      },
+      "text": "• Tools layer (MCP, Connectors for JIRA/Docupedia/SharePoint, Web Search)",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.3961,
+        "xmax": 0.835632044198895,
+        "ymax": 0.4094
+      },
+      "text": "• Data Store layer (Cosmos DB, Blob Storage, AI Search, PostgreSQL with pgvector, Redis)",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.4133,
+        "xmax": 0.5088773480662984,
+        "ymax": 0.4266
+      },
+      "text": "• Infrastructure layer (AKS, Azure DevOps, IaC)",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.4313,
+        "xmax": 0.6156331491712708,
+        "ymax": 0.4437
+      },
+      "text": "• Cross-cutting: Security & Compliance, Monitoring & Analytics",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.4656,
+        "xmax": 0.2154696132596685,
+        "ymax": 0.4797
+      },
+      "text": "**Out of scope:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.4844,
+        "xmax": 0.7145359116022099,
+        "ymax": 0.4961
+      },
+      "text": "• Individual use-case application logic (e.g., Smart Translate business rules)",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.5016,
+        "xmax": 0.4855458563535912,
+        "ymax": 0.5141
+      },
+      "text": "• End-user training and operational runbooks",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.518,
+        "xmax": 0.6089182320441989,
+        "ymax": 0.5312
+      },
+      "text": "• BD LLM Farm internal architecture (consumed as a service)",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.5539,
+        "xmax": 0.2599701657458564,
+        "ymax": 0.5664
+      },
+      "text": "**Known constraints:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.5719,
+        "xmax": 0.9023259668508287,
+        "ymax": 0.5836
+      },
+      "text": "• Architecture is work-in-progress; subject to evolution for agent workflows and additional AI services.",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.5883,
+        "xmax": 0.9190563535911602,
+        "ymax": 0.6156
+      },
+      "text": "• Several UI components are partially implemented for demonstration; see Implementation Status in the UI Flow specification (Ref 4).",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.632,
+        "xmax": 0.4433215469613259,
+        "ymax": 0.6562
+      },
+      "text": "## 3 Design Methodology",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.6602,
+        "xmax": 0.9245193370165745,
+        "ymax": 0.6883
+      },
+      "text": "The platform is developed using a microservices architecture pattern combined with DevSecOps practices and trunk-based development.",
+      "type": "Text"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.7102,
+        "xmax": 0.28774033149171274,
+        "ymax": 0.7242
+      },
+      "text": "**Development process:**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.7289,
+        "xmax": 0.6067558011049724,
+        "ymax": 0.7414
+      },
+      "text": "• Trunk-based development with short-lived feature branches",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.7461,
+        "xmax": 0.5844486187845304,
+        "ymax": 0.7586
+      },
+      "text": "• Agile/Scrum sprints with weekly platform demonstrations",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.10097458563535913,
+        "ymin": 0.7805,
+        "xmax": 0.3766276243093923,
+        "ymax": 0.7945
+      },
+      "text": "**Branch naming convention (WIP):**",
+      "type": "Section-header"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.7984,
+        "xmax": 0.40325966850828726,
+        "ymax": 0.8109
+      },
+      "text": "• feature/\\<ticket-id\\>--\\<short-desc\\>",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.8156,
+        "xmax": 0.3955204419889503,
+        "ymax": 0.8281
+      },
+      "text": "• bugfix/\\<ticket-id\\>--\\<short-desc\\>",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.8336,
+        "xmax": 0.3910817679558011,
+        "ymax": 0.8453
+      },
+      "text": "• hotfix/\\<ticket-id\\>--\\<short-desc\\>",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.8508,
+        "xmax": 0.29775580110497235,
+        "ymax": 0.8625
+      },
+      "text": "• release/\\<version\\>",
+      "type": "List-item"
+    },
+    {
+      "bbox": {
+        "xmin": 0.23663867403314917,
+        "ymin": 0.9211,
+        "xmax": 0.9312342541436465,
+        "ymax": 0.9578
+      },
+      "text": "© This is the exclusive property of BGSW/BGSV. Without their consent, it may not be reproduced or given to third parties. If printed, this document is an uncontrolled copy. 14/04/2026 Internal GeM\\_Platform\\_HLD\\_V1.docx",
+      "type": "Page-footer"
+    }
+  ]
+}

@@ -1,0 +1,2528 @@
+{
+  "doc_name": "GeM_Platform_HLD_V3_20260603-122003.pdf",
+  "tool_mode": "markdown_bbox",
+  "total_pages": 7,
+  "doc_metadata": {
+    "doc_name": "GeM_Platform_HLD_V3_20260603-122003",
+    "total_pages": 7,
+    "version": "1",
+    "copyright": "\u00a9 This is the exclusive property of BGSW/BGSV",
+    "internal_id": "GeM\\_Platform\\_HLD\\_V1.docx",
+    "date": "14/04/2026"
+  },
+  "page_metadata": {
+    "1": {
+      "page": 1,
+      "header_text": "**Page 4 of 14** **QST-SWE-20** **BOSCH** # Quality System Template **Object Orientated Design - HLD** **Version 1**"
+    },
+    "2": {
+      "page": 2,
+      "header_text": "**Page 5 of 14** **QST-SWE-20** **BOSCH** # Quality System Template **Object Orientated Design - HLD** **Version 1**"
+    },
+    "3": {
+      "page": 3,
+      "header_text": "**Page 6 of 14** **QST-SWE-20** **BOSCH** # Quality System Template **Object Orientated Design - HLD** **Version 1**"
+    },
+    "4": {
+      "page": 4,
+      "header_text": "**Page 7 of 14** **QST-SWE-20** **BOSCH** # Quality System Template **Object Orientated Design - HLD** **Version 1**"
+    },
+    "5": {
+      "page": 5,
+      "header_text": "**Page 8 of 14** **QST-SWE-20** **BOSCH** **Quality System Template** **Object Orientated Design - HLD** **Version 1**"
+    },
+    "6": {
+      "page": 6,
+      "header_text": "**Page 9 of 14** **QST-SWE-20** # Quality System Template **Object Orientated Design - HLD** **Version 1**"
+    },
+    "7": {
+      "page": 7,
+      "header_text": "**Page 10 of 14** **QST-SWE-20** # Quality System Template **Object Orientated Design - HLD** **Version 1**"
+    }
+  },
+  "section_map": {},
+  "chunks": [
+    {
+      "chunk_type": "Concept Declaration",
+      "body": "The GeM Platform provides a standardized, enterprise-grade foundation for building, deploying, and operating Generative AI applications within Bosch. This High-Level Design document describes the overall architecture, subsystem decomposition, interface contracts, data design, and verification strategy for the GeM Platform. It serves as the reference architecture for all teams developing on or integrating with the platform. The platform follows a microservices architecture using Azure PaaS services, Langfuse for LLM observability, and pgvector for semantic search. The architecture supports RAG-based use cases and will evolve to accommodate additional AI services and agent workflow creation tools. Requirements baseline: GeM\\_Detailed\\_Requirements.docx.",
+      "metadata": {
+        "section_title": "1 Introduction",
+        "subsection_title": null,
+        "page": 1,
+        "cadence_completeness": 1.0,
+        "all_subsections": []
+      },
+      "embed_text": "Section: 1 Introduction | Subsections:  | Body: The GeM Platform provides a standardized, enterprise-grade foundation for building, deploying, and operating Generative AI applications within Bosch. ..."
+    },
+    {
+      "chunk_type": "List-Block",
+      "body": "[Subsection: **In-scope:**]\n- \\(\\bullet\\) User Interface layer (React SPA, SSO, dynamic use-case tile rendering)\n- \\(\\bullet\\) Agents & Orchestration layer (n8n, Langfuse tracing)\n- \\(\\bullet\\) AI Layer (BD LLM Farm, Azure AI Translation Service)\n- \\(\\bullet\\) Tools layer (MCP, Connectors for JIRA/Docupedia/SharePoint, Web Search)\n- \\(\\bullet\\) Data Store layer (Cosmos DB, Blob Storage, AI Search, PostgreSQL with pgvector, Redis)\n- \\(\\bullet\\) Infrastructure layer (AKS, Azure DevOps, IaC)\n- \\(\\bullet\\) Cross-cutting: Security & Compliance, Monitoring & Analytics\n\n[Subsection: **Out of scope:**]\n- \\(\\bullet\\) Individual use-case application logic (e.g., Smart Translate business rules)\n- \\(\\bullet\\) End-user training and operational runbooks\n- \\(\\bullet\\) BD LLM Farm internal architecture (consumed as a service)\n\n[Subsection: **Known constraints:**]\n- \\(\\bullet\\) Architecture is work-in-progress; subject to evolution for agent workflows and additional AI services.\n- \\(\\bullet\\) Several UI components are partially implemented for demonstration; see Implementation Status in the UI Flow specification (Ref 4).",
+      "metadata": {
+        "section_title": "2 Design Scope",
+        "subsection_title": "**In-scope:**",
+        "page": 1,
+        "cadence_completeness": 1.0,
+        "all_subsections": [
+          "**In-scope:**",
+          "**Out of scope:**",
+          "**Known constraints:**"
+        ]
+      },
+      "embed_text": "Section: 2 Design Scope | Subsections: **In-scope:**, **Out of scope:**, **Known constraints:** | Body: [Subsection: **In-scope:**]\n- \\(\\bullet\\) User Interface layer (React SPA, SSO, dynamic use-case tile rendering)\n- \\(\\bullet\\) Agents & Orchestration ..."
+    },
+    {
+      "chunk_type": "List Block",
+      "body": "The platform is developed using a microservices architecture pattern combined with DevSecOps practices and trunk-based development.\n\n[Subsection: **Development process:**]\n- \\(\\bullet\\) Trunk-based development with short-lived feature branches\n- \\(\\bullet\\) Agile/Scrum sprints with weekly platform demonstrations\n\n[Subsection: **Branch naming convention (WIP):**]\n- \\(\\bullet\\) feature/\\<ticket-id\\>--\\<short-desc\\>\n- \\(\\bullet\\) bugfix/\\<ticket-id\\>--\\<short-desc\\>\n- \\(\\bullet\\) hotfix/\\<ticket-id\\>--\\<short-desc\\>\n- \\(\\bullet\\) release/\\<version\\>\n\n[Subsection: **Guiding DevSecOps principles:**]\n- \\(\\bullet\\) Security by Design - Security controls are embedded at every stage of the SDLC -- not bolted on after development.\n- \\(\\bullet\\) Shift Left - Detect defects, vulnerabilities, and misconfigurations as early as possible.\n- \\(\\bullet\\) Automation First- Manual processes are error-prone and non-scalable. Automate everything that can be automated.\n- \\(\\bullet\\) Defence in Depth - No single control is sufficient. Layer multiple security controls.\n- \\(\\bullet\\) Immutable Infrastructure - Never patch running containers. Build new images and replace.\n- \\(\\bullet\\) Least Privilege - Grant only the minimum permissions required for a task.\n- \\(\\bullet\\) Traceability & Auditability - Every change must be traceable from commit to production.\n- \\(\\bullet\\) Environment Parity- Dev, staging, and production environments must be as identical as possible.",
+      "metadata": {
+        "section_title": "3 Design Methodology",
+        "subsection_title": "**Development process:**",
+        "page": 1,
+        "cadence_completeness": 1.0,
+        "all_subsections": [
+          "**Development process:**",
+          "**Branch naming convention (WIP):**",
+          "**Guiding DevSecOps principles:**"
+        ]
+      },
+      "embed_text": "Section: 3 Design Methodology | Subsections: **Development process:**, **Branch naming convention (WIP):**, **Guiding DevSecOps principles:** | Body: The platform is developed using a microservices architecture pattern combined with DevSecOps practices and trunk-based development.\n\n[Subsection: **De..."
+    },
+    {
+      "chunk_type": "List-Block",
+      "body": "- \\(\\bullet\\) Architecture block diagrams -- layered platform views (Section 6, 7)\n- \\(\\bullet\\) UML sequence diagrams -- user interaction flows, login-to-landing (Section 8)\n- \\(\\bullet\\) Deployment diagrams -- Azure service topology (Section 7)\n- \\(\\bullet\\) Technology mapping tables -- solution building blocks (Section 6)\n- \\(\\bullet\\) RACI matrices -- **To be updated**\n- \\(\\bullet\\) ADR template -- **To be Updated**\n\nThe following diagram types and notations are used throughout this HLD and its companion design artifacts:",
+      "metadata": {
+        "section_title": "4 Design Notations",
+        "subsection_title": null,
+        "page": 2,
+        "cadence_completeness": 1.0,
+        "all_subsections": []
+      },
+      "embed_text": "Section: 4 Design Notations | Subsections:  | Body: - \\(\\bullet\\) Architecture block diagrams -- layered platform views (Section 6, 7)\n- \\(\\bullet\\) UML sequence diagrams -- user interaction flows, logi..."
+    },
+    {
+      "chunk_type": "Concept Declaration",
+      "body": "[Subsection: **Functionality:**]\nOpenAI-compatible endpoints from BD LLM Farm (chat, embeddings, models), Azure Document Translation, SSO authentication, role-based access control, and LLM observability via Langfuse. Tool-calling supports agenic frameworks (LangGraph, CrewAI, LangChain).\n\n[Subsection: **Reliability:**]\nAzure Front Door provides DDoS protection (L3/L4), WAF (OWASP Top 10), and CDN caching. Redis session management with TTL-based expiration ensures cache-first lookups minimize database load.\n\n[Subsection: **Usability:**]\nSeamless SSO via MSAL.js with silent token acquisition. Dynamic, role-aware landing page: interactive tiles for accessible use cases, greyed-out tiles with guidance popups for locked ones. Optimized for minimal clicks.\n\n[Subsection: **Efficiency:**]\nRedis catalog cache (600s TTL) eliminates redundant database queries. CDN serves static assets from nearest POP. API Management enforces per user (100 req/min) and per-BU (1000 req/min) rate limiting.\n\n[Subsection: **Portability:**]\nContainerized microservices on AKS with laC-provisioned infrastructure. Environment parity: identical base images and Helm charts across Dev, Staging, and Production; environment-specific values via ConfigMaps/Secrets only.\n\n[Subsection: **Cohesion & Coupling:**]\nMicroservices are independently deployable (User, Knowledge Base, Data Ingestion, Chat/Query, Monitoring, Langfuse Logging). API Management decouples frontend from backend services. Each service owns its data boundary.\n\n[Subsection: **Reuse:**]\nLeverages Azure PaaS, BD LLM Farm, and open-source tools (Langfuse, n8n, pgvector) rather than custom- built equivalents.\n\n[Subsection: **Security:**]\nZero-trust ingress via Azure Front Door; JWT validation at APIM; RBAC and pod security at AKS level; Key Vault for secrets. Full details in Architecture Design (Section 7).\n\n[Subsection: **Database & data store considerations:**]\nMulti-store strategy with per-user scoping. Full data store catalogue and schema in Data Design (Section 10).",
+      "metadata": {
+        "section_title": "5 Design Considerations",
+        "subsection_title": "**Functionality:**",
+        "page": 2,
+        "cadence_completeness": 1.0,
+        "all_subsections": [
+          "**Functionality:**",
+          "**Reliability:**",
+          "**Usability:**",
+          "**Efficiency:**",
+          "**Portability:**",
+          "**Cohesion & Coupling:**",
+          "**Reuse:**",
+          "**Security:**",
+          "**Database & data store considerations:**"
+        ]
+      },
+      "embed_text": "Section: 5 Design Considerations | Subsections: **Functionality:**, **Reliability:**, **Usability:**, **Efficiency:**, **Portability:**, **Cohesion & Coupling:**, **Reuse:**, **Security:**, **Database & data store considerations:** | Body: [Subsection: **Functionality:**]\nOpenAI-compatible endpoints from BD LLM Farm (chat, embeddings, models), Azure Document Translation, SSO authenticati..."
+    },
+    {
+      "chunk_type": "List-Block",
+      "body": "[Subsection: **Error handling & resilience:**]\n- \u2022 API Management returns structured error responses (4xx/5xx) with correlation IDs for tracing\n- \u2022 Redis cache miss triggers transparent fallback to PostgreSQL with automatic cache backfill\n- \u2022 Session expiry (30 min idle) forces re-authentication; prevents stale authorization state\n- \u2022 Langfuse traces tagged with severity (error, warning, info) for differentiated retention\n\n[Subsection: **Scalability:**]\n- \u2022 AKS horizontal pod autoscaling based on CPU/memory utilization for backend services\n- \u2022 Azure Front Door distributes load across POPs globally\n- \u2022 Redis and Cosmos DB scale independently of compute tier\n- \u2022 Stateless microservices enable linear horizontal scale-out\n\n[Subsection: **Dynamic behaviour:**]\n- \u2022 Silent SSO token acquisition and refresh via MSAL.js\n- \u2022 SSE streaming for chat completions (stream: true)\n- \u2022 Rolling deployments with immutable container images\n- \u2022 Session lifecycle: created on login, flushed on logout or token expiry",
+      "metadata": {
+        "section_title": "5 Design Considerations",
+        "subsection_title": "**Error handling & resilience:**",
+        "page": 3,
+        "cadence_completeness": 1.0,
+        "all_subsections": [
+          "**Error handling & resilience:**",
+          "**Scalability:**",
+          "**Dynamic behaviour:**"
+        ]
+      },
+      "embed_text": "Section: 5 Design Considerations | Subsections: **Error handling & resilience:**, **Scalability:**, **Dynamic behaviour:** | Body: [Subsection: **Error handling & resilience:**]\n- \u2022 API Management returns structured error responses (4xx/5xx) with correlation IDs for tracing\n- \u2022 Re..."
+    },
+    {
+      "chunk_type": "List Block",
+      "body": "The GeM Platform is organized into six functional layers with two cross-cutting pillars.\n\n[Subsection: **Layer 1 \u2013 User Interface**]\nEntry points for end users via Chat, API, and Application interfaces. Technology: Azure Static Web Apps, Azure App Service, REST.\n\n[Subsection: **Layer 2 \u2013 Agents & Orchestration**]\nWorkflow creation leveraging platform tools, APIs, and AI services. Technology: n8n, Langfuse.\n\n[Subsection: **Layer 3 \u2013 AI Layer**]\nLLM backbone (BD LLM Farm: GPT, Gemini, Claude etc.), Open Source LLMs and SLMs and AI services (Azure Translation). OpenAI-compatible endpoints with tool-calling support.\n\n[Subsection: **Layer 4 \u2013 Tools**]\nMCP, Connectors (JIRA, Docupedia, SharePoint), Web Search.\n\n[Subsection: **Layer 5 \u2013 Data Store**]\nPersistence via Cosmos DB, Blob Storage, AI Search, PostgreSQL/pgvector, Redis. Details in Section 10.\n\n[Subsection: **Layer 6 \u2013 Infrastructure**]\nAKS, Azure DevOps, IaC \u2014 container orchestration, CI/CD, backup & DR, autoscaling, monitoring.\n\n[Subsection: **Cross-Cutting Pillar A \u2013 Security & Compliance**]\nGuardrails, IAM (SSO, RBAC, MFA), API Management (rate limiting, policies), Key Vault.\n\n[Subsection: **Cross-Cutting Pillar B \u2013 Monitoring & Analytics**]\nUsage monitoring, cost analytics, model governance, agent tracing (self-hosted Langfuse).",
+      "metadata": {
+        "section_title": "6 Design overview",
+        "subsection_title": "**Layer 1 \u2013 User Interface**",
+        "page": 3,
+        "cadence_completeness": 1.0,
+        "all_subsections": [
+          "**Layer 1 \u2013 User Interface**",
+          "**Layer 2 \u2013 Agents & Orchestration**",
+          "**Layer 3 \u2013 AI Layer**",
+          "**Layer 4 \u2013 Tools**",
+          "**Layer 5 \u2013 Data Store**",
+          "**Layer 6 \u2013 Infrastructure**",
+          "**Cross-Cutting Pillar A \u2013 Security & Compliance**",
+          "**Cross-Cutting Pillar B \u2013 Monitoring & Analytics**"
+        ]
+      },
+      "embed_text": "Section: 6 Design overview | Subsections: **Layer 1 \u2013 User Interface**, **Layer 2 \u2013 Agents & Orchestration**, **Layer 3 \u2013 AI Layer**, **Layer 4 \u2013 Tools**, **Layer 5 \u2013 Data Store**, **Layer 6 \u2013 Infrastructure**, **Cross-Cutting Pillar A \u2013 Security & Compliance**, **Cross-Cutting Pillar B \u2013 Monitoring & Analytics** | Body: The GeM Platform is organized into six functional layers with two cross-cutting pillars.\n\n[Subsection: **Layer 1 \u2013 User Interface**]\nEntry points for ..."
+    },
+    {
+      "chunk_type": "Concept Declaration",
+      "body": "This section decomposes the platform into its constituent subsystems and modules within the Azure deployment topology. (WIP)\n\n[Subsection: **Platform Core Services (Azure VNet)**]\n- \u2022 User Service \u2014 authentication; stores user & KB metadata (Cosmos DB)\n- \u2022 Knowledge Base Service \u2014 file uploads (Blob Storage); KB metadata (Cosmos DB)\n- \u2022 Data Ingestion Service \u2014 document processing; embeddings (PostgreSQL/pgvector); Langfuse\n- \u2022 Chat/Query Service \u2014 RAG: retrieves embeddings, calls LLM Farm, stores chat history (Cosmos DB)\n- \u2022 Monitoring Service \u2014 queries Langfuse Logging Service\n- \u2022 Langfuse Logging Service \u2014 aggregates traces from all services\n\nInputs: HTTPS requests via Front Door/APIM; Bearer tokens (JWT); user documents Outputs: JSON API responses; session tokens; cached catalog data; Langfuse traces; embeddings Scope: Platform backbone \u2014 shared across all use cases Reusability: Yes \u2014 all services expose REST APIs for authorized clients **Microservices within AKS / App Service:**\n\n[Subsection: **AI Layer API Module**]\nInputs: Authenticated requests; chat messages; embedding requests; translation documents Outputs: Chat completions (streaming/non-streaming); embedding vectors; translation status; model listings Scope: AI gateway for all use cases Reusability: Yes Provides a unified, OpenAI-compatible interface to BD LLM Farm and Azure AI Services. Supports chat\ncompletions, embeddings, model discovery, and document translation with Langfuse logging on every request.\n\n[Subsection: **Authentication & Session Module**]\nInputs: Azure AD tokens (ID, Access); session IDs; role claims Outputs: Validated user context; Redis session objects; use-case entitlement lists Scope: Shared across all use cases Reusability: Yes Handles SSO via MSAL.js/Azure AD, JWT validation at APIM, session lifecycle in Redis, and role-based\naccess control against the UseCaseCatalog.",
+      "metadata": {
+        "section_title": "7 Architecture Design",
+        "subsection_title": "**Platform Core Services (Azure VNet)**",
+        "page": 4,
+        "cadence_completeness": 1.0,
+        "all_subsections": [
+          "**Platform Core Services (Azure VNet)**",
+          "**AI Layer API Module**",
+          "**Authentication & Session Module**"
+        ]
+      },
+      "embed_text": "Section: 7 Architecture Design | Subsections: **Platform Core Services (Azure VNet)**, **AI Layer API Module**, **Authentication & Session Module** | Body: This section decomposes the platform into its constituent subsystems and modules within the Azure deployment topology. (WIP)\n\n[Subsection: **Platform ..."
+    },
+    {
+      "chunk_type": "Concept Declaration",
+      "body": "The primary use case covers the user journey from login to use-case workspace access. The sequence diagram is visible here <u>UserInterfaceFlow-Logintolanding-GeM-DocupediaII</u>\n\n[Subsection: **User Accesses the Platform**]\nHTTPS request hits Azure Front Door: TLS 1.2 termination, WAF inspection (OWASP Top 10), DDoS\nprotection (L3/L4), CDN cache check. React SPA loads; MSAL.js checks for cached Azure AD session.\n\n[Subsection: **Silent SSO & Token Issuance**]\nAzure AD recognizes the enterprise SSO session and issues ID Token (identity) and Access Token (role claims, use-case entitlements such as SmartTranslate\\_User, BasicChatbot\\_Admin). If expired, redirects to corporate login.\n\n[Subsection: Token Decode & API Request]\nMSAL.js decodes JWT, extracts roles[]. SPA calls GET /api/usecases?roles=...&env=Prod through Browser \\(\\rightarrow\\) Front Door (WAF) \\(\\rightarrow\\) APIM (JWT validation, rate limiting) \\(\\rightarrow\\) App Service.\n\n[Subsection: Catalog Query & Cache Hydration]\nBackend queries UseCaseCatalog (PGSQL) matching roles against configured\\_roles. Returns accessible and locked sets. Free use cases always accessible. Results cached in Redis (SETEX catalog:{userId} 600).\n\n[Subsection: Session Creation]\nPOST /api/session creates server-side session in Redis: { tokenRef, accessibleIds[], ttl }. Flushed on logout or 30-min idle timeout.\n\n[Subsection: Dynamic UI Rendering]\nAccessible tiles: interactive elements. Locked tiles: greyed-out with guidance popup (description, unlock steps, contact card, pre-filled email). Clicking accessible tile validates session via Redis before launching workspace.",
+      "metadata": {
+        "section_title": "8 Use case Design",
+        "subsection_title": "**User Accesses the Platform**",
+        "page": 5,
+        "cadence_completeness": 1.0,
+        "all_subsections": [
+          "**User Accesses the Platform**",
+          "**Silent SSO & Token Issuance**",
+          "Token Decode & API Request",
+          "Catalog Query & Cache Hydration",
+          "Session Creation",
+          "Dynamic UI Rendering"
+        ]
+      },
+      "embed_text": "Section: 8 Use case Design | Subsections: **User Accesses the Platform**, **Silent SSO & Token Issuance**, Token Decode & API Request, Catalog Query & Cache Hydration, Session Creation, Dynamic UI Rendering | Body: The primary use case covers the user journey from login to use-case workspace access. The sequence diagram is visible here <u>UserInterfaceFlow-Logint..."
+    },
+    {
+      "chunk_type": "Concept Declaration",
+      "body": "[Subsection: 9.1 User Interface]\nReact SPA hosted on Azure Static Web Apps.\n\n[Subsection: **Key characteristics:**]\n- \\(\\bullet\\) SSO login via MSAL.js with Azure AD; silent token acquisition\n- \\(\\bullet\\) Role-aware landing page with dynamic tile rendering\n- \\(\\bullet\\) Admin view: accessible tiles + consumption cost dashboard link\n- \\(\\bullet\\) User view: accessible tiles; locked tiles with guidance popups\n- \\(\\bullet\\) Responsive,minimal click count\n- \\(\\bullet\\) Dynamic UI generation from access token claims (minimal hardcoding)\n\n[Subsection: **API Gateway (Azure API Management):**]\n- \\(\\bullet\\) Deployed in VNet; inbound policies: validate-jwt, rate-limit-by-key, cors, set-header\n- \\(\\bullet\\) Path-based versioning (/v1/, /v2/); per-BU subscription keys for chargeback\n- \\(\\bullet\\) Throttling: 100 req/min per user, 1000 req/min per BU\n- \\(\\bullet\\) Application Insights integration for request tracing\n\n[Subsection: **Authentication:**]\n- \\(\\bullet\\) GET /api/v1/auth/guide -- Public integration guide (tenant, client IDs, flows)\n- \\(\\bullet\\) POST /api/v1/auth/login -- Validate Bearer token; return user context (delegated + app-only)\n- \\(\\bullet\\) GET /api/v1/auth/me -- Authenticated user profile from JWT\n\n[Subsection: **LLM:**]\n- \\(\\bullet\\) GET /api/v1/llm/models -- List registered models (OpenAI-compatible format)\n- \\(\\bullet\\) POST /api/v1/llm/chat/completions -- Chat completion via LLM Farm; supports stream:true (SSE)\n\n[Subsection: **Translation:**]\n- \\(\\bullet\\) POST /api/v1/translate/{full_path:path} -- Proxy to Azure Document Translation; Langfuse traced\n\n[Subsection: **Secrets Management (Key Vault):**]\n- \\(\\bullet\\) Stores connection strings, Redis keys, API keys, TLS certificates\n- \\(\\bullet\\) Diagnostic logging to Log Analytics; auto-rotation every 90 days (production)",
+      "metadata": {
+        "section_title": "9 Interface Design",
+        "subsection_title": "9.1 User Interface",
+        "page": 6,
+        "cadence_completeness": 1.0,
+        "all_subsections": [
+          "9.1 User Interface",
+          "**Key characteristics:**",
+          "**API Gateway (Azure API Management):**",
+          "**Authentication:**",
+          "**LLM:**",
+          "**Translation:**",
+          "**Secrets Management (Key Vault):**"
+        ]
+      },
+      "embed_text": "Section: 9 Interface Design | Subsections: 9.1 User Interface, **Key characteristics:**, **API Gateway (Azure API Management):**, **Authentication:**, **LLM:**, **Translation:**, **Secrets Management (Key Vault):** | Body: [Subsection: 9.1 User Interface]\nReact SPA hosted on Azure Static Web Apps.\n\n[Subsection: **Key characteristics:**]\n- \\(\\bullet\\) SSO login via MSAL.j..."
+    },
+    {
+      "chunk_type": "List Block",
+      "body": "[Subsection: 10.1 Database (applicable if Database Design involved)]\nThe platform uses a polyglot persistence strategy. Each store is selected for its data access pattern:\n\n[Subsection: **Azure Cosmos DB (NoSQL):**]\nUser profiles, Knowledge Base metadata, chat history. Chosen for flexible schema, global distribution, and low-latency point reads.\n\n[Subsection: **Azure Database for PostgreSQL with pgvector:**]\nVector embeddings for semantic search/RAG. Langfuse persistent logging. Chosen for pgvector extension support and relational query capability.\n\n[Subsection: **Azure Blob Storage:**]\nUploaded documents, hourly Langfuse trace exports. Chosen for cost-effective unstructured data storage.\n\n[Subsection: **Azure Cache for Redis:**]\nSession store (session:{sessionId} \u2192 tokenRef, accessibleIds[], TTL) and catalog cache (catalog:{userId}, 600s TTL). Chosen for sub-millisecond latency.\n\n[Subsection: **Azure AI Search:**]\nKnowledge base search index. Chosen for integrated vector + keyword hybrid search.\n\n[Subsection: **UseCaseCatalog schema (PGSQL):**]\n- \\(\\bullet\\) id (INT PK) -- unique identifier\n- \\(\\bullet\\) name (VARCHAR) -- display name\n- \\(\\bullet\\) category (VARCHAR) -- grouping\n- \\(\\bullet\\) configured_roles (JSON) -- roles granting access\n- \\(\\bullet\\) message (TEXT) -- denial guidance\n- \\(\\bullet\\) environment (TEXT) -- Dev / QA / Prod\n- \\(\\bullet\\) pricing_model (TEXT) -- Free / Paid\n\n[Subsection: 10.2 Data structure (data types, arrays, and structures)]\nPrincipal data contracts exchanged across service boundaries:\n\n[Subsection: **UserInfoResponse (/auth/login, /auth/me):**]\n{ oid, name, email, roles[], scopes, token_type, claims{} }",
+      "metadata": {
+        "section_title": "10Data design",
+        "subsection_title": "10.1 Database (applicable if Database Design involved)",
+        "page": 7,
+        "cadence_completeness": 1.0,
+        "all_subsections": [
+          "10.1 Database (applicable if Database Design involved)",
+          "**Azure Cosmos DB (NoSQL):**",
+          "**Azure Database for PostgreSQL with pgvector:**",
+          "**Azure Blob Storage:**",
+          "**Azure Cache for Redis:**",
+          "**Azure AI Search:**",
+          "**UseCaseCatalog schema (PGSQL):**",
+          "10.2 Data structure (data types, arrays, and structures)",
+          "**UserInfoResponse (/auth/login, /auth/me):**"
+        ]
+      },
+      "embed_text": "Section: 10Data design | Subsections: 10.1 Database (applicable if Database Design involved), **Azure Cosmos DB (NoSQL):**, **Azure Database for PostgreSQL with pgvector:**, **Azure Blob Storage:**, **Azure Cache for Redis:**, **Azure AI Search:**, **UseCaseCatalog schema (PGSQL):**, 10.2 Data structure (data types, arrays, and structures), **UserInfoResponse (/auth/login, /auth/me):** | Body: [Subsection: 10.1 Database (applicable if Database Design involved)]\nThe platform uses a polyglot persistence strategy. Each store is selected for its..."
+    }
+  ],
+  "visual_stubs": [
+    {
+      "chunk_type": "visual_stub",
+      "page": 3,
+      "bbox": {
+        "xmin": 0.11656685082872927,
+        "ymin": 0.6859,
+        "xmax": 0.7845303867403315,
+        "ymax": 0.9109
+      },
+      "image_path": "page_003.png",
+      "section_title": "6 Design overview",
+      "subsection_title": null,
+      "nearest_text_before": "The GeM Platform is organized into six functional layers with two cross-cutting pillars.",
+      "vlm_description": "GeM Platform - Technology Architecture Solution Building Block\n\nEnd Users & Solutions\n\u2502\n\u251c\u2500 Azure App Service and REST APIs\n\u2502    \u251c\u2500 Chat\n\u2502    \u251c\u2500 API\n\u2502    \u2514\u2500 Application\n\u2502\n\u251c\u2500 Agents & Orchestration\n\u2502    \u251c\u2500 Agent and Orchestration (n8n)\n\u2502    \u251c\u2500 Workflow Definition\n\u2502    \u2514\u2500 Workflow Execution\n\u2502\n\u251c\u2500 AI Layer\n\u2502    \u251c\u2500 BD Model Farm\n\u2502    \u251c\u2500 AI Services\n\u2502    \u251c\u2500 Open Source LLMs\n\u2502    \u2514\u2500 Open Source SLMs\n\u2502\n\u251c\u2500 Tools Stack\n\u2502    \u251c\u2500 Connectors\n\u2502    \u251c\u2500 Code Interpreter\n\u2502    \u251c\u2500 Web Search\n\u2502    \u2514\u2500 Custom Tools\n\u2502\n\u251c\u2500 Data Store\n\u2502    \u251c\u2500 AI Search\n\u2502    \u251c\u2500 NoSQL Cosmos DB\n\u2502    \u251c\u2500 Cosmos DB\n\u2502    \u2514\u2500 Azure Blob - File Store\n\u2502\n\u251c\u2500 Infrastructure\n\u2502    \u251c\u2500 AKS\n\u2502    \u251c\u2500 Azure DevOps\n\u2502    \u251c\u2500 IaC\n\u2502    \u251c\u2500 Backup & DR\n\u2502    \u251c\u2500 VM\n\u2502    \u2514\u2500 Infrastructure Monitoring\n\u2502\n\u251c\u2500 Security & Compliance\n\u2502    \u251c\u2500 Azure-AI Guardrails\n\u2502    \u251c\u2500 IAM (SSO, RBAC, MFA)\n\u2502    \u251c\u2500 API Management (Rate Limiting, Policies)\n\u2502    \u2514\u2500 Azure key Vault\n\u2502\n\u251c\u2500 Monitoring & Analytics (Self-hosted langfuse)\n\u2502    \u251c\u2500 Usage Monitoring & Analytics\n\u2502    \u251c\u2500 Application Monitoring\n\u2502    \u251c\u2500 Cost Analytics\n\u2502    \u251c\u2500 Model Governance\n\u2502    \u2514\u2500 Agent Tracing\n\nThis diagram illustrates the layered architecture of the GeM Platform, a technology solution for AI-powered applications. It depicts how various components interact to deliver end-user services while maintaining security, observability, and scalability. The architecture is divided into logical layers, from the user-facing APIs down to infrastructure services.\n\nAt the top, end users interact with the platform via Azure App Service and REST APIs, which expose functionalities such as chat interfaces, API endpoints, and applications. Below that, the \"Agents & Orchestration\" layer uses n8n for workflow management, handling agent logic and workflow execution.\n\nThe \"AI Layer\" provides access to both proprietary and open-source AI models, including BD Model Farm, AI Services, open-source LLMs, and open-source SLMs. The \"Tools Stack\" provides capabilities for interacting with external data and services through connectors, code interpreters, web search, and custom tools. These tools use a Model Context Protocol to interface with the AI layer.\n\nThe \"Data Store\" layer contains persistent storage solutions including AI Search, NoSQL Cosmos DB, Cosmos DB, and Azure Blob - File Store, which support data retrieval, storage, and management.\n\nThe \"Infrastructure\" layer underpins the platform with Azure services: AKS for container orchestration, Azure DevOps for CI/CD, IaC for infrastructure provisioning, backup and disaster recovery, virtual machines, and infrastructure monitoring.\n\nOn the left, the \"Security & Compliance\" layer includes Azure-AI Guardrails, IAM (with SSO, RBAC, MFA), API Management (rate limiting, policies), and Azure Key Vault for secure credential storage.\n\nOn the right, \"Monitoring & Analytics\" (Self-hosted langfuse) collects and analyzes usage, application performance, costs, model governance, and agent behavior, providing operational visibility.\n\nThe architecture shows a clear data flow from user interaction through orchestration, AI processing, tool invocation, data storage, and finally infrastructure support and security compliance. All layers are interconnected to ensure seamless delivery of services while maintaining control, observability, and security.",
+      "vlm_enriched": true,
+      "cadence_completeness": 0.9,
+      "body": "Visual Element on page 3. Description: GeM Platform - Technology Architecture Solution Building Block\n\nEnd Users & Solutions\n\u2502\n\u251c\u2500 Azure App Service and REST APIs\n\u2502    \u251c\u2500 Chat\n\u2502    \u251c\u2500 API\n\u2502    \u2514\u2500 Application\n\u2502\n\u251c\u2500 Agents & Orchestration\n\u2502    \u251c\u2500 Agent and Orchestration (n8n)\n\u2502    \u251c\u2500 Workflow Definition\n\u2502    \u2514\u2500 Workflow Execution\n\u2502\n\u251c\u2500 AI Layer\n\u2502    \u251c\u2500 BD Model Farm\n\u2502    \u251c\u2500 AI Services\n\u2502    \u251c\u2500 Open Source LLMs\n\u2502    \u2514\u2500 Open Source SLMs\n\u2502\n\u251c\u2500 Tools Stack\n\u2502    \u251c\u2500 Connectors\n\u2502    \u251c\u2500 Code Interpreter\n\u2502    \u251c\u2500 Web Search\n\u2502    \u2514\u2500 Custom Tools\n\u2502\n\u251c\u2500 Data Store\n\u2502    \u251c\u2500 AI Search\n\u2502    \u251c\u2500 NoSQL Cosmos DB\n\u2502    \u251c\u2500 Cosmos DB\n\u2502    \u2514\u2500 Azure Blob - File Store\n\u2502\n\u251c\u2500 Infrastructure\n\u2502    \u251c\u2500 AKS\n\u2502    \u251c\u2500 Azure DevOps\n\u2502    \u251c\u2500 IaC\n\u2502    \u251c\u2500 Backup & DR\n\u2502    \u251c\u2500 VM\n\u2502    \u2514\u2500 Infrastructure Monitoring\n\u2502\n\u251c\u2500 Security & Compliance\n\u2502    \u251c\u2500 Azure-AI Guardrails\n\u2502    \u251c\u2500 IAM (SSO, RBAC, MFA)\n\u2502    \u251c\u2500 API Management (Rate Limiting, Policies)\n\u2502    \u2514\u2500 Azure key Vault\n\u2502\n\u251c\u2500 Monitoring & Analytics (Self-hosted langfuse)\n\u2502    \u251c\u2500 Usage Monitoring & Analytics\n\u2502    \u251c\u2500 Application Monitoring\n\u2502    \u251c\u2500 Cost Analytics\n\u2502    \u251c\u2500 Model Governance\n\u2502    \u2514\u2500 Agent Tracing\n\nThis diagram illustrates the layered architecture of the GeM Platform, a technology solution for AI-powered applications. It depicts how various components interact to deliver end-user services while maintaining security, observability, and scalability. The architecture is divided into logical layers, from the user-facing APIs down to infrastructure services.\n\nAt the top, end users interact with the platform via Azure App Service and REST APIs, which expose functionalities such as chat interfaces, API endpoints, and applications. Below that, the \"Agents & Orchestration\" layer uses n8n for workflow management, handling agent logic and workflow execution.\n\nThe \"AI Layer\" provides access to both proprietary and open-source AI models, including BD Model Farm, AI Services, open-source LLMs, and open-source SLMs. The \"Tools Stack\" provides capabilities for interacting with external data and services through connectors, code interpreters, web search, and custom tools. These tools use a Model Context Protocol to interface with the AI layer.\n\nThe \"Data Store\" layer contains persistent storage solutions including AI Search, NoSQL Cosmos DB, Cosmos DB, and Azure Blob - File Store, which support data retrieval, storage, and management.\n\nThe \"Infrastructure\" layer underpins the platform with Azure services: AKS for container orchestration, Azure DevOps for CI/CD, IaC for infrastructure provisioning, backup and disaster recovery, virtual machines, and infrastructure monitoring.\n\nOn the left, the \"Security & Compliance\" layer includes Azure-AI Guardrails, IAM (with SSO, RBAC, MFA), API Management (rate limiting, policies), and Azure Key Vault for secure credential storage.\n\nOn the right, \"Monitoring & Analytics\" (Self-hosted langfuse) collects and analyzes usage, application performance, costs, model governance, and agent behavior, providing operational visibility.\n\nThe architecture shows a clear data flow from user interaction through orchestration, AI processing, tool invocation, data storage, and finally infrastructure support and security compliance. All layers are interconnected to ensure seamless delivery of services while maintaining control, observability, and security.",
+      "embed_text": "[Document: GeM_Platform_HLD_V3_20260603-122003] [Page: 3] [Section: 6 Design overview] [Type: visual_stub]\n\nVisual Element on page 3. Description: GeM Platform - Technology Architecture Solution Building Block\n\nEnd Users & Solutions\n\u2502\n\u251c\u2500 Azure App Service and REST APIs\n\u2502    \u251c\u2500 Chat\n\u2502    \u251c\u2500 API\n\u2502    \u2514\u2500 Application\n\u2502\n\u251c\u2500 Agents & Orchestration\n\u2502    \u251c\u2500 Agent and Orchestration (n8n)\n\u2502    \u251c\u2500 Workflow Definition\n\u2502    \u2514\u2500 Workflow Execution\n\u2502\n\u251c\u2500 AI Layer\n\u2502    \u251c\u2500 BD Model Farm\n\u2502    \u251c\u2500 AI Services\n\u2502    \u251c\u2500 Open Source LLMs\n\u2502    \u2514\u2500 Open Source SLMs\n\u2502\n\u251c\u2500 Tools Stack\n\u2502    \u251c\u2500 Connectors\n\u2502    \u251c\u2500 Code Interpreter\n\u2502    \u251c\u2500 Web Search\n\u2502    \u2514\u2500 Custom Tools\n\u2502\n\u251c\u2500 Data Store\n\u2502    \u251c\u2500 AI Search\n\u2502    \u251c\u2500 NoSQL Cosmos DB\n\u2502    \u251c\u2500 Cosmos DB\n\u2502    \u2514\u2500 Azure Blob - File Store\n\u2502\n\u251c\u2500 Infrastructure\n\u2502    \u251c\u2500 AKS\n\u2502    \u251c\u2500 Azure DevOps\n\u2502    \u251c\u2500 IaC\n\u2502    \u251c\u2500 Backup & DR\n\u2502    \u251c\u2500 VM\n\u2502    \u2514\u2500 Infrastructure Monitoring\n\u2502\n\u251c\u2500 Security & Compliance\n\u2502    \u251c\u2500 Azure-AI Guardrails\n\u2502    \u251c\u2500 IAM (SSO, RBAC, MFA)\n\u2502    \u251c\u2500 API Management (Rate Limiting, Policies)\n\u2502    \u2514\u2500 Azure key Vault\n\u2502\n\u251c\u2500 Monitoring & Analytics (Self-hosted langfuse)\n\u2502    \u251c\u2500 Usage Monitoring & Analytics\n\u2502    \u251c\u2500 Application Monitoring\n\u2502    \u251c\u2500 Cost Analytics\n\u2502    \u251c\u2500 Model Governance\n\u2502    \u2514\u2500 Agent Tracing\n\nThis diagram illustrates the layered architecture of the GeM Platform, a technology solution for AI-powered applications. It depicts how various components interact to deliver end-user services while maintaining security, observability, and scalability. The architecture is divided into logical layers, from the user-facing APIs down to infrastructure services.\n\nAt the top, end users interact with the platform via Azure App Service and REST APIs, which expose functionalities such as chat interfaces, API endpoints, and applications. Below that, the \"Agents & Orchestration\" layer uses n8n for workflow management, handling agent logic and workflow execution.\n\nThe \"AI Layer\" provides access to both proprietary and open-source AI models, including BD Model Farm, AI Services, open-source LLMs, and open-source SLMs. The \"Tools Stack\" provides capabilities for interacting with external data and services through connectors, code interpreters, web search, and custom tools. These tools use a Model Context Protocol to interface with the AI layer.\n\nThe \"Data Store\" layer contains persistent storage solutions including AI Search, NoSQL Cosmos DB, Cosmos DB, and Azure Blob - File Store, which support data retrieval, storage, and management.\n\nThe \"Infrastructure\" layer underpins the platform with Azure services: AKS for container orchestration, Azure DevOps for CI/CD, IaC for infrastructure provisioning, backup and disaster recovery, virtual machines, and infrastructure monitoring.\n\nOn the left, the \"Security & Compliance\" layer includes Azure-AI Guardrails, IAM (with SSO, RBAC, MFA), API Management (rate limiting, policies), and Azure Key Vault for secure credential storage.\n\nOn the right, \"Monitoring & Analytics\" (Self-hosted langfuse) collects and analyzes usage, application performance, costs, model governance, and agent behavior, providing operational visibility.\n\nThe architecture shows a clear data flow from user interaction through orchestration, AI processing, tool invocation, data storage, and finally infrastructure support and security compliance. All layers are interconnected to ensure seamless delivery of services while maintaining control, observability, and security."
+    },
+    {
+      "chunk_type": "visual_stub",
+      "page": 4,
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.6117,
+        "xmax": 0.930096132596685,
+        "ymax": 0.8883
+      },
+      "image_path": "page_004.png",
+      "section_title": "7 Architecture Design",
+      "subsection_title": null,
+      "nearest_text_before": "This section decomposes the platform into its constituent subsystems and modules within the Azure deployment topology. (WIP)",
+      "vlm_description": "2. This is a Figure/Diagram. Here is the detailed technical description:\n\nThe diagram illustrates the architecture of a cloud-based AI application hosted on Azure. The system comprises multiple services and components interacting within a virtual network and API management layer.\n\nAt the top level, an \u201cAuthorized User\u201d interacts with a \u201cFrontend App\u201d (User Interface). This frontend communicates through an \u201cAPI Gateway\u201d managed by \u201cAzure API Management.\u201d The API Gateway routes requests to five core backend services running within an \u201cAzure Virtual Network (VNet)\u201d and hosted via \u201cAzure Kubernetes Service (AKS) / Azure App Service.\u201d\n\nThese backend services are:\n\n- User Service: Stores \u201cUser & KB Metadata\u201d in \u201cAzure Cosmos DB.\u201d\n- Knowledge Base Service: Stores \u201cFile Uploads\u201d in \u201cAzure Blob Storage\u201d and also sends \u201cUser & KB Metadata\u201d to Azure Cosmos DB.\n- Data Ingestion Service: Processes \u201cChat History\u201d and \u201cEmbeddings,\u201d storing \u201cEmbeddings\u201d in \u201cAzure Database for PostgreSQL with pgvector.\u201d\n- Chat/Query Service: Retrieves \u201cEmbeddings\u201d from the PostgreSQL database and queries the \u201cLangfuse Logging Service.\u201d It also sends \u201cLogs\u201d to Langfuse.\n- Monitoring Service: Queries \u201cLogs\u201d from the Langfuse Logging Service and \u201cCalls LLM\u201d (Large Language Model) \u2014 which is routed to \u201cBD LLMFARM,\u201d an external LLM service.\n\nAll services, including the Chat/Query Service and Monitoring Service, send \u201cLogs\u201d to the \u201cLangfuse Logging Service.\u201d This service forwards the logs to \u201cLangfuse on Azure VM,\u201d which then stores the data in \u201cLangfuse Postgres DB,\u201d part of the \u201cLogging & Monitoring\u201d section.\n\nThe architecture shows a clear separation of concerns with microservices deployed on Azure infrastructure, using a variety of Azure services for data storage, logging, and model inference. The Langfuse component is used for logging and monitoring throughout the system, with data persisted in a dedicated PostgreSQL database.\n\nThe diagram highlights the dependency between services and databases, with arrows indicating data flow and service interactions. External services like \u201cBD LLMFARM\u201d are shown as endpoints invoked by the system\u2019s components. The diagram does not contain a table or any raw data to be extracted.",
+      "vlm_enriched": true,
+      "cadence_completeness": 0.9,
+      "body": "Visual Element on page 4. Description: 2. This is a Figure/Diagram. Here is the detailed technical description:\n\nThe diagram illustrates the architecture of a cloud-based AI application hosted on Azure. The system comprises multiple services and components interacting within a virtual network and API management layer.\n\nAt the top level, an \u201cAuthorized User\u201d interacts with a \u201cFrontend App\u201d (User Interface). This frontend communicates through an \u201cAPI Gateway\u201d managed by \u201cAzure API Management.\u201d The API Gateway routes requests to five core backend services running within an \u201cAzure Virtual Network (VNet)\u201d and hosted via \u201cAzure Kubernetes Service (AKS) / Azure App Service.\u201d\n\nThese backend services are:\n\n- User Service: Stores \u201cUser & KB Metadata\u201d in \u201cAzure Cosmos DB.\u201d\n- Knowledge Base Service: Stores \u201cFile Uploads\u201d in \u201cAzure Blob Storage\u201d and also sends \u201cUser & KB Metadata\u201d to Azure Cosmos DB.\n- Data Ingestion Service: Processes \u201cChat History\u201d and \u201cEmbeddings,\u201d storing \u201cEmbeddings\u201d in \u201cAzure Database for PostgreSQL with pgvector.\u201d\n- Chat/Query Service: Retrieves \u201cEmbeddings\u201d from the PostgreSQL database and queries the \u201cLangfuse Logging Service.\u201d It also sends \u201cLogs\u201d to Langfuse.\n- Monitoring Service: Queries \u201cLogs\u201d from the Langfuse Logging Service and \u201cCalls LLM\u201d (Large Language Model) \u2014 which is routed to \u201cBD LLMFARM,\u201d an external LLM service.\n\nAll services, including the Chat/Query Service and Monitoring Service, send \u201cLogs\u201d to the \u201cLangfuse Logging Service.\u201d This service forwards the logs to \u201cLangfuse on Azure VM,\u201d which then stores the data in \u201cLangfuse Postgres DB,\u201d part of the \u201cLogging & Monitoring\u201d section.\n\nThe architecture shows a clear separation of concerns with microservices deployed on Azure infrastructure, using a variety of Azure services for data storage, logging, and model inference. The Langfuse component is used for logging and monitoring throughout the system, with data persisted in a dedicated PostgreSQL database.\n\nThe diagram highlights the dependency between services and databases, with arrows indicating data flow and service interactions. External services like \u201cBD LLMFARM\u201d are shown as endpoints invoked by the system\u2019s components. The diagram does not contain a table or any raw data to be extracted.",
+      "embed_text": "[Document: GeM_Platform_HLD_V3_20260603-122003] [Page: 4] [Section: 7 Architecture Design] [Type: visual_stub]\n\nVisual Element on page 4. Description: 2. This is a Figure/Diagram. Here is the detailed technical description:\n\nThe diagram illustrates the architecture of a cloud-based AI application hosted on Azure. The system comprises multiple services and components interacting within a virtual network and API management layer.\n\nAt the top level, an \u201cAuthorized User\u201d interacts with a \u201cFrontend App\u201d (User Interface). This frontend communicates through an \u201cAPI Gateway\u201d managed by \u201cAzure API Management.\u201d The API Gateway routes requests to five core backend services running within an \u201cAzure Virtual Network (VNet)\u201d and hosted via \u201cAzure Kubernetes Service (AKS) / Azure App Service.\u201d\n\nThese backend services are:\n\n- User Service: Stores \u201cUser & KB Metadata\u201d in \u201cAzure Cosmos DB.\u201d\n- Knowledge Base Service: Stores \u201cFile Uploads\u201d in \u201cAzure Blob Storage\u201d and also sends \u201cUser & KB Metadata\u201d to Azure Cosmos DB.\n- Data Ingestion Service: Processes \u201cChat History\u201d and \u201cEmbeddings,\u201d storing \u201cEmbeddings\u201d in \u201cAzure Database for PostgreSQL with pgvector.\u201d\n- Chat/Query Service: Retrieves \u201cEmbeddings\u201d from the PostgreSQL database and queries the \u201cLangfuse Logging Service.\u201d It also sends \u201cLogs\u201d to Langfuse.\n- Monitoring Service: Queries \u201cLogs\u201d from the Langfuse Logging Service and \u201cCalls LLM\u201d (Large Language Model) \u2014 which is routed to \u201cBD LLMFARM,\u201d an external LLM service.\n\nAll services, including the Chat/Query Service and Monitoring Service, send \u201cLogs\u201d to the \u201cLangfuse Logging Service.\u201d This service forwards the logs to \u201cLangfuse on Azure VM,\u201d which then stores the data in \u201cLangfuse Postgres DB,\u201d part of the \u201cLogging & Monitoring\u201d section.\n\nThe architecture shows a clear separation of concerns with microservices deployed on Azure infrastructure, using a variety of Azure services for data storage, logging, and model inference. The Langfuse component is used for logging and monitoring throughout the system, with data persisted in a dedicated PostgreSQL database.\n\nThe diagram highlights the dependency between services and databases, with arrows indicating data flow and service interactions. External services like \u201cBD LLMFARM\u201d are shown as endpoints invoked by the system\u2019s components. The diagram does not contain a table or any raw data to be extracted."
+    }
+  ],
+  "citations": [],
+  "pages": [
+    {
+      "page": 1,
+      "image": "page_001.png",
+      "result": [
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.1,
+            "xmax": 0.3232497237569061,
+            "ymax": 0.125
+          },
+          "text": "## 1 Introduction",
+          "type": "Section-header",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.1289,
+            "xmax": 0.9234950276243095,
+            "ymax": 0.1578
+          },
+          "text": "The GeM Platform provides a standardized, enterprise-grade foundation for building, deploying, and operating Generative AI applications within Bosch.",
+          "type": "Text",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.1602,
+            "xmax": 0.9101790055248619,
+            "ymax": 0.2023
+          },
+          "text": "This High-Level Design document describes the overall architecture, subsystem decomposition, interface contracts, data design, and verification strategy for the GeM Platform. It serves as the reference architecture for all teams developing on or integrating with the platform.",
+          "type": "Text",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.2047,
+            "xmax": 0.9190563535911602,
+            "ymax": 0.2469
+          },
+          "text": "The platform follows a microservices architecture using Azure PaaS services, Langfuse for LLM observability, and pgvector for semantic search. The architecture supports RAG-based use cases and will evolve to accommodate additional AI services and agent workflow creation tools.",
+          "type": "Text",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.25,
+            "xmax": 0.5533779005524863,
+            "ymax": 0.2648
+          },
+          "text": "Requirements baseline: GeM\\_Detailed\\_Requirements.docx.",
+          "type": "Text",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.2805,
+            "xmax": 0.3444187845303867,
+            "ymax": 0.3055
+          },
+          "text": "## 2 Design Scope",
+          "type": "Section-header",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.3102,
+            "xmax": 0.183260773480663,
+            "ymax": 0.3234
+          },
+          "text": "**In-scope:**",
+          "type": "Section-header",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.3273,
+            "xmax": 0.7000817679558011,
+            "ymax": 0.3406
+          },
+          "text": "\\(\\bullet\\) User Interface layer (React SPA, SSO, dynamic use-case tile rendering)",
+          "type": "List-item",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.3453,
+            "xmax": 0.5578165745856354,
+            "ymax": 0.3578
+          },
+          "text": "\\(\\bullet\\) Agents & Orchestration layer (n8n, Langfuse tracing)",
+          "type": "List-item",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.3625,
+            "xmax": 0.5699944751381215,
+            "ymax": 0.375
+          },
+          "text": "\\(\\bullet\\) AI Layer (BD LLM Farm, Azure AI Translation Service)",
+          "type": "List-item",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.3797,
+            "xmax": 0.7355911602209945,
+            "ymax": 0.3922
+          },
+          "text": "\\(\\bullet\\) Tools layer (MCP, Connectors for JIRA/Docupedia/SharePoint, Web Search)",
+          "type": "List-item",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.3961,
+            "xmax": 0.835632044198895,
+            "ymax": 0.4094
+          },
+          "text": "\\(\\bullet\\) Data Store layer (Cosmos DB, Blob Storage, AI Search, PostgreSQL with pgvector, Redis)",
+          "type": "List-item",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.4141,
+            "xmax": 0.5088773480662984,
+            "ymax": 0.4266
+          },
+          "text": "\\(\\bullet\\) Infrastructure layer (AKS, Azure DevOps, IaC)",
+          "type": "List-item",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.4313,
+            "xmax": 0.6156331491712708,
+            "ymax": 0.4437
+          },
+          "text": "\\(\\bullet\\) Cross-cutting: Security & Compliance, Monitoring & Analytics",
+          "type": "List-item",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.4656,
+            "xmax": 0.2154696132596685,
+            "ymax": 0.4797
+          },
+          "text": "**Out of scope:**",
+          "type": "Section-header",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.4844,
+            "xmax": 0.7145359116022099,
+            "ymax": 0.4961
+          },
+          "text": "\\(\\bullet\\) Individual use-case application logic (e.g., Smart Translate business rules)",
+          "type": "List-item",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.5016,
+            "xmax": 0.4855458563535912,
+            "ymax": 0.5141
+          },
+          "text": "\\(\\bullet\\) End-user training and operational runbooks",
+          "type": "List-item",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.5188,
+            "xmax": 0.6089182320441989,
+            "ymax": 0.5312
+          },
+          "text": "\\(\\bullet\\) BD LLM Farm internal architecture (consumed as a service)",
+          "type": "List-item",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.5539,
+            "xmax": 0.2599701657458564,
+            "ymax": 0.5664
+          },
+          "text": "**Known constraints:**",
+          "type": "Section-header",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.5719,
+            "xmax": 0.9023259668508287,
+            "ymax": 0.5836
+          },
+          "text": "\\(\\bullet\\) Architecture is work-in-progress; subject to evolution for agent workflows and additional AI services.",
+          "type": "List-item",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.5891,
+            "xmax": 0.9190563535911602,
+            "ymax": 0.6156
+          },
+          "text": "\\(\\bullet\\) Several UI components are partially implemented for demonstration; see Implementation Status in the UI Flow specification (Ref 4).",
+          "type": "List-item",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.632,
+            "xmax": 0.4433215469613259,
+            "ymax": 0.6562
+          },
+          "text": "## 3 Design Methodology",
+          "type": "Section-header",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.6609,
+            "xmax": 0.9245193370165745,
+            "ymax": 0.6883
+          },
+          "text": "The platform is developed using a microservices architecture pattern combined with DevSecOps practices and trunk-based development.",
+          "type": "Text",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.7102,
+            "xmax": 0.28774033149171274,
+            "ymax": 0.7242
+          },
+          "text": "**Development process:**",
+          "type": "Section-header",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.7289,
+            "xmax": 0.6067558011049724,
+            "ymax": 0.7414
+          },
+          "text": "\\(\\bullet\\) Trunk-based development with short-lived feature branches",
+          "type": "List-item",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.7461,
+            "xmax": 0.5844486187845304,
+            "ymax": 0.7586
+          },
+          "text": "\\(\\bullet\\) Agile/Scrum sprints with weekly platform demonstrations",
+          "type": "List-item",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.7805,
+            "xmax": 0.3766276243093923,
+            "ymax": 0.7945
+          },
+          "text": "**Branch naming convention (WIP):**",
+          "type": "Section-header",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.7984,
+            "xmax": 0.40325966850828726,
+            "ymax": 0.8109
+          },
+          "text": "\\(\\bullet\\) feature/\\<ticket-id\\>--\\<short-desc\\>",
+          "type": "List-item",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.8164,
+            "xmax": 0.3955204419889503,
+            "ymax": 0.8281
+          },
+          "text": "\\(\\bullet\\) bugfix/\\<ticket-id\\>--\\<short-desc\\>",
+          "type": "List-item",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.8336,
+            "xmax": 0.3910817679558011,
+            "ymax": 0.8453
+          },
+          "text": "\\(\\bullet\\) hotfix/\\<ticket-id\\>--\\<short-desc\\>",
+          "type": "List-item",
+          "page_num": 1
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.8508,
+            "xmax": 0.29775580110497235,
+            "ymax": 0.8625
+          },
+          "text": "\\(\\bullet\\) release/\\<version\\>",
+          "type": "List-item",
+          "page_num": 1
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image": "page_002.png",
+      "result": [
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.1195,
+            "xmax": 0.3600110497237569,
+            "ymax": 0.1352
+          },
+          "text": "**Guiding DevSecOps principles:**",
+          "type": "Section-header",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.13102099447513815,
+            "ymin": 0.1398,
+            "xmax": 0.9279337016574585,
+            "ymax": 0.1672
+          },
+          "text": "\\(\\bullet\\) Security by Design - Security controls are embedded at every stage of the SDLC -- not bolted on after development.",
+          "type": "List-item",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.13102099447513815,
+            "ymin": 0.1688,
+            "xmax": 0.8001226519337017,
+            "ymax": 0.182
+          },
+          "text": "\\(\\bullet\\) Shift Left - Detect defects, vulnerabilities, and misconfigurations as early as possible.",
+          "type": "List-item",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.13102099447513815,
+            "ymin": 0.1844,
+            "xmax": 0.9134795580110497,
+            "ymax": 0.2102
+          },
+          "text": "\\(\\bullet\\) Automation First- Manual processes are error-prone and non-scalable. Automate everything that can be automated.",
+          "type": "List-item",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.13102099447513815,
+            "ymin": 0.2133,
+            "xmax": 0.7667756906077349,
+            "ymax": 0.2266
+          },
+          "text": "\\(\\bullet\\) Defence in Depth - No single control is sufficient. Layer multiple security controls.",
+          "type": "List-item",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.13102099447513815,
+            "ymin": 0.2297,
+            "xmax": 0.8334696132596685,
+            "ymax": 0.2422
+          },
+          "text": "\\(\\bullet\\) Immutable Infrastructure - Never patch running containers. Build new images and replace.",
+          "type": "List-item",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.13102099447513815,
+            "ymin": 0.2453,
+            "xmax": 0.7100972375690608,
+            "ymax": 0.257
+          },
+          "text": "\\(\\bullet\\) Least Privilege - Grant only the minimum permissions required for a task.",
+          "type": "List-item",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.13102099447513815,
+            "ymin": 0.2609,
+            "xmax": 0.8111624309392266,
+            "ymax": 0.2734
+          },
+          "text": "\\(\\bullet\\) Traceability & Auditability - Every change must be traceable from commit to production.",
+          "type": "List-item",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.13102099447513815,
+            "ymin": 0.2766,
+            "xmax": 0.8822950276243094,
+            "ymax": 0.2898
+          },
+          "text": "\\(\\bullet\\) Environment Parity- Dev, staging, and production environments must be as identical as possible.",
+          "type": "List-item",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.3063,
+            "xmax": 0.38880552486187847,
+            "ymax": 0.3305
+          },
+          "text": "## 4 Design Notations",
+          "type": "Section-header",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.3359,
+            "xmax": 0.9056265193370167,
+            "ymax": 0.3492
+          },
+          "text": "The following diagram types and notations are used throughout this HLD and its companion design artifacts:",
+          "type": "Text",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.3531,
+            "xmax": 0.6700353591160221,
+            "ymax": 0.3664
+          },
+          "text": "\\(\\bullet\\) Architecture block diagrams -- layered platform views (Section 6, 7)",
+          "type": "List-item",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.3703,
+            "xmax": 0.7444685082872927,
+            "ymax": 0.3836
+          },
+          "text": "\\(\\bullet\\) UML sequence diagrams -- user interaction flows, login-to-landing (Section 8)",
+          "type": "List-item",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.3875,
+            "xmax": 0.6111944751381215,
+            "ymax": 0.4008
+          },
+          "text": "\\(\\bullet\\) Deployment diagrams -- Azure service topology (Section 7)",
+          "type": "List-item",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.4047,
+            "xmax": 0.6522806629834255,
+            "ymax": 0.418
+          },
+          "text": "\\(\\bullet\\) Technology mapping tables -- solution building blocks (Section 6)",
+          "type": "List-item",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.4219,
+            "xmax": 0.4199900552486188,
+            "ymax": 0.4352
+          },
+          "text": "\\(\\bullet\\) RACI matrices -- **To be updated**",
+          "type": "List-item",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.4391,
+            "xmax": 0.4199900552486188,
+            "ymax": 0.4531
+          },
+          "text": "\\(\\bullet\\) ADR template -- **To be Updated**",
+          "type": "List-item",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.4695,
+            "xmax": 0.4689292817679558,
+            "ymax": 0.493
+          },
+          "text": "## 5 Design Considerations",
+          "type": "Section-header",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.4984,
+            "xmax": 0.21774585635359114,
+            "ymax": 0.5117
+          },
+          "text": "**Functionality:**",
+          "type": "Section-header",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.5156,
+            "xmax": 0.914617679558011,
+            "ymax": 0.557
+          },
+          "text": "OpenAI-compatible endpoints from BD LLM Farm (chat, embeddings, models), Azure Document Translation, SSO authentication, role-based access control, and LLM observability via Langfuse. Tool-calling supports agenic frameworks (LangGraph, CrewAI, LangChain).",
+          "type": "Text",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.5781,
+            "xmax": 0.19213812154696133,
+            "ymax": 0.5922
+          },
+          "text": "**Reliability:**",
+          "type": "Section-header",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.5961,
+            "xmax": 0.9267955801104972,
+            "ymax": 0.6242
+          },
+          "text": "Azure Front Door provides DDoS protection (L3/L4), WAF (OWASP Top 10), and CDN caching. Redis session management with TTL-based expiration ensures cache-first lookups minimize database load.",
+          "type": "Text",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.6445,
+            "xmax": 0.183260773480663,
+            "ymax": 0.6586
+          },
+          "text": "**Usability:**",
+          "type": "Section-header",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.6633,
+            "xmax": 0.9212187845303867,
+            "ymax": 0.6914
+          },
+          "text": "Seamless SSO via MSAL.js with silent token acquisition. Dynamic, role-aware landing page: interactive tiles for accessible use cases, greyed-out tiles with guidance popups for locked ones. Optimized for minimal clicks.",
+          "type": "Text",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.7109,
+            "xmax": 0.19327624309392266,
+            "ymax": 0.7258
+          },
+          "text": "**Efficiency:**",
+          "type": "Section-header",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.7289,
+            "xmax": 0.8822950276243094,
+            "ymax": 0.757
+          },
+          "text": "Redis catalog cache (600s TTL) eliminates redundant database queries. CDN serves static assets from nearest POP. API Management enforces per user (100 req/min) and per-BU (1000 req/min) rate limiting.",
+          "type": "Text",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.7789,
+            "xmax": 0.19771491712707182,
+            "ymax": 0.7922
+          },
+          "text": "**Portability:**",
+          "type": "Section-header",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.7969,
+            "xmax": 0.8978872928176796,
+            "ymax": 0.8367
+          },
+          "text": "Containerized microservices on AKS with laC-provisioned infrastructure. Environment parity: identical base images and Helm charts across Dev, Staging, and Production; environment-specific values via ConfigMaps/Secrets only.",
+          "type": "Text",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.8586,
+            "xmax": 0.2843259668508287,
+            "ymax": 0.8727
+          },
+          "text": "**Cohesion & Coupling:**",
+          "type": "Section-header",
+          "page_num": 2
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.8766,
+            "xmax": 0.9190563535911602,
+            "ymax": 0.9172
+          },
+          "text": "Microservices are independently deployable (User, Knowledge Base, Data Ingestion, Chat/Query, Monitoring, Langfuse Logging). API Management decouples frontend from backend services. Each service owns its data boundary.",
+          "type": "Text",
+          "page_num": 2
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image": "page_003.png",
+      "result": [
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.1047,
+            "xmax": 0.15879116022099446,
+            "ymax": 0.1164
+          },
+          "text": "**Reuse:**",
+          "type": "Section-header",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.1219,
+            "xmax": 0.9123414364640883,
+            "ymax": 0.1492
+          },
+          "text": "Leverages Azure PaaS, BD LLM Farm, and open-source tools (Langfuse, n8n, pgvector) rather than custom- built equivalents.",
+          "type": "Text",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.1711,
+            "xmax": 0.1754077348066298,
+            "ymax": 0.1852
+          },
+          "text": "**Security:**",
+          "type": "Section-header",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.1898,
+            "xmax": 0.8967491712707182,
+            "ymax": 0.2164
+          },
+          "text": "Zero-trust ingress via Azure Front Door; JWT validation at APIM; RBAC and pod security at AKS level; Key Vault for secrets. Full details in Architecture Design (Section 7).",
+          "type": "Text",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.2383,
+            "xmax": 0.4099745856353591,
+            "ymax": 0.2492
+          },
+          "text": "**Database & data store considerations:**",
+          "type": "Section-header",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.2562,
+            "xmax": 0.914617679558011,
+            "ymax": 0.2695
+          },
+          "text": "Multi-store strategy with per-user scoping. Full data store catalogue and schema in Data Design (Section 10).",
+          "type": "Text",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.2914,
+            "xmax": 0.3232497237569061,
+            "ymax": 0.3047
+          },
+          "text": "**Error handling & resilience:**",
+          "type": "Section-header",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.14661325966850827,
+            "ymin": 0.3102,
+            "xmax": 0.8489480662983424,
+            "ymax": 0.3219
+          },
+          "text": "\u2022 API Management returns structured error responses (4xx/5xx) with correlation IDs for tracing",
+          "type": "List-item",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.14661325966850827,
+            "ymin": 0.3273,
+            "xmax": 0.8367701657458564,
+            "ymax": 0.3391
+          },
+          "text": "\u2022 Redis cache miss triggers transparent fallback to PostgreSQL with automatic cache backfill",
+          "type": "List-item",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.14661325966850827,
+            "ymin": 0.3445,
+            "xmax": 0.8045613259668508,
+            "ymax": 0.3563
+          },
+          "text": "\u2022 Session expiry (30 min idle) forces re-authentication; prevents stale authorization state",
+          "type": "List-item",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.14661325966850827,
+            "ymin": 0.3625,
+            "xmax": 0.7856685082872927,
+            "ymax": 0.3734
+          },
+          "text": "\u2022 Langfuse traces tagged with severity (error, warning, info) for differentiated retention",
+          "type": "List-item",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.3977,
+            "xmax": 0.19213812154696133,
+            "ymax": 0.4094
+          },
+          "text": "**Scalability:**",
+          "type": "Section-header",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.14661325966850827,
+            "ymin": 0.4148,
+            "xmax": 0.8067237569060773,
+            "ymax": 0.4258
+          },
+          "text": "\u2022 AKS horizontal pod autoscaling based on CPU/memory utilization for backend services",
+          "type": "List-item",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.14661325966850827,
+            "ymin": 0.4328,
+            "xmax": 0.5722707182320442,
+            "ymax": 0.4437
+          },
+          "text": "\u2022 Azure Front Door distributes load across POPs globally",
+          "type": "List-item",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.14661325966850827,
+            "ymin": 0.45,
+            "xmax": 0.6000408839779006,
+            "ymax": 0.4602
+          },
+          "text": "\u2022 Redis and Cosmos DB scale independently of compute tier",
+          "type": "List-item",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.14661325966850827,
+            "ymin": 0.4664,
+            "xmax": 0.5900254143646408,
+            "ymax": 0.4758
+          },
+          "text": "\u2022 Stateless microservices enable linear horizontal scale-out",
+          "type": "List-item",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.5023,
+            "xmax": 0.26440883977900553,
+            "ymax": 0.5141
+          },
+          "text": "**Dynamic behaviour:**",
+          "type": "Section-header",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.14661325966850827,
+            "ymin": 0.5195,
+            "xmax": 0.5555403314917127,
+            "ymax": 0.5305
+          },
+          "text": "\u2022 Silent SSO token acquisition and refresh via MSAL.js",
+          "type": "List-item",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.14661325966850827,
+            "ymin": 0.5367,
+            "xmax": 0.5333469613259668,
+            "ymax": 0.5477
+          },
+          "text": "\u2022 SSE streaming for chat completions (stream: true)",
+          "type": "List-item",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.14661325966850827,
+            "ymin": 0.5539,
+            "xmax": 0.5611171270718232,
+            "ymax": 0.5656
+          },
+          "text": "\u2022 Rolling deployments with immutable container images",
+          "type": "List-item",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.14661325966850827,
+            "ymin": 0.5719,
+            "xmax": 0.6667348066298343,
+            "ymax": 0.5828
+          },
+          "text": "\u2022 Session lifecycle: created on login, flushed on logout or token expiry",
+          "type": "List-item",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.6031,
+            "xmax": 0.3789038674033149,
+            "ymax": 0.6242
+          },
+          "text": "## 6 Design overview",
+          "type": "Section-header",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.6305,
+            "xmax": 0.7367292817679557,
+            "ymax": 0.643
+          },
+          "text": "The GeM Platform is organized into six functional layers with two cross-cutting pillars.",
+          "type": "Text",
+          "page_num": 3
+        },
+        {
+          "bbox": {
+            "xmin": 0.11656685082872927,
+            "ymin": 0.6859,
+            "xmax": 0.7845303867403315,
+            "ymax": 0.9109
+          },
+          "text": "GeM Platform - Technology Architecture Solution Building Block\n\nEnd Users & Solutions\n\u2502\n\u251c\u2500 Azure App Service and REST APIs\n\u2502    \u251c\u2500 Chat\n\u2502    \u251c\u2500 API\n\u2502    \u2514\u2500 Application\n\u2502\n\u251c\u2500 Agents & Orchestration\n\u2502    \u251c\u2500 Agent and Orchestration (n8n)\n\u2502    \u251c\u2500 Workflow Definition\n\u2502    \u2514\u2500 Workflow Execution\n\u2502\n\u251c\u2500 AI Layer\n\u2502    \u251c\u2500 BD Model Farm\n\u2502    \u251c\u2500 AI Services\n\u2502    \u251c\u2500 Open Source LLMs\n\u2502    \u2514\u2500 Open Source SLMs\n\u2502\n\u251c\u2500 Tools Stack\n\u2502    \u251c\u2500 Connectors\n\u2502    \u251c\u2500 Code Interpreter\n\u2502    \u251c\u2500 Web Search\n\u2502    \u2514\u2500 Custom Tools\n\u2502\n\u251c\u2500 Data Store\n\u2502    \u251c\u2500 AI Search\n\u2502    \u251c\u2500 NoSQL Cosmos DB\n\u2502    \u251c\u2500 Cosmos DB\n\u2502    \u2514\u2500 Azure Blob - File Store\n\u2502\n\u251c\u2500 Infrastructure\n\u2502    \u251c\u2500 AKS\n\u2502    \u251c\u2500 Azure DevOps\n\u2502    \u251c\u2500 IaC\n\u2502    \u251c\u2500 Backup & DR\n\u2502    \u251c\u2500 VM\n\u2502    \u2514\u2500 Infrastructure Monitoring\n\u2502\n\u251c\u2500 Security & Compliance\n\u2502    \u251c\u2500 Azure-AI Guardrails\n\u2502    \u251c\u2500 IAM (SSO, RBAC, MFA)\n\u2502    \u251c\u2500 API Management (Rate Limiting, Policies)\n\u2502    \u2514\u2500 Azure key Vault\n\u2502\n\u251c\u2500 Monitoring & Analytics (Self-hosted langfuse)\n\u2502    \u251c\u2500 Usage Monitoring & Analytics\n\u2502    \u251c\u2500 Application Monitoring\n\u2502    \u251c\u2500 Cost Analytics\n\u2502    \u251c\u2500 Model Governance\n\u2502    \u2514\u2500 Agent Tracing\n\nThis diagram illustrates the layered architecture of the GeM Platform, a technology solution for AI-powered applications. It depicts how various components interact to deliver end-user services while maintaining security, observability, and scalability. The architecture is divided into logical layers, from the user-facing APIs down to infrastructure services.\n\nAt the top, end users interact with the platform via Azure App Service and REST APIs, which expose functionalities such as chat interfaces, API endpoints, and applications. Below that, the \"Agents & Orchestration\" layer uses n8n for workflow management, handling agent logic and workflow execution.\n\nThe \"AI Layer\" provides access to both proprietary and open-source AI models, including BD Model Farm, AI Services, open-source LLMs, and open-source SLMs. The \"Tools Stack\" provides capabilities for interacting with external data and services through connectors, code interpreters, web search, and custom tools. These tools use a Model Context Protocol to interface with the AI layer.\n\nThe \"Data Store\" layer contains persistent storage solutions including AI Search, NoSQL Cosmos DB, Cosmos DB, and Azure Blob - File Store, which support data retrieval, storage, and management.\n\nThe \"Infrastructure\" layer underpins the platform with Azure services: AKS for container orchestration, Azure DevOps for CI/CD, IaC for infrastructure provisioning, backup and disaster recovery, virtual machines, and infrastructure monitoring.\n\nOn the left, the \"Security & Compliance\" layer includes Azure-AI Guardrails, IAM (with SSO, RBAC, MFA), API Management (rate limiting, policies), and Azure Key Vault for secure credential storage.\n\nOn the right, \"Monitoring & Analytics\" (Self-hosted langfuse) collects and analyzes usage, application performance, costs, model governance, and agent behavior, providing operational visibility.\n\nThe architecture shows a clear data flow from user interaction through orchestration, AI processing, tool invocation, data storage, and finally infrastructure support and security compliance. All layers are interconnected to ensure seamless delivery of services while maintaining control, observability, and security.",
+          "type": "Picture",
+          "page_num": 3
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image": "page_004.png",
+      "result": [
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.1039,
+            "xmax": 0.3054950276243094,
+            "ymax": 0.1195
+          },
+          "text": "**Layer 1 \u2013 User Interface**",
+          "type": "Section-header",
+          "page_num": 4
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.1234,
+            "xmax": 0.8867337016574585,
+            "ymax": 0.1508
+          },
+          "text": "Entry points for end users via Chat, API, and Application interfaces. Technology: Azure Static Web Apps, Azure App Service, REST.",
+          "type": "Text",
+          "page_num": 4
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.1703,
+            "xmax": 0.37992817679558016,
+            "ymax": 0.1867
+          },
+          "text": "**Layer 2 \u2013 Agents & Orchestration**",
+          "type": "Section-header",
+          "page_num": 4
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.1898,
+            "xmax": 0.8145767955801105,
+            "ymax": 0.2039
+          },
+          "text": "Workflow creation leveraging platform tools, APIs, and AI services. Technology: n8n, Langfuse.",
+          "type": "Text",
+          "page_num": 4
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.2242,
+            "xmax": 0.2599701657458564,
+            "ymax": 0.2391
+          },
+          "text": "**Layer 3 \u2013 AI Layer**",
+          "type": "Section-header",
+          "page_num": 4
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.2414,
+            "xmax": 0.8967491712707182,
+            "ymax": 0.2711
+          },
+          "text": "LLM backbone (BD LLM Farm: GPT, Gemini, Claude etc.), Open Source LLMs and SLMs and AI services (Azure Translation). OpenAI-compatible endpoints with tool-calling support.",
+          "type": "Text",
+          "page_num": 4
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.2891,
+            "xmax": 0.22548508287292815,
+            "ymax": 0.3063
+          },
+          "text": "**Layer 4 \u2013 Tools**",
+          "type": "Section-header",
+          "page_num": 4
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.3086,
+            "xmax": 0.5767093922651934,
+            "ymax": 0.3242
+          },
+          "text": "MCP, Connectors (JIRA, Docupedia, SharePoint), Web Search.",
+          "type": "Text",
+          "page_num": 4
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.343,
+            "xmax": 0.2654331491712707,
+            "ymax": 0.3586
+          },
+          "text": "**Layer 5 \u2013 Data Store**",
+          "type": "Section-header",
+          "page_num": 4
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.3625,
+            "xmax": 0.8957248618784531,
+            "ymax": 0.3773
+          },
+          "text": "Persistence via Cosmos DB, Blob Storage, AI Search, PostgreSQL/pgvector, Redis. Details in Section 10.",
+          "type": "Text",
+          "page_num": 4
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.3969,
+            "xmax": 0.3010563535911602,
+            "ymax": 0.4125
+          },
+          "text": "**Layer 6 \u2013 Infrastructure**",
+          "type": "Section-header",
+          "page_num": 4
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.4148,
+            "xmax": 0.8445093922651934,
+            "ymax": 0.4305
+          },
+          "text": "AKS, Azure DevOps, IaC \u2014 container orchestration, CI/CD, backup & DR, autoscaling, monitoring.",
+          "type": "Text",
+          "page_num": 4
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.4492,
+            "xmax": 0.48668397790055246,
+            "ymax": 0.4656
+          },
+          "text": "**Cross-Cutting Pillar A \u2013 Security & Compliance**",
+          "type": "Section-header",
+          "page_num": 4
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.468,
+            "xmax": 0.771214364640884,
+            "ymax": 0.4828
+          },
+          "text": "Guardrails, IAM (SSO, RBAC, MFA), API Management (rate limiting, policies), Key Vault.",
+          "type": "Text",
+          "page_num": 4
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.5023,
+            "xmax": 0.48668397790055246,
+            "ymax": 0.518
+          },
+          "text": "**Cross-Cutting Pillar B \u2013 Monitoring & Analytics**",
+          "type": "Section-header",
+          "page_num": 4
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.5203,
+            "xmax": 0.7822541436464088,
+            "ymax": 0.5359
+          },
+          "text": "Usage monitoring, cost analytics, model governance, agent tracing (self-hosted Langfuse).",
+          "type": "Text",
+          "page_num": 4
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.5484,
+            "xmax": 0.43774475138121544,
+            "ymax": 0.5766
+          },
+          "text": "## 7 Architecture Design",
+          "type": "Section-header",
+          "page_num": 4
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.5789,
+            "xmax": 0.8533867403314916,
+            "ymax": 0.6094
+          },
+          "text": "This section decomposes the platform into its constituent subsystems and modules within the Azure deployment topology. (WIP)",
+          "type": "Text",
+          "page_num": 4
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.6117,
+            "xmax": 0.930096132596685,
+            "ymax": 0.8883
+          },
+          "text": "2. This is a Figure/Diagram. Here is the detailed technical description:\n\nThe diagram illustrates the architecture of a cloud-based AI application hosted on Azure. The system comprises multiple services and components interacting within a virtual network and API management layer.\n\nAt the top level, an \u201cAuthorized User\u201d interacts with a \u201cFrontend App\u201d (User Interface). This frontend communicates through an \u201cAPI Gateway\u201d managed by \u201cAzure API Management.\u201d The API Gateway routes requests to five core backend services running within an \u201cAzure Virtual Network (VNet)\u201d and hosted via \u201cAzure Kubernetes Service (AKS) / Azure App Service.\u201d\n\nThese backend services are:\n\n- User Service: Stores \u201cUser & KB Metadata\u201d in \u201cAzure Cosmos DB.\u201d\n- Knowledge Base Service: Stores \u201cFile Uploads\u201d in \u201cAzure Blob Storage\u201d and also sends \u201cUser & KB Metadata\u201d to Azure Cosmos DB.\n- Data Ingestion Service: Processes \u201cChat History\u201d and \u201cEmbeddings,\u201d storing \u201cEmbeddings\u201d in \u201cAzure Database for PostgreSQL with pgvector.\u201d\n- Chat/Query Service: Retrieves \u201cEmbeddings\u201d from the PostgreSQL database and queries the \u201cLangfuse Logging Service.\u201d It also sends \u201cLogs\u201d to Langfuse.\n- Monitoring Service: Queries \u201cLogs\u201d from the Langfuse Logging Service and \u201cCalls LLM\u201d (Large Language Model) \u2014 which is routed to \u201cBD LLMFARM,\u201d an external LLM service.\n\nAll services, including the Chat/Query Service and Monitoring Service, send \u201cLogs\u201d to the \u201cLangfuse Logging Service.\u201d This service forwards the logs to \u201cLangfuse on Azure VM,\u201d which then stores the data in \u201cLangfuse Postgres DB,\u201d part of the \u201cLogging & Monitoring\u201d section.\n\nThe architecture shows a clear separation of concerns with microservices deployed on Azure infrastructure, using a variety of Azure services for data storage, logging, and model inference. The Langfuse component is used for logging and monitoring throughout the system, with data persisted in a dedicated PostgreSQL database.\n\nThe diagram highlights the dependency between services and databases, with arrows indicating data flow and service interactions. External services like \u201cBD LLMFARM\u201d are shown as endpoints invoked by the system\u2019s components. The diagram does not contain a table or any raw data to be extracted.",
+          "type": "Picture",
+          "page_num": 4
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image": "page_005.png",
+      "result": [
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.0891,
+            "xmax": 0.2954795580110497,
+            "ymax": 0.1047
+          },
+          "text": "## 7.1 Subsystem 1",
+          "type": "Section-header",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.1117,
+            "xmax": 0.39438232044198895,
+            "ymax": 0.1234
+          },
+          "text": "**Platform Core Services (Azure VNet)**",
+          "type": "Section-header",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.1484,
+            "xmax": 0.7322906077348067,
+            "ymax": 0.1594
+          },
+          "text": "Inputs: HTTPS requests via Front Door/APIM; Bearer tokens (JWT); user documents",
+          "type": "Text",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.1656,
+            "xmax": 0.8400707182320442,
+            "ymax": 0.1766
+          },
+          "text": "Outputs: JSON API responses; session tokens; cached catalog data; Langfuse traces; embeddings",
+          "type": "Text",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.1828,
+            "xmax": 0.5344850828729282,
+            "ymax": 0.1938
+          },
+          "text": "Scope: Platform backbone \u2014 shared across all use cases",
+          "type": "Text",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.2,
+            "xmax": 0.6411270718232045,
+            "ymax": 0.2109
+          },
+          "text": "Reusability: Yes \u2014 all services expose REST APIs for authorized clients",
+          "type": "Text",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.2359,
+            "xmax": 0.42556685082872925,
+            "ymax": 0.2469
+          },
+          "text": "**Microservices within AKS / App Service:**",
+          "type": "Text",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.1476375690607735,
+            "ymin": 0.2531,
+            "xmax": 0.7033823204419889,
+            "ymax": 0.2641
+          },
+          "text": "\u2022 User Service \u2014 authentication; stores user & KB metadata (Cosmos DB)",
+          "type": "List-item",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.1476375690607735,
+            "ymin": 0.2695,
+            "xmax": 0.7833922651933702,
+            "ymax": 0.2812
+          },
+          "text": "\u2022 Knowledge Base Service \u2014 file uploads (Blob Storage); KB metadata (Cosmos DB)",
+          "type": "List-item",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.1476375690607735,
+            "ymin": 0.2875,
+            "xmax": 0.8712552486187846,
+            "ymax": 0.3117
+          },
+          "text": "\u2022 Data Ingestion Service \u2014 document processing; embeddings (PostgreSQL/pgvector); Langfuse",
+          "type": "List-item",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.1476375690607735,
+            "ymin": 0.318,
+            "xmax": 0.9156419889502763,
+            "ymax": 0.3289
+          },
+          "text": "\u2022 Chat/Query Service \u2014 RAG: retrieves embeddings, calls LLM Farm, stores chat history (Cosmos DB)",
+          "type": "List-item",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.1476375690607735,
+            "ymin": 0.3359,
+            "xmax": 0.5811480662983426,
+            "ymax": 0.3469
+          },
+          "text": "\u2022 Monitoring Service \u2014 queries Langfuse Logging Service",
+          "type": "List-item",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.1476375690607735,
+            "ymin": 0.3531,
+            "xmax": 0.6422651933701657,
+            "ymax": 0.3641
+          },
+          "text": "\u2022 Langfuse Logging Service \u2014 aggregates traces from all services",
+          "type": "List-item",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.3836,
+            "xmax": 0.25097900552486185,
+            "ymax": 0.3937
+          },
+          "text": "### 7.1.1 Module 1",
+          "type": "Section-header",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.4039,
+            "xmax": 0.26657127071823206,
+            "ymax": 0.4148
+          },
+          "text": "**AI Layer API Module**",
+          "type": "Section-header",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.4398,
+            "xmax": 0.7878309392265193,
+            "ymax": 0.4508
+          },
+          "text": "Inputs: Authenticated requests; chat messages; embedding requests; translation documents",
+          "type": "Text",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.457,
+            "xmax": 0.9011878453038674,
+            "ymax": 0.468
+          },
+          "text": "Outputs: Chat completions (streaming/non-streaming); embedding vectors; translation status; model listings",
+          "type": "Text",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.4742,
+            "xmax": 0.36991270718232044,
+            "ymax": 0.4852
+          },
+          "text": "Scope: AI gateway for all use cases",
+          "type": "Text",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.4914,
+            "xmax": 0.22434696132596682,
+            "ymax": 0.5023
+          },
+          "text": "Reusability: Yes",
+          "type": "Text",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.5273,
+            "xmax": 0.922356906077348,
+            "ymax": 0.5523
+          },
+          "text": "Provides a unified, OpenAI-compatible interface to BD LLM Farm and Azure AI Services. Supports chat\ncompletions, embeddings, model discovery, and document translation with Langfuse logging on every request.",
+          "type": "Text",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.5719,
+            "xmax": 0.2521171270718232,
+            "ymax": 0.582
+          },
+          "text": "### 7.1.2 Module 2",
+          "type": "Section-header",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.5922,
+            "xmax": 0.3710508287292818,
+            "ymax": 0.6008
+          },
+          "text": "**Authentication & Session Module**",
+          "type": "Section-header",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.6281,
+            "xmax": 0.5666939226519337,
+            "ymax": 0.6391
+          },
+          "text": "Inputs: Azure AD tokens (ID, Access); session IDs; role claims",
+          "type": "Text",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.6453,
+            "xmax": 0.7078209944751381,
+            "ymax": 0.6562
+          },
+          "text": "Outputs: Validated user context; Redis session objects; use-case entitlement lists",
+          "type": "Text",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.6625,
+            "xmax": 0.3710508287292818,
+            "ymax": 0.6742
+          },
+          "text": "Scope: Shared across all use cases",
+          "type": "Text",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.6805,
+            "xmax": 0.22434696132596682,
+            "ymax": 0.6906
+          },
+          "text": "Reusability: Yes",
+          "type": "Text",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.7156,
+            "xmax": 0.8768320441988949,
+            "ymax": 0.7406
+          },
+          "text": "Handles SSO via MSAL.js/Azure AD, JWT validation at APIM, session lifecycle in Redis, and role-based\naccess control against the UseCaseCatalog.",
+          "type": "Text",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.7617,
+            "xmax": 0.37992817679558016,
+            "ymax": 0.7812
+          },
+          "text": "## 8 Use case Design",
+          "type": "Section-header",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.7891,
+            "xmax": 0.7600607734806629,
+            "ymax": 0.8
+          },
+          "text": "The primary use case covers the user journey from login to use-case workspace access.",
+          "type": "Text",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.8063,
+            "xmax": 0.8934486187845304,
+            "ymax": 0.8187
+          },
+          "text": "The sequence diagram is visible here <u>UserInterfaceFlow-Logintolanding-GeM-DocupediaII</u>",
+          "type": "Text",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.8242,
+            "xmax": 0.3255259668508288,
+            "ymax": 0.8336
+          },
+          "text": "**User Accesses the Platform**",
+          "type": "Section-header",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.8414,
+            "xmax": 0.8689790055248618,
+            "ymax": 0.8664
+          },
+          "text": "HTTPS request hits Azure Front Door: TLS 1.2 termination, WAF inspection (OWASP Top 10), DDoS\nprotection (L3/L4), CDN cache check. React SPA loads; MSAL.js checks for cached Azure AD session.",
+          "type": "Text",
+          "page_num": 5
+        },
+        {
+          "bbox": {
+            "xmin": 0.10541325966850829,
+            "ymin": 0.8914,
+            "xmax": 0.3377038674033149,
+            "ymax": 0.9
+          },
+          "text": "**Silent SSO & Token Issuance**",
+          "type": "Section-header",
+          "page_num": 5
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image": "page_006.png",
+      "result": [
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.0867,
+            "xmax": 0.8967491712707182,
+            "ymax": 0.1297
+          },
+          "text": "Azure AD recognizes the enterprise SSO session and issues ID Token (identity) and Access Token (role claims, use-case entitlements such as SmartTranslate\\_User, BasicChatbot\\_Admin). If expired, redirects to corporate login.",
+          "type": "Text",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.1469,
+            "xmax": 0.3465812154696133,
+            "ymax": 0.1633
+          },
+          "text": "### Token Decode & API Request",
+          "type": "Section-header",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.1664,
+            "xmax": 0.925657458563536,
+            "ymax": 0.1953
+          },
+          "text": "MSAL.js decodes JWT, extracts roles[]. SPA calls GET /api/usecases?roles=...&env=Prod through Browser \\(\\rightarrow\\) Front Door (WAF) \\(\\rightarrow\\) APIM (JWT validation, rate limiting) \\(\\rightarrow\\) App Service.",
+          "type": "Text",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.2148,
+            "xmax": 0.37776574585635364,
+            "ymax": 0.2313
+          },
+          "text": "### Catalog Query & Cache Hydration",
+          "type": "Section-header",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.2336,
+            "xmax": 0.9234950276243095,
+            "ymax": 0.2625
+          },
+          "text": "Backend queries UseCaseCatalog (PGSQL) matching roles against configured\\_roles. Returns accessible and locked sets. Free use cases always accessible. Results cached in Redis (SETEX catalog:{userId} 600).",
+          "type": "Text",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.2812,
+            "xmax": 0.24654033149171267,
+            "ymax": 0.2969
+          },
+          "text": "### Session Creation",
+          "type": "Section-header",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.3,
+            "xmax": 0.9234950276243095,
+            "ymax": 0.3289
+          },
+          "text": "POST /api/session creates server-side session in Redis: { tokenRef, accessibleIds[], ttl }. Flushed on logout or 30-min idle timeout.",
+          "type": "Text",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.3484,
+            "xmax": 0.28774033149171274,
+            "ymax": 0.3641
+          },
+          "text": "### Dynamic UI Rendering",
+          "type": "Section-header",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.3664,
+            "xmax": 0.925657458563536,
+            "ymax": 0.3961
+          },
+          "text": "Accessible tiles: interactive elements. Locked tiles: greyed-out with guidance popup (description, unlock steps, contact card, pre-filled email). Clicking accessible tile validates session via Redis before launching workspace.",
+          "type": "Text",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.4102,
+            "xmax": 0.38220441988950277,
+            "ymax": 0.4383
+          },
+          "text": "## 9 Interface Design",
+          "type": "Section-header",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.4523,
+            "xmax": 0.3155104972375691,
+            "ymax": 0.4727
+          },
+          "text": "### 9.1 User Interface",
+          "type": "Section-header",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.4773,
+            "xmax": 0.4521988950276243,
+            "ymax": 0.493
+          },
+          "text": "React SPA hosted on Azure Static Web Apps.",
+          "type": "Text",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.5109,
+            "xmax": 0.269985635359116,
+            "ymax": 0.5266
+          },
+          "text": "**Key characteristics:**",
+          "type": "Section-header",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.14206077348066298,
+            "ymin": 0.5305,
+            "xmax": 0.6210961325966851,
+            "ymax": 0.5437
+          },
+          "text": "\\(\\bullet\\) SSO login via MSAL.js with Azure AD; silent token acquisition",
+          "type": "List-item",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.14206077348066298,
+            "ymin": 0.5477,
+            "xmax": 0.5555403314917127,
+            "ymax": 0.5609
+          },
+          "text": "\\(\\bullet\\) Role-aware landing page with dynamic tile rendering",
+          "type": "List-item",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.14206077348066298,
+            "ymin": 0.5648,
+            "xmax": 0.6366883977900553,
+            "ymax": 0.5789
+          },
+          "text": "\\(\\bullet\\) Admin view: accessible tiles + consumption cost dashboard link",
+          "type": "List-item",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.14206077348066298,
+            "ymin": 0.582,
+            "xmax": 0.6200718232044199,
+            "ymax": 0.5953
+          },
+          "text": "\\(\\bullet\\) User view: accessible tiles; locked tiles with guidance popups",
+          "type": "List-item",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.14206077348066298,
+            "ymin": 0.5992,
+            "xmax": 0.39882099447513814,
+            "ymax": 0.6125
+          },
+          "text": "\\(\\bullet\\) Responsive,minimal click count",
+          "type": "List-item",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.14206077348066298,
+            "ymin": 0.6164,
+            "xmax": 0.6900662983425415,
+            "ymax": 0.6312
+          },
+          "text": "\\(\\bullet\\) Dynamic UI generation from access token claims (minimal hardcoding)",
+          "type": "List-item",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.6461,
+            "xmax": 0.39438232044198895,
+            "ymax": 0.6664
+          },
+          "text": "### 9.2 Component Interface",
+          "type": "Section-header",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.6703,
+            "xmax": 0.41668950276243094,
+            "ymax": 0.6844
+          },
+          "text": "**API Gateway (Azure API Management):**",
+          "type": "Section-header",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.14206077348066298,
+            "ymin": 0.6883,
+            "xmax": 0.778953591160221,
+            "ymax": 0.7008
+          },
+          "text": "\\(\\bullet\\) Deployed in VNet; inbound policies: validate-jwt, rate-limit-by-key, cors, set-header",
+          "type": "List-item",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.14206077348066298,
+            "ymin": 0.7055,
+            "xmax": 0.7234132596685083,
+            "ymax": 0.718
+          },
+          "text": "\\(\\bullet\\) Path-based versioning (/v1/, /v2/); per-BU subscription keys for chargeback",
+          "type": "List-item",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.14206077348066298,
+            "ymin": 0.7219,
+            "xmax": 0.564417679558011,
+            "ymax": 0.7352
+          },
+          "text": "\\(\\bullet\\) Throttling: 100 req/min per user, 1000 req/min per BU",
+          "type": "List-item",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.14206077348066298,
+            "ymin": 0.7398,
+            "xmax": 0.5322088397790055,
+            "ymax": 0.7523
+          },
+          "text": "\\(\\bullet\\) Application Insights integration for request tracing",
+          "type": "List-item",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.7734,
+            "xmax": 0.228785635359116,
+            "ymax": 0.7898
+          },
+          "text": "**API Endpoints:**",
+          "type": "Section-header",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.8102,
+            "xmax": 0.23208618784530388,
+            "ymax": 0.825
+          },
+          "text": "**Authentication:**",
+          "type": "Section-header",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.14206077348066298,
+            "ymin": 0.8289,
+            "xmax": 0.7311524861878452,
+            "ymax": 0.8422
+          },
+          "text": "\\(\\bullet\\) GET /api/v1/auth/guide -- Public integration guide (tenant, client IDs, flows)",
+          "type": "List-item",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.14206077348066298,
+            "ymin": 0.8453,
+            "xmax": 0.8523624309392266,
+            "ymax": 0.8594
+          },
+          "text": "\\(\\bullet\\) POST /api/v1/auth/login -- Validate Bearer token; return user context (delegated + app-only)",
+          "type": "List-item",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.14206077348066298,
+            "ymin": 0.8633,
+            "xmax": 0.6189337016574585,
+            "ymax": 0.8766
+          },
+          "text": "\\(\\bullet\\) GET /api/v1/auth/me -- Authenticated user profile from JWT",
+          "type": "List-item",
+          "page_num": 6
+        },
+        {
+          "bbox": {
+            "xmin": 0.10097458563535913,
+            "ymin": 0.8969,
+            "xmax": 0.14991381215469612,
+            "ymax": 0.9125
+          },
+          "text": "**LLM:**",
+          "type": "Section-header",
+          "page_num": 6
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image": "page_007.png",
+      "result": [
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.0867,
+            "xmax": 0.7478828729281769,
+            "ymax": 0.1016
+          },
+          "text": "\\(\\bullet\\) GET /api/v1/llm/models -- List registered models (OpenAI-compatible format)",
+          "type": "List-item",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.1039,
+            "xmax": 0.8878718232044199,
+            "ymax": 0.1187
+          },
+          "text": "\\(\\bullet\\) POST /api/v1/llm/chat/completions -- Chat completion via LLM Farm; supports stream:true (SSE)",
+          "type": "List-item",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.1383,
+            "xmax": 0.20431602209944752,
+            "ymax": 0.1531
+          },
+          "text": "**Translation:**",
+          "type": "Section-header",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.157,
+            "xmax": 0.8857093922651934,
+            "ymax": 0.1727
+          },
+          "text": "\\(\\bullet\\) POST /api/v1/translate/{full_path:path} -- Proxy to Azure Document Translation; Langfuse traced",
+          "type": "List-item",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.1906,
+            "xmax": 0.3710508287292818,
+            "ymax": 0.2062
+          },
+          "text": "**Secrets Management (Key Vault):**",
+          "type": "Section-header",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.2102,
+            "xmax": 0.6478419889502762,
+            "ymax": 0.2234
+          },
+          "text": "\\(\\bullet\\) Stores connection strings, Redis keys, API keys, TLS certificates",
+          "type": "List-item",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.2273,
+            "xmax": 0.7334287292817679,
+            "ymax": 0.2422
+          },
+          "text": "\\(\\bullet\\) Diagnostic logging to Log Analytics; auto-rotation every 90 days (production)",
+          "type": "List-item",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.2586,
+            "xmax": 0.31220994475138125,
+            "ymax": 0.2828
+          },
+          "text": "## 10Data design",
+          "type": "Title",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.2992,
+            "xmax": 0.7145359116022099,
+            "ymax": 0.3195
+          },
+          "text": "### 10.1 Database (applicable if Database Design involved)",
+          "type": "Section-header",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.3227,
+            "xmax": 0.8467856353591161,
+            "ymax": 0.3383
+          },
+          "text": "The platform uses a polyglot persistence strategy. Each store is selected for its data access pattern:",
+          "type": "Text",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.3586,
+            "xmax": 0.32882651933701657,
+            "ymax": 0.3734
+          },
+          "text": "**Azure Cosmos DB (NoSQL):**",
+          "type": "Section-header",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.3766,
+            "xmax": 0.8934486187845304,
+            "ymax": 0.4055
+          },
+          "text": "User profiles, Knowledge Base metadata, chat history. Chosen for flexible schema, global distribution, and low-latency point reads.",
+          "type": "Text",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.425,
+            "xmax": 0.4799690607734806,
+            "ymax": 0.4398
+          },
+          "text": "**Azure Database for PostgreSQL with pgvector:**",
+          "type": "Section-header",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.443,
+            "xmax": 0.892310497237569,
+            "ymax": 0.4719
+          },
+          "text": "Vector embeddings for semantic search/RAG. Langfuse persistent logging. Chosen for pgvector extension support and relational query capability.",
+          "type": "Text",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.4922,
+            "xmax": 0.2688475138121547,
+            "ymax": 0.507
+          },
+          "text": "**Azure Blob Storage:**",
+          "type": "Section-header",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.5102,
+            "xmax": 0.8901480662983426,
+            "ymax": 0.5258
+          },
+          "text": "Uploaded documents, hourly Langfuse trace exports. Chosen for cost-effective unstructured data storage.",
+          "type": "Text",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.5453,
+            "xmax": 0.28887845303867404,
+            "ymax": 0.5594
+          },
+          "text": "**Azure Cache for Redis:**",
+          "type": "Section-header",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.5633,
+            "xmax": 0.8912861878453039,
+            "ymax": 0.5906
+          },
+          "text": "Session store (session:{sessionId} \u2192 tokenRef, accessibleIds[], TTL) and catalog cache (catalog:{userId}, 600s TTL). Chosen for sub-millisecond latency.",
+          "type": "Text",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.6109,
+            "xmax": 0.2421016574585635,
+            "ymax": 0.6258
+          },
+          "text": "**Azure AI Search:**",
+          "type": "Section-header",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.6297,
+            "xmax": 0.741167955801105,
+            "ymax": 0.6445
+          },
+          "text": "Knowledge base search index. Chosen for integrated vector + keyword hybrid search.",
+          "type": "Text",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.6648,
+            "xmax": 0.38436685082872923,
+            "ymax": 0.6789
+          },
+          "text": "**UseCaseCatalog schema (PGSQL):**",
+          "type": "Section-header",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.6828,
+            "xmax": 0.3932441988950276,
+            "ymax": 0.6961
+          },
+          "text": "\\(\\bullet\\) id (INT PK) -- unique identifier",
+          "type": "List-item",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.7008,
+            "xmax": 0.42772928176795577,
+            "ymax": 0.7133
+          },
+          "text": "\\(\\bullet\\) name (VARCHAR) -- display name",
+          "type": "List-item",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.718,
+            "xmax": 0.41668950276243094,
+            "ymax": 0.7305
+          },
+          "text": "\\(\\bullet\\) category (VARCHAR) -- grouping",
+          "type": "List-item",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.7352,
+            "xmax": 0.5322088397790055,
+            "ymax": 0.7477
+          },
+          "text": "\\(\\bullet\\) configured_roles (JSON) -- roles granting access",
+          "type": "List-item",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.7523,
+            "xmax": 0.4344441988950276,
+            "ymax": 0.7648
+          },
+          "text": "\\(\\bullet\\) message (TEXT) -- denial guidance",
+          "type": "List-item",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.7695,
+            "xmax": 0.4589138121546961,
+            "ymax": 0.782
+          },
+          "text": "\\(\\bullet\\) environment (TEXT) -- Dev / QA / Prod",
+          "type": "List-item",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.14433701657458564,
+            "ymin": 0.7875,
+            "xmax": 0.4344441988950276,
+            "ymax": 0.7992
+          },
+          "text": "\\(\\bullet\\) pricing_model (TEXT) -- Free / Paid",
+          "type": "List-item",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.818,
+            "xmax": 0.7100972375690608,
+            "ymax": 0.8359
+          },
+          "text": "## 10.2 Data structure (data types, arrays, and structures)",
+          "type": "Section-header",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.8398,
+            "xmax": 0.5711325966850829,
+            "ymax": 0.8539
+          },
+          "text": "Principal data contracts exchanged across service boundaries:",
+          "type": "Text",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.8758,
+            "xmax": 0.4388828729281768,
+            "ymax": 0.8898
+          },
+          "text": "**UserInfoResponse (/auth/login, /auth/me):**",
+          "type": "Section-header",
+          "page_num": 7
+        },
+        {
+          "bbox": {
+            "xmin": 0.10211270718232045,
+            "ymin": 0.893,
+            "xmax": 0.526632044198895,
+            "ymax": 0.9078
+          },
+          "text": "{ oid, name, email, roles[], scopes, token_type, claims{} }",
+          "type": "Text",
+          "page_num": 7
+        }
+      ]
+    }
+  ],
+  "processing_notes": {
+    "original_chunk_count": 59,
+    "merged_chunk_count": 11,
+    "merge_strategy": "Same Section, Max 2048 chars, Deduplicated Breadcrumbs"
+  }
+}

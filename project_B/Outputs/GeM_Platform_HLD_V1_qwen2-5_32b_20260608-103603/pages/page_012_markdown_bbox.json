@@ -1,0 +1,358 @@
+{
+  "page": 12,
+  "image": "page_012.png",
+  "result": [
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.0867,
+        "xmax": 0.6122187845303867,
+        "ymax": 0.1008
+      },
+      "text": "\\(\\bullet\\) React SPA with dynamic tile rendering (admin + user views)",
+      "type": "List-item",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.1039,
+        "xmax": 0.5900254143646408,
+        "ymax": 0.118
+      },
+      "text": "\\(\\bullet\\) Smart Translate app using platform translation endpoints",
+      "type": "List-item",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.1203,
+        "xmax": 0.6534187845303867,
+        "ymax": 0.1359
+      },
+      "text": "\\(\\bullet\\) JIRA chatbot using platform LLM endpoints with Langfuse logging",
+      "type": "List-item",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.1555,
+        "xmax": 0.5244696132596685,
+        "ymax": 0.1711
+      },
+      "text": "**Capabilities verified in production-like environment:**",
+      "type": "Section-header",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.1742,
+        "xmax": 0.8011469613259669,
+        "ymax": 0.1883
+      },
+      "text": "\\(\\bullet\\) AI layer: OpenAI-compatible chat, embeddings (text-embedding-ada-002), tool-calling",
+      "type": "List-item",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.1914,
+        "xmax": 0.6445414364640885,
+        "ymax": 0.2055
+      },
+      "text": "\\(\\bullet\\) Translation: text and document translation with glossary support",
+      "type": "List-item",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.2086,
+        "xmax": 0.6588817679558011,
+        "ymax": 0.2219
+      },
+      "text": "\\(\\bullet\\) Auth: SSO with role-based access control via Azure AD App Roles",
+      "type": "List-item",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.2258,
+        "xmax": 0.7912453038674034,
+        "ymax": 0.2406
+      },
+      "text": "\\(\\bullet\\) Observability: Langfuse tracing with hourly Blob export; Swagger UI for all endpoints",
+      "type": "List-item",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.2609,
+        "xmax": 0.30219447513812153,
+        "ymax": 0.2758
+      },
+      "text": "**Architectural precedent:**",
+      "type": "Section-header",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.2789,
+        "xmax": 0.8479237569060774,
+        "ymax": 0.3078
+      },
+      "text": "The microservices-on-AKS pattern, Redis session management, and APIM gateway topology follow established Azure reference architectures with proven production track records.",
+      "type": "Text",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.3219,
+        "xmax": 0.41225082872928176,
+        "ymax": 0.3484
+      },
+      "text": "## 13Design Tools used",
+      "type": "Section-header",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.3516,
+        "xmax": 0.31323425414364636,
+        "ymax": 0.3656
+      },
+      "text": "**Design & Documentation:**",
+      "type": "Section-header",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.3695,
+        "xmax": 0.5322088397790055,
+        "ymax": 0.3828
+      },
+      "text": "\\(\\bullet\\) draw.io -- architecture and deployment diagrams",
+      "type": "List-item",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.3859,
+        "xmax": 0.6333878453038674,
+        "ymax": 0.4008
+      },
+      "text": "\\(\\bullet\\) Swagger UI -- API documentation (GeM Platform AI Gateway)",
+      "type": "List-item",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.4039,
+        "xmax": 0.6067558011049724,
+        "ymax": 0.4188
+      },
+      "text": "\\(\\bullet\\) Docupedia (Confluence) -- design specifications and ADRs",
+      "type": "List-item",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.4383,
+        "xmax": 0.2821635359116022,
+        "ymax": 0.4523
+      },
+      "text": "**Development & Build:**",
+      "type": "Section-header",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.457,
+        "xmax": 0.7033823204419889,
+        "ymax": 0.4703
+      },
+      "text": "\\(\\bullet\\) Github Enterprise -- CI/CD pipelines, work item tracking, branch policies",
+      "type": "List-item",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.4742,
+        "xmax": 0.6789127071823203,
+        "ymax": 0.4875
+      },
+      "text": "\\(\\bullet\\) uv (Astral) -- Python package management and deterministic locking",
+      "type": "List-item",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.4914,
+        "xmax": 0.5578165745856354,
+        "ymax": 0.5047
+      },
+      "text": "\\(\\bullet\\) Docker / AKS -- containerized build and deployment",
+      "type": "List-item",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.5094,
+        "xmax": 0.5100154696132597,
+        "ymax": 0.5219
+      },
+      "text": "\\(\\bullet\\) Helm -- Kubernetes deployment configuration",
+      "type": "List-item",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.5258,
+        "xmax": 0.5100154696132597,
+        "ymax": 0.5391
+      },
+      "text": "\\(\\bullet\\) Github Copilot -- For development assistance",
+      "type": "List-item",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.14433701657458564,
+        "ymin": 0.543,
+        "xmax": 0.7934077348066297,
+        "ymax": 0.557
+      },
+      "text": "\\(\\bullet\\) GeM code2UT extensions -- For creating test cases and generating coverage report",
+      "type": "List-item",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.5961,
+        "xmax": 0.2576939226519337,
+        "ymax": 0.6109
+      },
+      "text": "**Quality & Security:**",
+      "type": "Section-header",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.6133,
+        "xmax": 0.8912861878453039,
+        "ymax": 0.6422
+      },
+      "text": "See Verification Criteria (Section 15) for the complete toolchain. Key tools: ruff, mypy, pytest, SonarQube, Grype/Snyk, gitleaks, GeM 2UT.",
+      "type": "Text",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.6586,
+        "xmax": 0.7679138121546961,
+        "ymax": 0.6828
+      },
+      "text": "## 14Additional Hardware and Software required",
+      "type": "Section-header",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.6867,
+        "xmax": 0.8957248618784531,
+        "ymax": 0.7023
+      },
+      "text": "All infrastructure runs on Azure. The following services are required beyond standard development tooling:",
+      "type": "Text",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.7227,
+        "xmax": 0.18769944751381215,
+        "ymax": 0.7375
+      },
+      "text": "**Compute:**",
+      "type": "Section-header",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.7406,
+        "xmax": 0.809,
+        "ymax": 0.7547
+      },
+      "text": "AKS (microservices), App Service (backend API), Static Web Apps (SPA), VM (Langfuse host)",
+      "type": "Text",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.7758,
+        "xmax": 0.2933171270718232,
+        "ymax": 0.7898
+      },
+      "text": "**Networking & Security:**",
+      "type": "Section-header",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.7937,
+        "xmax": 0.8845712707182319,
+        "ymax": 0.8211
+      },
+      "text": "Front Door (CDN/WAF/DDoS), API Management (gateway), VNet, Key Vault, AI Guardrails, Defender for Cloud",
+      "type": "Text",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.843,
+        "xmax": 0.14991381215469612,
+        "ymax": 0.8562
+      },
+      "text": "**Data:**",
+      "type": "Section-header",
+      "page_num": 12
+    },
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.8609,
+        "xmax": 0.6733359116022098,
+        "ymax": 0.8742
+      },
+      "text": "Cosmos DB, PostgreSQL (pgvector), Blob Storage, Redis Cache, AI Search",
+      "type": "Text",
+      "page_num": 12
+    }
+  ]
+}

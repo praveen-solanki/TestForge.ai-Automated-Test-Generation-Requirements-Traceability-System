@@ -1,0 +1,17 @@
+{
+  "page": 2,
+  "image": "page_002.png",
+  "result": [
+    {
+      "bbox": {
+        "xmin": 0.10211270718232045,
+        "ymin": 0.0859,
+        "xmax": 0.5788718232044199,
+        "ymax": 0.3672
+      },
+      "text": "| POP | Point of Presence |\n| --- | --- |\n| RACI | Responsible, Accountable, Consulted, Informed |\n| RAG | Retrieval Augmented Generation |\n| RBAC | Role-Based Access Control |\n| REST | Representational State Transfer |\n| SAST | Static Application Security Testing |\n| SBOM | Software Bill of Materials |\n| SDLC | Software Development Life Cycle |\n| SPA | Single Page Application |\n| SSE | Server-Sent Events |\n| SSO | Single Sign-On |\n| TLS | Transport Layer Security |\n| TTL | Time To Live |\n| VNet | Virtual Network |\n| WAF | Web Application Firewall |\n| XSS | Cross-Site Scripting |",
+      "type": "Table",
+      "page_num": 2
+    }
+  ]
+}

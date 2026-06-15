@@ -1,0 +1,127 @@
+{
+  "page": 14,
+  "image": "page_014.png",
+  "result": [
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.107,
+        "xmax": 0.8778563535911602,
+        "ymax": 0.1297
+      },
+      "text": "A detailed requirement-to-design traceability matrix is maintained as a separate artifact and linked to this document.",
+      "type": "Text",
+      "page_num": 14
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.1531,
+        "xmax": 0.30219447513812153,
+        "ymax": 0.1688
+      },
+      "text": "## 17 References",
+      "type": "Section-header",
+      "page_num": 14
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.1805,
+        "xmax": 0.8789944751381215,
+        "ymax": 0.1914
+      },
+      "text": "Ref 1. GeM_Detailed_Requirements.docx — Requirements baseline (Requirement_document_baseline)",
+      "type": "List-item",
+      "page_num": 14
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.1977,
+        "xmax": 0.8967491712707182,
+        "ymax": 0.2219
+      },
+      "text": "Ref 2. GeM platform Functional View (Docupedia, v12, Apr 2026) — Functional architecture (GeM platform Functional View - GeM - Docupedia II)",
+      "type": "List-item",
+      "page_num": 14
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.2281,
+        "xmax": 0.8500861878453039,
+        "ymax": 0.2531
+      },
+      "text": "Ref 3. GeM Platform Architecture and demo outcomes (Docupedia, v56, Apr 2026) — Architecture & DevSecOps (GeM Platform Architecture and demo outcomes - GeM - Docupedia II)",
+      "type": "List-item",
+      "page_num": 14
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.2594,
+        "xmax": 0.8668165745856353,
+        "ymax": 0.2844
+      },
+      "text": "Ref 4. User Interface Flow – Login to landing (Docupedia, v26, Apr 2026) — UI flow specification (User Interface Flow -Login to landing - GeM - Docupedia II)",
+      "type": "List-item",
+      "page_num": 14
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.2898,
+        "xmax": 0.9101790055248619,
+        "ymax": 0.3148
+      },
+      "text": "Ref 5. GeM Platform AI Gateway – Swagger UI — API documentation (GeM Platform AI Gateway - Swagger UI)",
+      "type": "List-item",
+      "page_num": 14
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.3211,
+        "xmax": 0.6744740331491713,
+        "ymax": 0.332
+      },
+      "text": "Ref 6. Azure Front Door — https://learn.microsoft.com/en-us/azure/frontdoor/",
+      "type": "List-item",
+      "page_num": 14
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.3383,
+        "xmax": 0.8445093922651934,
+        "ymax": 0.35
+      },
+      "text": "Ref 7. MSAL.js — https://learn.microsoft.com/en-us/azure/active-directory/develop/msal-js-overview",
+      "type": "List-item",
+      "page_num": 14
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.3555,
+        "xmax": 0.4388828729281768,
+        "ymax": 0.3664
+      },
+      "text": "Ref 8. Langfuse — https://langfuse.com/docs",
+      "type": "List-item",
+      "page_num": 14
+    },
+    {
+      "bbox": {
+        "xmin": 0.10541325966850829,
+        "ymin": 0.3727,
+        "xmax": 0.5655558011049724,
+        "ymax": 0.3836
+      },
+      "text": "Ref 9. GeM 2UT — Release 1.1.2 (GeM/GeM-Releases)",
+      "type": "List-item",
+      "page_num": 14
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+streamlit
+neo4j
+networkx
+numpy
+scikit-learn
+tree-sitter
+tree-sitter-python
+requests
+python-dotenv
+pytest

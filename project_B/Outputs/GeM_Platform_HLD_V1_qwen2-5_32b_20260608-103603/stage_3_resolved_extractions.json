@@ -1,0 +1,1922 @@
+[
+  {
+    "chunk_id": "chunk_361c5f6e82dcb6e47f8726f40b537746",
+    "document": "GeM_Platform_HLD_V1_qwen2-5_32b_20260608-103603.pdf",
+    "section": "6 Design overview",
+    "subsection": "**Layer 1 \u2013 User Interface**",
+    "chunk_type": "List Block",
+    "page": 6,
+    "entities": [
+      {
+        "name": "azure static web apps",
+        "type": "Entity"
+      },
+      {
+        "name": "azure app service",
+        "type": "Entity"
+      },
+      {
+        "name": "rest",
+        "type": "Entity"
+      },
+      {
+        "name": "n8n",
+        "type": "Entity"
+      },
+      {
+        "name": "langfuse",
+        "type": "Entity"
+      },
+      {
+        "name": "bd llm farm",
+        "type": "Entity"
+      },
+      {
+        "name": "gpt",
+        "type": "Entity"
+      },
+      {
+        "name": "gemini",
+        "type": "Entity"
+      },
+      {
+        "name": "claude",
+        "type": "Entity"
+      },
+      {
+        "name": "azure translation",
+        "type": "Entity"
+      },
+      {
+        "name": "mcp",
+        "type": "Entity"
+      },
+      {
+        "name": "jira",
+        "type": "Entity"
+      },
+      {
+        "name": "docupedia",
+        "type": "Entity"
+      },
+      {
+        "name": "sharepoint",
+        "type": "Entity"
+      },
+      {
+        "name": "web search",
+        "type": "Entity"
+      },
+      {
+        "name": "cosmos db",
+        "type": "Entity"
+      },
+      {
+        "name": "blob storage",
+        "type": "Entity"
+      },
+      {
+        "name": "ai search",
+        "type": "Entity"
+      },
+      {
+        "name": "postgresql/pgvector",
+        "type": "Entity"
+      },
+      {
+        "name": "redis",
+        "type": "Entity"
+      },
+      {
+        "name": "aks",
+        "type": "Entity"
+      },
+      {
+        "name": "azure devops",
+        "type": "Entity"
+      },
+      {
+        "name": "iac",
+        "type": "Entity"
+      },
+      {
+        "name": "guardrails",
+        "type": "Entity"
+      },
+      {
+        "name": "iam",
+        "type": "Entity"
+      },
+      {
+        "name": "sso",
+        "type": "Entity"
+      },
+      {
+        "name": "rbac",
+        "type": "Entity"
+      },
+      {
+        "name": "mfa",
+        "type": "Entity"
+      },
+      {
+        "name": "api management",
+        "type": "Entity"
+      },
+      {
+        "name": "key vault",
+        "type": "Entity"
+      },
+      {
+        "name": "usage monitoring",
+        "type": "Entity"
+      },
+      {
+        "name": "cost analytics",
+        "type": "Entity"
+      },
+      {
+        "name": "model governance",
+        "type": "Entity"
+      }
+    ],
+    "relationships": []
+  },
+  {
+    "chunk_id": "chunk_d12c0734d4bd0e469d9cfce547f48296",
+    "document": "GeM_Platform_HLD_V1_qwen2-5_32b_20260608-103603.pdf",
+    "section": "1 Introduction",
+    "subsection": null,
+    "chunk_type": "List Block",
+    "page": 4,
+    "entities": [
+      {
+        "name": "ge_m_platform",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_paas_services",
+        "type": "Entity"
+      },
+      {
+        "name": "langfuse",
+        "type": "Entity"
+      },
+      {
+        "name": "pgvector",
+        "type": "Entity"
+      },
+      {
+        "name": "rag-based_use_cases",
+        "type": "Entity"
+      }
+    ],
+    "relationships": []
+  },
+  {
+    "chunk_id": "chunk_d472e90c0dccd76063f5a0691b86fa46",
+    "document": "GeM_Platform_HLD_V1_qwen2-5_32b_20260608-103603.pdf",
+    "section": null,
+    "subsection": "Abbreviations",
+    "chunk_type": "List-Block",
+    "page": 3,
+    "entities": [
+      {
+        "name": "design_methododology",
+        "type": "Entity"
+      },
+      {
+        "name": "architecture_design",
+        "type": "Entity"
+      },
+      {
+        "name": "use_case_design",
+        "type": "Entity"
+      },
+      {
+        "name": "interface_design",
+        "type": "Entity"
+      },
+      {
+        "name": "user_interface",
+        "type": "Entity"
+      },
+      {
+        "name": "component_interface",
+        "type": "Entity"
+      },
+      {
+        "name": "data_design",
+        "type": "Entity"
+      },
+      {
+        "name": "database",
+        "type": "Entity"
+      },
+      {
+        "name": "data_structure",
+        "type": "Entity"
+      },
+      {
+        "name": "design_alternatives",
+        "type": "Entity"
+      },
+      {
+        "name": "design_tools_used",
+        "type": "Entity"
+      },
+      {
+        "name": "testing_strategy",
+        "type": "Entity"
+      },
+      {
+        "name": "review_strategy",
+        "type": "Entity"
+      },
+      {
+        "name": "traceability_matrix",
+        "type": "Entity"
+      }
+    ],
+    "relationships": []
+  },
+  {
+    "chunk_id": "chunk_000ff770674d8eac46729d72e187cca7",
+    "document": "GeM_Platform_HLD_V1_qwen2-5_32b_20260608-103603.pdf",
+    "section": "10Data design",
+    "subsection": "**Data:**",
+    "chunk_type": "Concept Declaration",
+    "page": 12,
+    "entities": [
+      {
+        "name": "cosmos_db",
+        "type": "Entity"
+      },
+      {
+        "name": "postgresql",
+        "type": "Entity"
+      },
+      {
+        "name": "pgvector",
+        "type": "Entity"
+      },
+      {
+        "name": "blob_storage",
+        "type": "Entity"
+      },
+      {
+        "name": "redis_cache",
+        "type": "Entity"
+      },
+      {
+        "name": "ai_search",
+        "type": "Entity"
+      },
+      {
+        "name": "bd_llm_farm",
+        "type": "Entity"
+      },
+      {
+        "name": "gpt_4o",
+        "type": "Entity"
+      },
+      {
+        "name": "gpt_4o_mini",
+        "type": "Entity"
+      },
+      {
+        "name": "gemini",
+        "type": "Entity"
+      },
+      {
+        "name": "claude",
+        "type": "Entity"
+      },
+      {
+        "name": "mistral",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_ai_service",
+        "type": "Entity"
+      },
+      {
+        "name": "translation",
+        "type": "Entity"
+      },
+      {
+        "name": "langfuse",
+        "type": "Entity"
+      },
+      {
+        "name": "self_hosted",
+        "type": "Entity"
+      },
+      {
+        "name": "vm",
+        "type": "Entity"
+      },
+      {
+        "name": "application_insights",
+        "type": "Entity"
+      },
+      {
+        "name": "log_analytics_workspace",
+        "type": "Entity"
+      }
+    ],
+    "relationships": []
+  },
+  {
+    "chunk_id": "chunk_f556bd05dd640ce0418ad50dde936db4",
+    "document": "GeM_Platform_HLD_V1_qwen2-5_32b_20260608-103603.pdf",
+    "section": null,
+    "subsection": "**Status: In Progress**",
+    "chunk_type": "Concept Declaration",
+    "page": 1,
+    "entities": [
+      {
+        "name": "azure_active_directory",
+        "type": "Entity"
+      },
+      {
+        "name": "architecture_decision_record",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_kubernetes_service",
+        "type": "Entity"
+      },
+      {
+        "name": "application_programming_interface",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_api_management",
+        "type": "Entity"
+      },
+      {
+        "name": "architecture_review_board",
+        "type": "Entity"
+      },
+      {
+        "name": "content_delivery_network",
+        "type": "Entity"
+      },
+      {
+        "name": "continuous_integration_continuous_deployment",
+        "type": "Entity"
+      },
+      {
+        "name": "cross_origin_resource_sharing",
+        "type": "Entity"
+      },
+      {
+        "name": "common_vulnerabilities_and_exposures",
+        "type": "Entity"
+      },
+      {
+        "name": "distributed_denial_of_service",
+        "type": "Entity"
+      },
+      {
+        "name": "disaster_recovery",
+        "type": "Entity"
+      },
+      {
+        "name": "high_level_design",
+        "type": "Entity"
+      },
+      {
+        "name": "infrastructure_as_code",
+        "type": "Entity"
+      },
+      {
+        "name": "identity_and_access_management",
+        "type": "Entity"
+      },
+      {
+        "name": "json_web_token",
+        "type": "Entity"
+      },
+      {
+        "name": "large_language_model",
+        "type": "Entity"
+      },
+      {
+        "name": "model_context_protocol",
+        "type": "Entity"
+      },
+      {
+        "name": "multi_factor_authentication",
+        "type": "Entity"
+      },
+      {
+        "name": "microsoft_authentication_library",
+        "type": "Entity"
+      },
+      {
+        "name": "object_oriented_design",
+        "type": "Entity"
+      },
+      {
+        "name": "open_ww_application_security_project",
+        "type": "Entity"
+      },
+      {
+        "name": "point_of_presence",
+        "type": "Entity"
+      },
+      {
+        "name": "responsible_accountable_consulted_informed",
+        "type": "Entity"
+      },
+      {
+        "name": "retrieval_augmented_generation",
+        "type": "Entity"
+      },
+      {
+        "name": "role_based_access_control",
+        "type": "Entity"
+      },
+      {
+        "name": "representational_state_transfer",
+        "type": "Entity"
+      },
+      {
+        "name": "static_application_security_testing",
+        "type": "Entity"
+      },
+      {
+        "name": "software_bill_of_materials",
+        "type": "Entity"
+      },
+      {
+        "name": "software_development_life_cycle",
+        "type": "Entity"
+      },
+      {
+        "name": "single_page_application",
+        "type": "Entity"
+      },
+      {
+        "name": "server_sent_events",
+        "type": "Entity"
+      },
+      {
+        "name": "single_sign_on",
+        "type": "Entity"
+      },
+      {
+        "name": "transport_layer_security",
+        "type": "Entity"
+      },
+      {
+        "name": "time_to_live",
+        "type": "Entity"
+      },
+      {
+        "name": "virtual_network",
+        "type": "Entity"
+      },
+      {
+        "name": "web_application_firewall",
+        "type": "Entity"
+      },
+      {
+        "name": "cross_site_scripting",
+        "type": "Entity"
+      }
+    ],
+    "relationships": []
+  },
+  {
+    "chunk_id": "chunk_79678bb345ecb17899fa9505243fed92",
+    "document": "GeM_Platform_HLD_V1_qwen2-5_32b_20260608-103603.pdf",
+    "section": "10Data design",
+    "subsection": "**Capabilities verified in production-like environment:**",
+    "chunk_type": "List-Block",
+    "page": 12,
+    "entities": [
+      {
+        "name": "openai",
+        "type": "Entity"
+      },
+      {
+        "name": "text-embedding-ada-002",
+        "type": "Entity"
+      },
+      {
+        "name": "azure ad app roles",
+        "type": "Entity"
+      },
+      {
+        "name": "langfuse",
+        "type": "Entity"
+      },
+      {
+        "name": "blob export",
+        "type": "Entity"
+      },
+      {
+        "name": "swagger ui",
+        "type": "Entity"
+      },
+      {
+        "name": "draw.io",
+        "type": "Entity"
+      },
+      {
+        "name": "docupedia (confluence)",
+        "type": "Entity"
+      },
+      {
+        "name": "github enterprise",
+        "type": "Entity"
+      },
+      {
+        "name": "uv (astral)",
+        "type": "Entity"
+      },
+      {
+        "name": "docker",
+        "type": "Entity"
+      },
+      {
+        "name": "aks",
+        "type": "Entity"
+      },
+      {
+        "name": "helm",
+        "type": "Entity"
+      },
+      {
+        "name": "github copilot",
+        "type": "Entity"
+      },
+      {
+        "name": "gem code2ut extensions",
+        "type": "Entity"
+      },
+      {
+        "name": "ruff",
+        "type": "Entity"
+      },
+      {
+        "name": "mypy",
+        "type": "Entity"
+      },
+      {
+        "name": "pytest",
+        "type": "Entity"
+      },
+      {
+        "name": "sonarqube",
+        "type": "Entity"
+      },
+      {
+        "name": "grype/snyk",
+        "type": "Entity"
+      },
+      {
+        "name": "gitleaks",
+        "type": "Entity"
+      },
+      {
+        "name": "gem 2ut",
+        "type": "Entity"
+      },
+      {
+        "name": "aks",
+        "type": "Entity"
+      },
+      {
+        "name": "app service",
+        "type": "Entity"
+      },
+      {
+        "name": "static web apps",
+        "type": "Entity"
+      },
+      {
+        "name": "vm (langfuse host)",
+        "type": "Entity"
+      },
+      {
+        "name": "front door",
+        "type": "Entity"
+      },
+      {
+        "name": "api management",
+        "type": "Entity"
+      },
+      {
+        "name": "vnet",
+        "type": "Entity"
+      },
+      {
+        "name": "key vault",
+        "type": "Entity"
+      },
+      {
+        "name": "ai guardrails",
+        "type": "Entity"
+      },
+      {
+        "name": "defender for cloud",
+        "type": "Entity"
+      }
+    ],
+    "relationships": []
+  },
+  {
+    "chunk_id": "chunk_630b65228ecdb7bbbf406677f883d16e",
+    "document": "GeM_Platform_HLD_V1_qwen2-5_32b_20260608-103603.pdf",
+    "section": "10Data design",
+    "subsection": "10.1 Database (applicable if Database Design involved)",
+    "chunk_type": "List Block",
+    "page": 10,
+    "entities": [
+      {
+        "name": "polyglot_persistence_strategy",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_cosmos_db",
+        "type": "Entity"
+      },
+      {
+        "name": "no_sql",
+        "type": "Entity"
+      },
+      {
+        "name": "user_profiles",
+        "type": "Entity"
+      },
+      {
+        "name": "knowledge_base_metadata",
+        "type": "Entity"
+      },
+      {
+        "name": "chat_history",
+        "type": "Entity"
+      },
+      {
+        "name": "flexible_schema",
+        "type": "Entity"
+      },
+      {
+        "name": "global_distribution",
+        "type": "Entity"
+      },
+      {
+        "name": "low_latency_point_reads",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_database_for_postgresql_with_pgvvector",
+        "type": "Entity"
+      },
+      {
+        "name": "vectorembeddings",
+        "type": "Entity"
+      },
+      {
+        "name": "semantic_search",
+        "type": "Entity"
+      },
+      {
+        "name": "rag",
+        "type": "Entity"
+      },
+      {
+        "name": "langfuse_persistent_logging",
+        "type": "Entity"
+      },
+      {
+        "name": "pgvector_extension_support",
+        "type": "Entity"
+      },
+      {
+        "name": "relational_query_capability",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_blob_storage",
+        "type": "Entity"
+      },
+      {
+        "name": "uploaded_documents",
+        "type": "Entity"
+      },
+      {
+        "name": "hourly_langfuse_trace_exports",
+        "type": "Entity"
+      },
+      {
+        "name": "cost_effective_unstructured_data_storage",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_cache_for_redis",
+        "type": "Entity"
+      },
+      {
+        "name": "session_store",
+        "type": "Entity"
+      },
+      {
+        "name": "catalog_cache",
+        "type": "Entity"
+      },
+      {
+        "name": "sub_millisecond_latency",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_ai_search",
+        "type": "Entity"
+      },
+      {
+        "name": "knowledge_base_search_index",
+        "type": "Entity"
+      },
+      {
+        "name": "integrated_vector_plus_keyword_hybrid_search",
+        "type": "Entity"
+      },
+      {
+        "name": "usecasecatalog_schema_pgsql",
+        "type": "Entity"
+      },
+      {
+        "name": "inforesponse",
+        "type": "Entity"
+      },
+      {
+        "name": "userinforesponse_authlogin_authme",
+        "type": "Entity"
+      },
+      {
+        "name": "session_object_redis",
+        "type": "Entity"
+      },
+      {
+        "name": "catalog_cache_redis",
+        "type": "Entity"
+      }
+    ],
+    "relationships": []
+  },
+  {
+    "chunk_id": "chunk_15d3fb85b1f7832e0d8507461d58df4d",
+    "document": "GeM_Platform_HLD_V1_qwen2-5_32b_20260608-103603.pdf",
+    "section": "3 Design Methodology",
+    "subsection": "**Development process:**",
+    "chunk_type": "List Block",
+    "page": 4,
+    "entities": [
+      {
+        "name": "microservices_architecture_pattern",
+        "type": "Entity"
+      },
+      {
+        "name": "devsecops_practices",
+        "type": "Entity"
+      },
+      {
+        "name": "trunk-based_development",
+        "type": "Entity"
+      },
+      {
+        "name": "agile_scrum_sprints",
+        "type": "Entity"
+      },
+      {
+        "name": "weekly_platform_demonstrations",
+        "type": "Entity"
+      },
+      {
+        "name": "branch_naming_convention",
+        "type": "Entity"
+      },
+      {
+        "name": "feature_branches",
+        "type": "Entity"
+      },
+      {
+        "name": "bugfix_branches",
+        "type": "Entity"
+      },
+      {
+        "name": "hotfix_branches",
+        "type": "Entity"
+      },
+      {
+        "name": "release_branches",
+        "type": "Entity"
+      },
+      {
+        "name": "security_by_design",
+        "type": "Entity"
+      },
+      {
+        "name": "shift_left",
+        "type": "Entity"
+      },
+      {
+        "name": "automation_first",
+        "type": "Entity"
+      },
+      {
+        "name": "defence_in_depth",
+        "type": "Entity"
+      },
+      {
+        "name": "immutable_infrastructure",
+        "type": "Entity"
+      },
+      {
+        "name": "least_privilege",
+        "type": "Entity"
+      },
+      {
+        "name": "traceability_auditability",
+        "type": "Entity"
+      },
+      {
+        "name": "environment_parity",
+        "type": "Entity"
+      }
+    ],
+    "relationships": []
+  },
+  {
+    "chunk_id": "chunk_2889f515a224240b30a059e3f43b2277",
+    "document": "GeM_Platform_HLD_V1_qwen2-5_32b_20260608-103603.pdf",
+    "section": "9 Interface Design",
+    "subsection": "9.1 User Interface",
+    "chunk_type": "Concept Declaration",
+    "page": 9,
+    "entities": [
+      {
+        "name": "react_spa",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_static_web_apps",
+        "type": "Entity"
+      },
+      {
+        "name": "msal_js",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_ad",
+        "type": "Entity"
+      },
+      {
+        "name": "sso_login",
+        "type": "Entity"
+      },
+      {
+        "name": "role_aware_landing_page",
+        "type": "Entity"
+      },
+      {
+        "name": "dynamic_tile_rendering",
+        "type": "Entity"
+      },
+      {
+        "name": "admin_view",
+        "type": "Entity"
+      },
+      {
+        "name": "user_view",
+        "type": "Entity"
+      },
+      {
+        "name": "responsive_design",
+        "type": "Entity"
+      },
+      {
+        "name": "minimal_click_count",
+        "type": "Entity"
+      },
+      {
+        "name": "dynamic_ui_generation",
+        "type": "Entity"
+      },
+      {
+        "name": "access_token_claims",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_api_management",
+        "type": "Entity"
+      },
+      {
+        "name": "vnet",
+        "type": "Entity"
+      },
+      {
+        "name": "inbound_policies",
+        "type": "Entity"
+      },
+      {
+        "name": "validate_jwt_policy",
+        "type": "Entity"
+      },
+      {
+        "name": "rate_limit_by_key_policy",
+        "type": "Entity"
+      },
+      {
+        "name": "cors_policy",
+        "type": "Entity"
+      },
+      {
+        "name": "set_header_policy",
+        "type": "Entity"
+      },
+      {
+        "name": "path_based_versioning",
+        "type": "Entity"
+      },
+      {
+        "name": "per_bu_subscription_keys",
+        "type": "Entity"
+      },
+      {
+        "name": "throttling",
+        "type": "Entity"
+      },
+      {
+        "name": "application_insights_integration",
+        "type": "Entity"
+      },
+      {
+        "name": "authentication",
+        "type": "Entity"
+      },
+      {
+        "name": "public_integration_guide",
+        "type": "Entity"
+      },
+      {
+        "name": "validate_bearer_token",
+        "type": "Entity"
+      },
+      {
+        "name": "return_user_context",
+        "type": "Entity"
+      },
+      {
+        "name": "authenticated_user_profile_from_jwt",
+        "type": "Entity"
+      },
+      {
+        "name": "llm_farm",
+        "type": "Entity"
+      },
+      {
+        "name": "list_registered_models",
+        "type": "Entity"
+      },
+      {
+        "name": "chat_completion_api",
+        "type": "Entity"
+      },
+      {
+        "name": "sse_support",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_document_translation",
+        "type": "Entity"
+      },
+      {
+        "name": "langfuse_tracing",
+        "type": "Entity"
+      },
+      {
+        "name": "key_vault",
+        "type": "Entity"
+      },
+      {
+        "name": "store_connection_strings",
+        "type": "Entity"
+      },
+      {
+        "name": "store_redis_keys",
+        "type": "Entity"
+      },
+      {
+        "name": "store_api_keys",
+        "type": "Entity"
+      },
+      {
+        "name": "tls_certificates",
+        "type": "Entity"
+      },
+      {
+        "name": "diagnostic_logging_to_log_analytics",
+        "type": "Entity"
+      },
+      {
+        "name": "auto_rotation",
+        "type": "Entity"
+      }
+    ],
+    "relationships": []
+  },
+  {
+    "chunk_id": "chunk_7a3a011d47003af124136571e335163d",
+    "document": "GeM_Platform_HLD_V1_qwen2-5_32b_20260608-103603.pdf",
+    "section": "2 Design Scope",
+    "subsection": "**In-scope:**",
+    "chunk_type": "List-Block",
+    "page": 4,
+    "entities": [
+      {
+        "name": "user_interface_layer",
+        "type": "Entity"
+      },
+      {
+        "name": "react_spa",
+        "type": "Entity"
+      },
+      {
+        "name": "sso",
+        "type": "Entity"
+      },
+      {
+        "name": "dynamic_use_case_tile_rendering",
+        "type": "Entity"
+      },
+      {
+        "name": "agents_orchestration_layer",
+        "type": "Entity"
+      },
+      {
+        "name": "n8n",
+        "type": "Entity"
+      },
+      {
+        "name": "langfuse_tracing",
+        "type": "Entity"
+      },
+      {
+        "name": "ai_layer",
+        "type": "Entity"
+      },
+      {
+        "name": "bd_llm_farm",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_ai_translation_service",
+        "type": "Entity"
+      },
+      {
+        "name": "tools_layer",
+        "type": "Entity"
+      },
+      {
+        "name": "mcp",
+        "type": "Entity"
+      },
+      {
+        "name": "connectors_jira_docupedia_sharepoint",
+        "type": "Entity"
+      },
+      {
+        "name": "web_search",
+        "type": "Entity"
+      },
+      {
+        "name": "data_store_layer",
+        "type": "Entity"
+      },
+      {
+        "name": "cosmos_db",
+        "type": "Entity"
+      },
+      {
+        "name": "blob_storage",
+        "type": "Entity"
+      },
+      {
+        "name": "ai_search",
+        "type": "Entity"
+      },
+      {
+        "name": "postgresql_pgvvector",
+        "type": "Entity"
+      },
+      {
+        "name": "redis",
+        "type": "Entity"
+      },
+      {
+        "name": "infrastructure_layer",
+        "type": "Entity"
+      },
+      {
+        "name": "aks",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_devops",
+        "type": "Entity"
+      },
+      {
+        "name": "iac",
+        "type": "Entity"
+      },
+      {
+        "name": "security_compliance",
+        "type": "Entity"
+      },
+      {
+        "name": "monitoring_analytics",
+        "type": "Entity"
+      }
+    ],
+    "relationships": []
+  },
+  {
+    "chunk_id": "chunk_7315dd22d6982afac146f1fd05f0a16c",
+    "document": "GeM_Platform_HLD_V1_qwen2-5_32b_20260608-103603.pdf",
+    "section": "5 Design Considerations",
+    "subsection": "**Error handling & resilience:**",
+    "chunk_type": "List-Block",
+    "page": 6,
+    "entities": [
+      {
+        "name": "api_management",
+        "type": "Entity"
+      },
+      {
+        "name": "redis_cache",
+        "type": "Entity"
+      },
+      {
+        "name": "postgresql",
+        "type": "Entity"
+      },
+      {
+        "name": "session_expiry",
+        "type": "Entity"
+      },
+      {
+        "name": "langfuse_tracing",
+        "type": "Entity"
+      },
+      {
+        "name": "aks_horizontal_pod_autoscaling",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_front_door",
+        "type": "Entity"
+      },
+      {
+        "name": "cosmos_db",
+        "type": "Entity"
+      },
+      {
+        "name": "stateless_microservices",
+        "type": "Entity"
+      },
+      {
+        "name": "msal_js",
+        "type": "Entity"
+      },
+      {
+        "name": "server_sent_events",
+        "type": "Entity"
+      },
+      {
+        "name": "rolling_deployments",
+        "type": "Entity"
+      },
+      {
+        "name": "container_images",
+        "type": "Entity"
+      }
+    ],
+    "relationships": []
+  },
+  {
+    "chunk_id": "chunk_75c49c065d2838977a251549c161bf43",
+    "document": "GeM_Platform_HLD_V1_qwen2-5_32b_20260608-103603.pdf",
+    "section": "5 Design Considerations",
+    "subsection": "**Functionality:**",
+    "chunk_type": "Concept Declaration",
+    "page": 5,
+    "entities": [
+      {
+        "name": "bd_llm_farm",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_document_translation",
+        "type": "Entity"
+      },
+      {
+        "name": "sso_authentication",
+        "type": "Entity"
+      },
+      {
+        "name": "role_based_access_control",
+        "type": "Entity"
+      },
+      {
+        "name": "llm_observability",
+        "type": "Entity"
+      },
+      {
+        "name": "langfuse",
+        "type": "Entity"
+      },
+      {
+        "name": "lagengraph",
+        "type": "Entity"
+      },
+      {
+        "name": "crewai",
+        "type": "Entity"
+      },
+      {
+        "name": "langchain",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_front_door",
+        "type": "Entity"
+      },
+      {
+        "name": "ddos_protection",
+        "type": "Entity"
+      },
+      {
+        "name": "waf_owasp_top_10",
+        "type": "Entity"
+      },
+      {
+        "name": "cdn_caching",
+        "type": "Entity"
+      },
+      {
+        "name": "redis_session_management",
+        "type": "Entity"
+      },
+      {
+        "name": "msal_js",
+        "type": "Entity"
+      },
+      {
+        "name": "interactive_tiles",
+        "type": "Entity"
+      },
+      {
+        "name": "guidance_popups",
+        "type": "Entity"
+      },
+      {
+        "name": "redis_catalog_cache",
+        "type": "Entity"
+      },
+      {
+        "name": "cdn_serving_static_assets",
+        "type": "Entity"
+      },
+      {
+        "name": "api_management_rate_limiting",
+        "type": "Entity"
+      },
+      {
+        "name": "aks_containerized_microservices",
+        "type": "Entity"
+      },
+      {
+        "name": "la_c_provisioned_infrastructure",
+        "type": "Entity"
+      },
+      {
+        "name": "identical_base_images",
+        "type": "Entity"
+      },
+      {
+        "name": "helm_charts",
+        "type": "Entity"
+      },
+      {
+        "name": "configmaps_secrets",
+        "type": "Entity"
+      },
+      {
+        "name": "independently_deployable_microservices",
+        "type": "Entity"
+      },
+      {
+        "name": "api_management_decoupling_frontend_backend_services",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_paaas",
+        "type": "Entity"
+      },
+      {
+        "name": "open_source_tools",
+        "type": "Entity"
+      },
+      {
+        "name": "zerotrust_ingress_azure_front_door",
+        "type": "Entity"
+      },
+      {
+        "name": "jwt_validation_at_apim",
+        "type": "Entity"
+      },
+      {
+        "name": "rbac_and_pod_security_aks_level",
+        "type": "Entity"
+      },
+      {
+        "name": "key_vault_for_secrets",
+        "type": "Entity"
+      }
+    ],
+    "relationships": []
+  },
+  {
+    "chunk_id": "chunk_99af671fc60d0b2471477bc5f8d0b6a5",
+    "document": "GeM_Platform_HLD_V1_qwen2-5_32b_20260608-103603.pdf",
+    "section": "8 Use case Design",
+    "subsection": "**User Accesses the Platform**",
+    "chunk_type": "Concept Declaration",
+    "page": 8,
+    "entities": [
+      {
+        "name": "https",
+        "type": "Entity"
+      },
+      {
+        "name": "azure front door",
+        "type": "Entity"
+      },
+      {
+        "name": "tls 1.2",
+        "type": "Entity"
+      },
+      {
+        "name": "waf inspection",
+        "type": "Entity"
+      },
+      {
+        "name": "owasp top 10",
+        "type": "Entity"
+      },
+      {
+        "name": "ddos protection (l3/l4)",
+        "type": "Entity"
+      },
+      {
+        "name": "cdn cache check",
+        "type": "Entity"
+      },
+      {
+        "name": "react spa",
+        "type": "Entity"
+      },
+      {
+        "name": "msal.js",
+        "type": "Entity"
+      },
+      {
+        "name": "azure ad session",
+        "type": "Entity"
+      },
+      {
+        "name": "id token",
+        "type": "Entity"
+      },
+      {
+        "name": "access token",
+        "type": "Entity"
+      },
+      {
+        "name": "smarttranslate_user",
+        "type": "Entity"
+      },
+      {
+        "name": "basicchatbot_admin",
+        "type": "Entity"
+      },
+      {
+        "name": "jwt",
+        "type": "Entity"
+      },
+      {
+        "name": "roles[]",
+        "type": "Entity"
+      },
+      {
+        "name": "front door (waf)",
+        "type": "Entity"
+      },
+      {
+        "name": "apim",
+        "type": "Entity"
+      },
+      {
+        "name": "app service",
+        "type": "Entity"
+      },
+      {
+        "name": "usecasecatalog",
+        "type": "Entity"
+      },
+      {
+        "name": "pgsql",
+        "type": "Entity"
+      },
+      {
+        "name": "redis",
+        "type": "Entity"
+      },
+      {
+        "name": "get /api/usecases?roles=...&env=prod",
+        "type": "Entity"
+      },
+      {
+        "name": "post /api/session",
+        "type": "Entity"
+      },
+      {
+        "name": "interactive elements",
+        "type": "Entity"
+      },
+      {
+        "name": "guidance popup",
+        "type": "Entity"
+      }
+    ],
+    "relationships": []
+  },
+  {
+    "chunk_id": "chunk_915d5daa3c570c8b83053a834ce7d75e",
+    "document": "GeM_Platform_HLD_V1_qwen2-5_32b_20260608-103603.pdf",
+    "section": "7 Architecture Design",
+    "subsection": "**Platform Core Services (Azure VNet)**",
+    "chunk_type": "Concept Declaration",
+    "page": 7,
+    "entities": [
+      {
+        "name": "user_service",
+        "type": "Entity"
+      },
+      {
+        "name": "knowledge_base_service",
+        "type": "Entity"
+      },
+      {
+        "name": "data_ingestion_service",
+        "type": "Entity"
+      },
+      {
+        "name": "chat_query_service",
+        "type": "Entity"
+      },
+      {
+        "name": "monitoring_service",
+        "type": "Entity"
+      },
+      {
+        "name": "langfuse_logging_service",
+        "type": "Entity"
+      },
+      {
+        "name": "cosmos_db",
+        "type": "Entity"
+      },
+      {
+        "name": "blob_storage",
+        "type": "Entity"
+      },
+      {
+        "name": "postgresql_pgvvector",
+        "type": "Entity"
+      },
+      {
+        "name": "llm_farm",
+        "type": "Entity"
+      },
+      {
+        "name": "front_door_apim",
+        "type": "Entity"
+      },
+      {
+        "name": "jwt",
+        "type": "Entity"
+      },
+      {
+        "name": "langfuse",
+        "type": "Entity"
+      },
+      {
+        "name": "aks_app_service",
+        "type": "Entity"
+      },
+      {
+        "name": "ai_layer_api_module",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_ai_services",
+        "type": "Entity"
+      },
+      {
+        "name": "authentication_session_module",
+        "type": "Entity"
+      },
+      {
+        "name": "msal_js_azure_ad",
+        "type": "Entity"
+      },
+      {
+        "name": "redis",
+        "type": "Entity"
+      }
+    ],
+    "relationships": []
+  },
+  {
+    "chunk_id": "chunk_6b655f28310d229fdb7bf68c63e605c6",
+    "document": "GeM_Platform_HLD_V1_qwen2-5_32b_20260608-103603.pdf",
+    "section": "10Data design",
+    "subsection": "**ChatCompletionRequest:**",
+    "chunk_type": "Concept Declaration",
+    "page": 11,
+    "entities": [
+      {
+        "name": "chatcompletionrequest",
+        "type": "Entity"
+      },
+      {
+        "name": "chatcompletionresponse",
+        "type": "Entity"
+      },
+      {
+        "name": "batchtranslationrequest",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_ad",
+        "type": "Entity"
+      },
+      {
+        "name": "grype",
+        "type": "Entity"
+      },
+      {
+        "name": "snyk",
+        "type": "Entity"
+      },
+      {
+        "name": "trivy",
+        "type": "Entity"
+      },
+      {
+        "name": "uv_astral",
+        "type": "Entity"
+      },
+      {
+        "name": "pip",
+        "type": "Entity"
+      },
+      {
+        "name": "pip_tools",
+        "type": "Entity"
+      },
+      {
+        "name": "poetry",
+        "type": "Entity"
+      },
+      {
+        "name": "langfuse",
+        "type": "Entity"
+      },
+      {
+        "name": "power_bi",
+        "type": "Entity"
+      },
+      {
+        "name": "streamlit",
+        "type": "Entity"
+      },
+      {
+        "name": "react_spa",
+        "type": "Entity"
+      },
+      {
+        "name": "smart_translate_app",
+        "type": "Entity"
+      },
+      {
+        "name": "jira_chatbot",
+        "type": "Entity"
+      }
+    ],
+    "relationships": []
+  },
+  {
+    "chunk_id": "chunk_1aca2643501b5df78668698945e223fc",
+    "document": "GeM_Platform_HLD_V1_qwen2-5_32b_20260608-103603.pdf",
+    "section": "4 Design Notations",
+    "subsection": null,
+    "chunk_type": "List-Block",
+    "page": 5,
+    "entities": [
+      {
+        "name": "architecture_block_diagrams",
+        "type": "Entity"
+      },
+      {
+        "name": "layered_platform_views",
+        "type": "Entity"
+      },
+      {
+        "name": "uml_sequence_diagrams",
+        "type": "Entity"
+      },
+      {
+        "name": "user_interaction_flows",
+        "type": "Entity"
+      },
+      {
+        "name": "login_to_landing",
+        "type": "Entity"
+      },
+      {
+        "name": "deployment_diagrams",
+        "type": "Entity"
+      },
+      {
+        "name": "azure_service_topology",
+        "type": "Entity"
+      },
+      {
+        "name": "technology_mapping_tables",
+        "type": "Entity"
+      },
+      {
+        "name": "solution_building_blocks",
+        "type": "Entity"
+      },
+      {
+        "name": "raci_matrices",
+        "type": "Entity"
+      },
+      {
+        "name": "adr_template",
+        "type": "Entity"
+      }
+    ],
+    "relationships": []
+  },
+  {
+    "chunk_id": "chunk_19018831559135da31d966c11ba0a9c7",
+    "document": "GeM_Platform_HLD_V1_qwen2-5_32b_20260608-103603.pdf",
+    "section": "**15Verification Criteria**",
+    "subsection": "**Unit Testing:**",
+    "chunk_type": "Concept Declaration",
+    "page": 13,
+    "entities": [
+      {
+        "name": "pytest",
+        "type": "Entity"
+      },
+      {
+        "name": "ge_m_2ut_extension",
+        "type": "Entity"
+      },
+      {
+        "name": "uv_lock",
+        "type": "Entity"
+      },
+      {
+        "name": "pip_audit",
+        "type": "Entity"
+      },
+      {
+        "name": "safety",
+        "type": "Entity"
+      },
+      {
+        "name": "ci",
+        "type": "Entity"
+      },
+      {
+        "name": "grype",
+        "type": "Entity"
+      },
+      {
+        "name": "snyk",
+        "type": "Entity"
+      },
+      {
+        "name": "syft",
+        "type": "Entity"
+      },
+      {
+        "name": "cyclone_dx_bom",
+        "type": "Entity"
+      },
+      {
+        "name": "ruff",
+        "type": "Entity"
+      },
+      {
+        "name": "black_ruff_format",
+        "type": "Entity"
+      },
+      {
+        "name": "mypy",
+        "type": "Entity"
+      },
+      {
+        "name": "sonarqube",
+        "type": "Entity"
+      },
+      {
+        "name": "pre_commit_config_yaml",
+        "type": "Entity"
+      },
+      {
+        "name": "gitleaks",
+        "type": "Entity"
+      },
+      {
+        "name": "dev_environment",
+        "type": "Entity"
+      },
+      {
+        "name": "qa_environment",
+        "type": "Entity"
+      },
+      {
+        "name": "production_environment",
+        "type": "Entity"
+      },
+      {
+        "name": "config_maps",
+        "type": "Entity"
+      },
+      {
+        "name": "secrets",
+        "type": "Entity"
+      }
+    ],
+    "relationships": []
+  },
+  {
+    "chunk_id": "chunk_b20cf1281a0366cad9bc09e6b1ba5643",
+    "document": "GeM_Platform_HLD_V1_qwen2-5_32b_20260608-103603.pdf",
+    "section": "**15.2 Review Strategy**",
+    "subsection": "**HLD Review:**",
+    "chunk_type": "Concept Declaration",
+    "page": 13,
+    "entities": [
+      {
+        "name": "architecture review board",
+        "type": "Entity"
+      },
+      {
+        "name": "platform architect",
+        "type": "Entity"
+      },
+      {
+        "name": "security manager",
+        "type": "Entity"
+      },
+      {
+        "name": "bi-weekly cadence",
+        "type": "Entity"
+      },
+      {
+        "name": "dev branch",
+        "type": "Entity"
+      },
+      {
+        "name": "main",
+        "type": "Entity"
+      },
+      {
+        "name": "peer reviewer",
+        "type": "Entity"
+      },
+      {
+        "name": "tech lead",
+        "type": "Entity"
+      },
+      {
+        "name": "uv.lock",
+        "type": "Entity"
+      },
+      {
+        "name": "dependency rationale",
+        "type": "Entity"
+      },
+      {
+        "name": "pr description",
+        "type": "Entity"
+      },
+      {
+        "name": "critical vulnerabilities",
+        "type": "Entity"
+      },
+      {
+        "name": "secret exposure",
+        "type": "Entity"
+      }
+    ],
+    "relationships": []
+  },
+  {
+    "chunk_id": "chunk_125647fd30930013533ffcfc9e95415f",
+    "document": "GeM_Platform_HLD_V1_qwen2-5_32b_20260608-103603.pdf",
+    "section": "**16Traceability Matrix**",
+    "subsection": "**Traceability mechanisms: (TO be updated)**",
+    "chunk_type": "Concept Declaration",
+    "page": 13,
+    "entities": [
+      {
+        "name": "ge_m_requirement_doc",
+        "type": "Entity"
+      },
+      {
+        "name": "traceability_matrix",
+        "type": "Entity"
+      }
+    ],
+    "relationships": []
+  },
+  {
+    "chunk_id": "chunk_1935c67f9753e959df304ddc49bf4f4c",
+    "document": "GeM_Platform_HLD_V1_qwen2-5_32b_20260608-103603.pdf",
+    "section": "17 References",
+    "subsection": null,
+    "chunk_type": "List-Block",
+    "page": 14,
+    "entities": [
+      {
+        "name": "requirement_document_baseline",
+        "type": "Entity"
+      },
+      {
+        "name": "gem platform functional view",
+        "type": "Entity"
+      },
+      {
+        "name": "docupedia",
+        "type": "Entity"
+      },
+      {
+        "name": "gem platform architecture and demo outcomes",
+        "type": "Entity"
+      },
+      {
+        "name": "user interface flow -login to landing",
+        "type": "Entity"
+      },
+      {
+        "name": "gem platform ai gateway",
+        "type": "Entity"
+      },
+      {
+        "name": "swagger ui",
+        "type": "Entity"
+      },
+      {
+        "name": "azure front door",
+        "type": "Entity"
+      },
+      {
+        "name": "msal.js",
+        "type": "Entity"
+      },
+      {
+        "name": "langfuse",
+        "type": "Entity"
+      },
+      {
+        "name": "gem 2ut",
+        "type": "Entity"
+      }
+    ],
+    "relationships": []
+  }
+]

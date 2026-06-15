@@ -1,0 +1,2918 @@
+[
+  {
+    "canonical_name": "azure static web apps",
+    "type": "Entity",
+    "aliases": [
+      "Azure Static Web Apps"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "azure app service",
+    "type": "Entity",
+    "aliases": [
+      "Azure App Service"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "rest",
+    "type": "Entity",
+    "aliases": [
+      "REST"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "n8n",
+    "type": "Entity",
+    "aliases": [
+      "n8n",
+      "N8N"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "langfuse",
+    "type": "Entity",
+    "aliases": [
+      "Langfuse",
+      "LANGFUSE"
+    ],
+    "mention_count": 8
+  },
+  {
+    "canonical_name": "bd llm farm",
+    "type": "Entity",
+    "aliases": [
+      "BD LLM Farm"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "gpt",
+    "type": "Entity",
+    "aliases": [
+      "GPT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "gemini",
+    "type": "Entity",
+    "aliases": [
+      "GEMINI",
+      "Gemini"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "claude",
+    "type": "Entity",
+    "aliases": [
+      "CLAUDE",
+      "Claude"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "azure translation",
+    "type": "Entity",
+    "aliases": [
+      "Azure Translation"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "mcp",
+    "type": "Entity",
+    "aliases": [
+      "MCP"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "jira",
+    "type": "Entity",
+    "aliases": [
+      "JIRA"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "docupedia",
+    "type": "Entity",
+    "aliases": [
+      "Docupedia"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "sharepoint",
+    "type": "Entity",
+    "aliases": [
+      "SharePoint"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "web search",
+    "type": "Entity",
+    "aliases": [
+      "Web Search"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "cosmos db",
+    "type": "Entity",
+    "aliases": [
+      "Cosmos DB"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "blob storage",
+    "type": "Entity",
+    "aliases": [
+      "Blob Storage"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "ai search",
+    "type": "Entity",
+    "aliases": [
+      "AI Search"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "postgresql/pgvector",
+    "type": "Entity",
+    "aliases": [
+      "PostgreSQL/pgvector"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "redis",
+    "type": "Entity",
+    "aliases": [
+      "Redis",
+      "REDIS"
+    ],
+    "mention_count": 4
+  },
+  {
+    "canonical_name": "aks",
+    "type": "Entity",
+    "aliases": [
+      "AKS"
+    ],
+    "mention_count": 4
+  },
+  {
+    "canonical_name": "azure devops",
+    "type": "Entity",
+    "aliases": [
+      "Azure DevOps"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "iac",
+    "type": "Entity",
+    "aliases": [
+      "IAC",
+      "IaC"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "guardrails",
+    "type": "Entity",
+    "aliases": [
+      "Guardrails"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "iam",
+    "type": "Entity",
+    "aliases": [
+      "IAM"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "sso",
+    "type": "Entity",
+    "aliases": [
+      "SSO"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "rbac",
+    "type": "Entity",
+    "aliases": [
+      "RBAC"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "mfa",
+    "type": "Entity",
+    "aliases": [
+      "MFA"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "api management",
+    "type": "Entity",
+    "aliases": [
+      "API Management"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "key vault",
+    "type": "Entity",
+    "aliases": [
+      "Key Vault"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "usage monitoring",
+    "type": "Entity",
+    "aliases": [
+      "Usage monitoring"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "cost analytics",
+    "type": "Entity",
+    "aliases": [
+      "Cost analytics"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "model governance",
+    "type": "Entity",
+    "aliases": [
+      "Model governance"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "ge_m_platform",
+    "type": "Entity",
+    "aliases": [
+      "GE_M_PLATFORM"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "azure_paas_services",
+    "type": "Entity",
+    "aliases": [
+      "AZURE_PaaS_SERVICES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "pgvector",
+    "type": "Entity",
+    "aliases": [
+      "PGVECTOR"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "rag-based_use_cases",
+    "type": "Entity",
+    "aliases": [
+      "RAG-BASED_USE_CASES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "design_methododology",
+    "type": "Entity",
+    "aliases": [
+      "DESIGN_METHODODOLOGY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "architecture_design",
+    "type": "Entity",
+    "aliases": [
+      "ARCHITECTURE_DESIGN"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "use_case_design",
+    "type": "Entity",
+    "aliases": [
+      "USE_CASE_DESIGN"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "interface_design",
+    "type": "Entity",
+    "aliases": [
+      "INTERFACE_DESIGN"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "user_interface",
+    "type": "Entity",
+    "aliases": [
+      "USER_INTERFACE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "component_interface",
+    "type": "Entity",
+    "aliases": [
+      "COMPONENT_INTERFACE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "data_design",
+    "type": "Entity",
+    "aliases": [
+      "DATA_DESIGN"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "database",
+    "type": "Entity",
+    "aliases": [
+      "DATABASE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "data_structure",
+    "type": "Entity",
+    "aliases": [
+      "DATA_STRUCTURE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "design_alternatives",
+    "type": "Entity",
+    "aliases": [
+      "DESIGN_ALTERNATIVES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "design_tools_used",
+    "type": "Entity",
+    "aliases": [
+      "DESIGN_TOOLS_USED"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "testing_strategy",
+    "type": "Entity",
+    "aliases": [
+      "TESTING_STRATEGY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "review_strategy",
+    "type": "Entity",
+    "aliases": [
+      "REVIEW_STRATEGY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "traceability_matrix",
+    "type": "Entity",
+    "aliases": [
+      "TRACEABILITY_MATRIX"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "cosmos_db",
+    "type": "Entity",
+    "aliases": [
+      "COSMOS_DB"
+    ],
+    "mention_count": 4
+  },
+  {
+    "canonical_name": "postgresql",
+    "type": "Entity",
+    "aliases": [
+      "POSTGRESQL"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "blob_storage",
+    "type": "Entity",
+    "aliases": [
+      "BLOB_STORAGE"
+    ],
+    "mention_count": 3
+  },
+  {
+    "canonical_name": "redis_cache",
+    "type": "Entity",
+    "aliases": [
+      "REDIS_CACHE"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "ai_search",
+    "type": "Entity",
+    "aliases": [
+      "AI_SEARCH"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "bd_llm_farm",
+    "type": "Entity",
+    "aliases": [
+      "BD_LLM_FARM"
+    ],
+    "mention_count": 3
+  },
+  {
+    "canonical_name": "gpt_4o",
+    "type": "Entity",
+    "aliases": [
+      "GPT_4O"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "gpt_4o_mini",
+    "type": "Entity",
+    "aliases": [
+      "GPT_4O_MINI"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "mistral",
+    "type": "Entity",
+    "aliases": [
+      "MISTRAL"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "azure_ai_service",
+    "type": "Entity",
+    "aliases": [
+      "AZURE_AI_SERVICE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "translation",
+    "type": "Entity",
+    "aliases": [
+      "TRANSLATION"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "self_hosted",
+    "type": "Entity",
+    "aliases": [
+      "SELF_HOSTED"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "vm",
+    "type": "Entity",
+    "aliases": [
+      "VM"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "application_insights",
+    "type": "Entity",
+    "aliases": [
+      "APPLICATION_INSIGHTS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "log_analytics_workspace",
+    "type": "Entity",
+    "aliases": [
+      "LOG_ANALYTICS_WORKSPACE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "azure_active_directory",
+    "type": "Entity",
+    "aliases": [
+      "AZURE_ACTIVE_DIRECTORY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "architecture_decision_record",
+    "type": "Entity",
+    "aliases": [
+      "ARCHITECTURE_DECISION_RECORD"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "azure_kubernetes_service",
+    "type": "Entity",
+    "aliases": [
+      "AZURE_KUBERNETES_SERVICE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "application_programming_interface",
+    "type": "Entity",
+    "aliases": [
+      "APPLICATION_PROGRAMMING_INTERFACE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "azure_api_management",
+    "type": "Entity",
+    "aliases": [
+      "AZURE_API_MANAGEMENT"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "architecture_review_board",
+    "type": "Entity",
+    "aliases": [
+      "ARCHITECTURE_REVIEW_BOARD"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "content_delivery_network",
+    "type": "Entity",
+    "aliases": [
+      "CONTENT_DELIVERY_NETWORK"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "continuous_integration_continuous_deployment",
+    "type": "Entity",
+    "aliases": [
+      "CONTINUOUS_INTEGRATION_CONTINUOUS_DEPLOYMENT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "cross_origin_resource_sharing",
+    "type": "Entity",
+    "aliases": [
+      "CROSS_ORIGIN_RESOURCE_SHARING"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "common_vulnerabilities_and_exposures",
+    "type": "Entity",
+    "aliases": [
+      "COMMON_VULNERABILITIES_AND_EXPOSURES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "distributed_denial_of_service",
+    "type": "Entity",
+    "aliases": [
+      "DISTRIBUTED_DENIAL_OF_SERVICE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "disaster_recovery",
+    "type": "Entity",
+    "aliases": [
+      "DISASTER_RECOVERY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "high_level_design",
+    "type": "Entity",
+    "aliases": [
+      "HIGH_LEVEL_DESIGN"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "infrastructure_as_code",
+    "type": "Entity",
+    "aliases": [
+      "INFRASTRUCTURE_AS_CODE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "identity_and_access_management",
+    "type": "Entity",
+    "aliases": [
+      "IDENTITY_AND_ACCESS_MANAGEMENT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "json_web_token",
+    "type": "Entity",
+    "aliases": [
+      "JSON_WEB_TOKEN"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "large_language_model",
+    "type": "Entity",
+    "aliases": [
+      "LARGE_LANGUAGE_MODEL"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "model_context_protocol",
+    "type": "Entity",
+    "aliases": [
+      "MODEL_CONTEXT_PROTOCOL"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "multi_factor_authentication",
+    "type": "Entity",
+    "aliases": [
+      "MULTI_FACTOR_AUTHENTICATION"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "microsoft_authentication_library",
+    "type": "Entity",
+    "aliases": [
+      "MICROSOFT_AUTHENTICATION_LIBRARY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "object_oriented_design",
+    "type": "Entity",
+    "aliases": [
+      "OBJECT_ORIENTED_DESIGN"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "open_ww_application_security_project",
+    "type": "Entity",
+    "aliases": [
+      "OPEN_WW_APPLICATION_SECURITY_PROJECT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "point_of_presence",
+    "type": "Entity",
+    "aliases": [
+      "POINT_OF_PRESENCE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "responsible_accountable_consulted_informed",
+    "type": "Entity",
+    "aliases": [
+      "RESPONSIBLE_ACCOUNTABLE_CONSULTED_INFORMED"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "retrieval_augmented_generation",
+    "type": "Entity",
+    "aliases": [
+      "RETRIEVAL_AUGMENTED_GENERATION"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "role_based_access_control",
+    "type": "Entity",
+    "aliases": [
+      "ROLE_BASED_ACCESS_CONTROL"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "representational_state_transfer",
+    "type": "Entity",
+    "aliases": [
+      "REPRESENTATIONAL_STATE_TRANSFER"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "static_application_security_testing",
+    "type": "Entity",
+    "aliases": [
+      "STATIC_APPLICATION_SECURITY_TESTING"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "software_bill_of_materials",
+    "type": "Entity",
+    "aliases": [
+      "SOFTWARE_BILL_OF_MATERIALS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "software_development_life_cycle",
+    "type": "Entity",
+    "aliases": [
+      "SOFTWARE_DEVELOPMENT_LIFE_CYCLE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "single_page_application",
+    "type": "Entity",
+    "aliases": [
+      "SINGLE_PAGE_APPLICATION"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "server_sent_events",
+    "type": "Entity",
+    "aliases": [
+      "SERVER_SENT_EVENTS"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "single_sign_on",
+    "type": "Entity",
+    "aliases": [
+      "SINGLE_SIGN_ON"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "transport_layer_security",
+    "type": "Entity",
+    "aliases": [
+      "TRANSPORT_LAYER_SECURITY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "time_to_live",
+    "type": "Entity",
+    "aliases": [
+      "TIME_TO_LIVE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "virtual_network",
+    "type": "Entity",
+    "aliases": [
+      "VIRTUAL_NETWORK"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "web_application_firewall",
+    "type": "Entity",
+    "aliases": [
+      "WEB_APPLICATION_FIREWALL"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "cross_site_scripting",
+    "type": "Entity",
+    "aliases": [
+      "CROSS_SITE_SCRIPTING"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "openai",
+    "type": "Entity",
+    "aliases": [
+      "OPENAI"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "text-embedding-ada-002",
+    "type": "Entity",
+    "aliases": [
+      "text-embedding-ada-002"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "azure ad app roles",
+    "type": "Entity",
+    "aliases": [
+      "Azure AD App Roles"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "blob export",
+    "type": "Entity",
+    "aliases": [
+      "Blob export"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "swagger ui",
+    "type": "Entity",
+    "aliases": [
+      "Swagger UI"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "draw.io",
+    "type": "Entity",
+    "aliases": [
+      "draw.io"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "docupedia (confluence)",
+    "type": "Entity",
+    "aliases": [
+      "Docupedia (Confluence)"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "github enterprise",
+    "type": "Entity",
+    "aliases": [
+      "GITHUB ENTERPRISE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "uv (astral)",
+    "type": "Entity",
+    "aliases": [
+      "uv (Astral)"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "docker",
+    "type": "Entity",
+    "aliases": [
+      "DOCKER"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "helm",
+    "type": "Entity",
+    "aliases": [
+      "HELM"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "github copilot",
+    "type": "Entity",
+    "aliases": [
+      "Github Copilot"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "gem code2ut extensions",
+    "type": "Entity",
+    "aliases": [
+      "GeM code2UT extensions"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "ruff",
+    "type": "Entity",
+    "aliases": [
+      "RUFF",
+      "ruff"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "mypy",
+    "type": "Entity",
+    "aliases": [
+      "mypy",
+      "MYPY"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "pytest",
+    "type": "Entity",
+    "aliases": [
+      "pytest",
+      "PYTEST"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "sonarqube",
+    "type": "Entity",
+    "aliases": [
+      "SonarQube",
+      "SONARQUBE"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "grype/snyk",
+    "type": "Entity",
+    "aliases": [
+      "Grype/Snyk"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "gitleaks",
+    "type": "Entity",
+    "aliases": [
+      "gitleaks",
+      "GITLEAKS"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "gem 2ut",
+    "type": "Entity",
+    "aliases": [
+      "GeM 2UT"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "app service",
+    "type": "Entity",
+    "aliases": [
+      "App Service"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "static web apps",
+    "type": "Entity",
+    "aliases": [
+      "Static Web Apps"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "vm (langfuse host)",
+    "type": "Entity",
+    "aliases": [
+      "VM (Langfuse host)"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "front door",
+    "type": "Entity",
+    "aliases": [
+      "Front Door"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "vnet",
+    "type": "Entity",
+    "aliases": [
+      "VNET",
+      "VNet"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "ai guardrails",
+    "type": "Entity",
+    "aliases": [
+      "AI Guardrails"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "defender for cloud",
+    "type": "Entity",
+    "aliases": [
+      "Defender for Cloud"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "polyglot_persistence_strategy",
+    "type": "Entity",
+    "aliases": [
+      "POLYGLOT_PERSISTENCE_STRATEGY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "azure_cosmos_db",
+    "type": "Entity",
+    "aliases": [
+      "AZURE_COSMOS_DB"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "no_sql",
+    "type": "Entity",
+    "aliases": [
+      "NO_SQL"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "user_profiles",
+    "type": "Entity",
+    "aliases": [
+      "USER_PROFILES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "knowledge_base_metadata",
+    "type": "Entity",
+    "aliases": [
+      "KNOWLEDGE_BASE_METADATA"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "chat_history",
+    "type": "Entity",
+    "aliases": [
+      "CHAT_HISTORY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "flexible_schema",
+    "type": "Entity",
+    "aliases": [
+      "FLEXIBLE_SCHEMA"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "global_distribution",
+    "type": "Entity",
+    "aliases": [
+      "GLOBAL_DISTRIBUTION"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "low_latency_point_reads",
+    "type": "Entity",
+    "aliases": [
+      "LOW_LATENCY_POINT_READS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "azure_database_for_postgresql_with_pgvvector",
+    "type": "Entity",
+    "aliases": [
+      "AZURE_DATABASE_FOR_POSTGRESQL_WITH_PGVVECTOR"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "vectorembeddings",
+    "type": "Entity",
+    "aliases": [
+      "VECTOREMBEDDINGS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "semantic_search",
+    "type": "Entity",
+    "aliases": [
+      "SEMANTIC_SEARCH"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "rag",
+    "type": "Entity",
+    "aliases": [
+      "RAG"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "langfuse_persistent_logging",
+    "type": "Entity",
+    "aliases": [
+      "LANGFUSE_PERSISTENT_LOGGING"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "pgvector_extension_support",
+    "type": "Entity",
+    "aliases": [
+      "PGVECTOR_EXTENSION_SUPPORT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "relational_query_capability",
+    "type": "Entity",
+    "aliases": [
+      "RELATIONAL_QUERY_CAPABILITY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "azure_blob_storage",
+    "type": "Entity",
+    "aliases": [
+      "AZURE_BLOB_STORAGE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "uploaded_documents",
+    "type": "Entity",
+    "aliases": [
+      "UPLOADED_DOCUMENTS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "hourly_langfuse_trace_exports",
+    "type": "Entity",
+    "aliases": [
+      "HOURLY_LANGFUSE_TRACE_EXPORTS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "cost_effective_unstructured_data_storage",
+    "type": "Entity",
+    "aliases": [
+      "COST_EFFECTIVE_UNSTRUCTURED_DATA_STORAGE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "azure_cache_for_redis",
+    "type": "Entity",
+    "aliases": [
+      "AZURE_CACHE_FOR_REDIS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "session_store",
+    "type": "Entity",
+    "aliases": [
+      "SESSION_STORE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "catalog_cache",
+    "type": "Entity",
+    "aliases": [
+      "CATALOG_CACHE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "sub_millisecond_latency",
+    "type": "Entity",
+    "aliases": [
+      "SUB_MILLISECOND_LATENCY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "azure_ai_search",
+    "type": "Entity",
+    "aliases": [
+      "AZURE_AI_SEARCH"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "knowledge_base_search_index",
+    "type": "Entity",
+    "aliases": [
+      "KNOWLEDGE_BASE_SEARCH_INDEX"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "integrated_vector_plus_keyword_hybrid_search",
+    "type": "Entity",
+    "aliases": [
+      "INTEGRATED_VECTOR_PLUS_KEYWORD_HYBRID_SEARCH"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "usecasecatalog_schema_pgsql",
+    "type": "Entity",
+    "aliases": [
+      "USECASECATALOG_SCHEMA_PGSQL"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "inforesponse",
+    "type": "Entity",
+    "aliases": [
+      "INFORESPONSE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "userinforesponse_authlogin_authme",
+    "type": "Entity",
+    "aliases": [
+      "USERINFORESPONSE_AUTHLOGIN_AUTHME"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "session_object_redis",
+    "type": "Entity",
+    "aliases": [
+      "SESSION_OBJECT_REDIS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "catalog_cache_redis",
+    "type": "Entity",
+    "aliases": [
+      "CATALOG_CACHE_REDIS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "microservices_architecture_pattern",
+    "type": "Entity",
+    "aliases": [
+      "MICROSERVICES_ARCHITECTURE_PATTERN"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "devsecops_practices",
+    "type": "Entity",
+    "aliases": [
+      "DEVSECOPS_PRACTICES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "trunk-based_development",
+    "type": "Entity",
+    "aliases": [
+      "TRUNK-BASED_DEVELOPMENT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "agile_scrum_sprints",
+    "type": "Entity",
+    "aliases": [
+      "AGILE_SCRUM_SPRINTS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "weekly_platform_demonstrations",
+    "type": "Entity",
+    "aliases": [
+      "WEEKLY_PLATFORM_DEMONSTRATIONS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "branch_naming_convention",
+    "type": "Entity",
+    "aliases": [
+      "BRANCH_NAMING_CONVENTION"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "feature_branches",
+    "type": "Entity",
+    "aliases": [
+      "FEATURE_BRANCHES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "bugfix_branches",
+    "type": "Entity",
+    "aliases": [
+      "BUGFIX_BRANCHES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "hotfix_branches",
+    "type": "Entity",
+    "aliases": [
+      "HOTFIX_BRANCHES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "release_branches",
+    "type": "Entity",
+    "aliases": [
+      "RELEASE_BRANCHES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "security_by_design",
+    "type": "Entity",
+    "aliases": [
+      "SECURITY_BY_DESIGN"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "shift_left",
+    "type": "Entity",
+    "aliases": [
+      "SHIFT_LEFT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "automation_first",
+    "type": "Entity",
+    "aliases": [
+      "AUTOMATION_FIRST"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "defence_in_depth",
+    "type": "Entity",
+    "aliases": [
+      "DEFENCE_IN_DEPTH"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "immutable_infrastructure",
+    "type": "Entity",
+    "aliases": [
+      "IMMUTABLE_INFRASTRUCTURE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "least_privilege",
+    "type": "Entity",
+    "aliases": [
+      "LEAST_PRIVILEGE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "traceability_auditability",
+    "type": "Entity",
+    "aliases": [
+      "TRACEABILITY_AUDITABILITY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "environment_parity",
+    "type": "Entity",
+    "aliases": [
+      "ENVIRONMENT_PARITY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "react_spa",
+    "type": "Entity",
+    "aliases": [
+      "REACT_SPA"
+    ],
+    "mention_count": 3
+  },
+  {
+    "canonical_name": "azure_static_web_apps",
+    "type": "Entity",
+    "aliases": [
+      "AZURE_STATIC_WEB_APPS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "msal_js",
+    "type": "Entity",
+    "aliases": [
+      "MSAL_JS"
+    ],
+    "mention_count": 3
+  },
+  {
+    "canonical_name": "azure_ad",
+    "type": "Entity",
+    "aliases": [
+      "AZURE_AD"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "sso_login",
+    "type": "Entity",
+    "aliases": [
+      "SSO_LOGIN"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "role_aware_landing_page",
+    "type": "Entity",
+    "aliases": [
+      "ROLE_AWARE_LANDING_PAGE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "dynamic_tile_rendering",
+    "type": "Entity",
+    "aliases": [
+      "DYNAMIC_TILE_RENDERING"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "admin_view",
+    "type": "Entity",
+    "aliases": [
+      "ADMIN_VIEW"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "user_view",
+    "type": "Entity",
+    "aliases": [
+      "USER_VIEW"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "responsive_design",
+    "type": "Entity",
+    "aliases": [
+      "RESPONSIVE_DESIGN"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "minimal_click_count",
+    "type": "Entity",
+    "aliases": [
+      "MINIMAL_CLICK_COUNT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "dynamic_ui_generation",
+    "type": "Entity",
+    "aliases": [
+      "DYNAMIC_UI_GENERATION"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "access_token_claims",
+    "type": "Entity",
+    "aliases": [
+      "ACCESS_TOKEN_CLAIMS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "inbound_policies",
+    "type": "Entity",
+    "aliases": [
+      "INBOUND_POLICIES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "validate_jwt_policy",
+    "type": "Entity",
+    "aliases": [
+      "VALIDATE_JWT_POLICY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "rate_limit_by_key_policy",
+    "type": "Entity",
+    "aliases": [
+      "RATE_LIMIT_BY_KEY_POLICY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "cors_policy",
+    "type": "Entity",
+    "aliases": [
+      "CORS_POLICY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "set_header_policy",
+    "type": "Entity",
+    "aliases": [
+      "SET_HEADER_POLICY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "path_based_versioning",
+    "type": "Entity",
+    "aliases": [
+      "PATH_BASED_VERSIONING"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "per_bu_subscription_keys",
+    "type": "Entity",
+    "aliases": [
+      "PER_BU_SUBSCRIPTION_KEYS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "throttling",
+    "type": "Entity",
+    "aliases": [
+      "THROTTLING"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "application_insights_integration",
+    "type": "Entity",
+    "aliases": [
+      "APPLICATION_INSIGHTS_INTEGRATION"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "authentication",
+    "type": "Entity",
+    "aliases": [
+      "AUTHENTICATION"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "public_integration_guide",
+    "type": "Entity",
+    "aliases": [
+      "PUBLIC_INTEGRATION_GUIDE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "validate_bearer_token",
+    "type": "Entity",
+    "aliases": [
+      "VALIDATE_BEARER_TOKEN"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "return_user_context",
+    "type": "Entity",
+    "aliases": [
+      "RETURN_USER_CONTEXT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "authenticated_user_profile_from_jwt",
+    "type": "Entity",
+    "aliases": [
+      "AUTHENTICATED_USER_PROFILE_FROM_JWT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "llm_farm",
+    "type": "Entity",
+    "aliases": [
+      "LLM_FARM"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "list_registered_models",
+    "type": "Entity",
+    "aliases": [
+      "LIST_REGISTERED_MODELS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "chat_completion_api",
+    "type": "Entity",
+    "aliases": [
+      "CHAT_COMPLETION_API"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "sse_support",
+    "type": "Entity",
+    "aliases": [
+      "SSE_SUPPORT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "azure_document_translation",
+    "type": "Entity",
+    "aliases": [
+      "AZURE_DOCUMENT_TRANSLATION"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "langfuse_tracing",
+    "type": "Entity",
+    "aliases": [
+      "LANGFUSE_TRACING"
+    ],
+    "mention_count": 3
+  },
+  {
+    "canonical_name": "key_vault",
+    "type": "Entity",
+    "aliases": [
+      "KEY_VAULT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "store_connection_strings",
+    "type": "Entity",
+    "aliases": [
+      "STORE_CONNECTION_STRINGS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "store_redis_keys",
+    "type": "Entity",
+    "aliases": [
+      "STORE_REDIS_KEYS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "store_api_keys",
+    "type": "Entity",
+    "aliases": [
+      "STORE_API_KEYS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "tls_certificates",
+    "type": "Entity",
+    "aliases": [
+      "TLS_CERTIFICATES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "diagnostic_logging_to_log_analytics",
+    "type": "Entity",
+    "aliases": [
+      "DIAGNOSTIC_LOGGING_TO_LOG_ANALYTICS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "auto_rotation",
+    "type": "Entity",
+    "aliases": [
+      "AUTO_ROTATION"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "user_interface_layer",
+    "type": "Entity",
+    "aliases": [
+      "USER_INTERFACE_LAYER"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "dynamic_use_case_tile_rendering",
+    "type": "Entity",
+    "aliases": [
+      "DYNAMIC_USE_CASE_TILE_RENDERING"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "agents_orchestration_layer",
+    "type": "Entity",
+    "aliases": [
+      "AGENTS_ORCHESTRATION_LAYER"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "ai_layer",
+    "type": "Entity",
+    "aliases": [
+      "AI_LAYER"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "azure_ai_translation_service",
+    "type": "Entity",
+    "aliases": [
+      "AZURE_AI_TRANSLATION_SERVICE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "tools_layer",
+    "type": "Entity",
+    "aliases": [
+      "TOOLS_LAYER"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "connectors_jira_docupedia_sharepoint",
+    "type": "Entity",
+    "aliases": [
+      "CONNECTORS_JIRA_DOCUPEDIA_SHAREPOINT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "web_search",
+    "type": "Entity",
+    "aliases": [
+      "WEB_SEARCH"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "data_store_layer",
+    "type": "Entity",
+    "aliases": [
+      "DATA_STORE_LAYER"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "postgresql_pgvvector",
+    "type": "Entity",
+    "aliases": [
+      "POSTGRESQL_PGVVECTOR"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "infrastructure_layer",
+    "type": "Entity",
+    "aliases": [
+      "INFRASTRUCTURE_LAYER"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "azure_devops",
+    "type": "Entity",
+    "aliases": [
+      "AZURE_DEVOPS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "security_compliance",
+    "type": "Entity",
+    "aliases": [
+      "SECURITY_COMPLIANCE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "monitoring_analytics",
+    "type": "Entity",
+    "aliases": [
+      "MONITORING_ANALYTICS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "api_management",
+    "type": "Entity",
+    "aliases": [
+      "API_MANAGEMENT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "session_expiry",
+    "type": "Entity",
+    "aliases": [
+      "SESSION_EXPIRY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "aks_horizontal_pod_autoscaling",
+    "type": "Entity",
+    "aliases": [
+      "AKS_HORIZONTAL_POD_AUTOSCALING"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "azure_front_door",
+    "type": "Entity",
+    "aliases": [
+      "AZURE_FRONT_DOOR"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "stateless_microservices",
+    "type": "Entity",
+    "aliases": [
+      "STATELESS_MICROSERVICES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "rolling_deployments",
+    "type": "Entity",
+    "aliases": [
+      "ROLLING_DEPLOYMENTS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "container_images",
+    "type": "Entity",
+    "aliases": [
+      "CONTAINER_IMAGES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "sso_authentication",
+    "type": "Entity",
+    "aliases": [
+      "SSO_AUTHENTICATION"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "llm_observability",
+    "type": "Entity",
+    "aliases": [
+      "LLM_OBSERVABILITY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "lagengraph",
+    "type": "Entity",
+    "aliases": [
+      "LAGENGRAPH"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "crewai",
+    "type": "Entity",
+    "aliases": [
+      "CREWAI"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "langchain",
+    "type": "Entity",
+    "aliases": [
+      "LANGCHAIN"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "ddos_protection",
+    "type": "Entity",
+    "aliases": [
+      "DDOS_PROTECTION"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "waf_owasp_top_10",
+    "type": "Entity",
+    "aliases": [
+      "WAF_OWASP_TOP_10"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "cdn_caching",
+    "type": "Entity",
+    "aliases": [
+      "CDN_CACHING"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "redis_session_management",
+    "type": "Entity",
+    "aliases": [
+      "REDIS_SESSION_MANAGEMENT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "interactive_tiles",
+    "type": "Entity",
+    "aliases": [
+      "INTERACTIVE_TILES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "guidance_popups",
+    "type": "Entity",
+    "aliases": [
+      "GUIDANCE_POPUPS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "redis_catalog_cache",
+    "type": "Entity",
+    "aliases": [
+      "REDIS_CATALOG_CACHE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "cdn_serving_static_assets",
+    "type": "Entity",
+    "aliases": [
+      "CDN_SERVING_STATIC_ASSETS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "api_management_rate_limiting",
+    "type": "Entity",
+    "aliases": [
+      "API_MANAGEMENT_RATE_LIMITING"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "aks_containerized_microservices",
+    "type": "Entity",
+    "aliases": [
+      "AKS_CONTAINERIZED_MICROSERVICES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "la_c_provisioned_infrastructure",
+    "type": "Entity",
+    "aliases": [
+      "LA_C_PROVISIONED_INFRASTRUCTURE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "identical_base_images",
+    "type": "Entity",
+    "aliases": [
+      "IDENTICAL_BASE_IMAGES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "helm_charts",
+    "type": "Entity",
+    "aliases": [
+      "HELM_CHARTS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "configmaps_secrets",
+    "type": "Entity",
+    "aliases": [
+      "CONFIGMAPS_SECRETS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "independently_deployable_microservices",
+    "type": "Entity",
+    "aliases": [
+      "INDEPENDENTLY_DEPLOYABLE_MICROSERVICES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "api_management_decoupling_frontend_backend_services",
+    "type": "Entity",
+    "aliases": [
+      "API_MANAGEMENT_DECOUPLING_FRONTEND_BACKEND_SERVICES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "azure_paaas",
+    "type": "Entity",
+    "aliases": [
+      "AZURE_PAAAS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "open_source_tools",
+    "type": "Entity",
+    "aliases": [
+      "OPEN_SOURCE_TOOLS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "zerotrust_ingress_azure_front_door",
+    "type": "Entity",
+    "aliases": [
+      "ZEROTRUST_INGRESS_AZURE_FRONT_DOOR"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "jwt_validation_at_apim",
+    "type": "Entity",
+    "aliases": [
+      "JWT_VALIDATION_AT_APIM"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "rbac_and_pod_security_aks_level",
+    "type": "Entity",
+    "aliases": [
+      "RBAC_AND_POD_SECURITY_AKS_LEVEL"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "key_vault_for_secrets",
+    "type": "Entity",
+    "aliases": [
+      "KEY_VAULT_FOR_SECRETS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "https",
+    "type": "Entity",
+    "aliases": [
+      "HTTPS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "azure front door",
+    "type": "Entity",
+    "aliases": [
+      "Azure Front Door"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "tls 1.2",
+    "type": "Entity",
+    "aliases": [
+      "TLS 1.2"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "waf inspection",
+    "type": "Entity",
+    "aliases": [
+      "WAF inspection"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "owasp top 10",
+    "type": "Entity",
+    "aliases": [
+      "OWASP Top 10"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "ddos protection (l3/l4)",
+    "type": "Entity",
+    "aliases": [
+      "DDoS protection (L3/L4)"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "cdn cache check",
+    "type": "Entity",
+    "aliases": [
+      "CDN cache check"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "react spa",
+    "type": "Entity",
+    "aliases": [
+      "React SPA"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "msal.js",
+    "type": "Entity",
+    "aliases": [
+      "MSAL.js"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "azure ad session",
+    "type": "Entity",
+    "aliases": [
+      "Azure AD session"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "id token",
+    "type": "Entity",
+    "aliases": [
+      "ID Token"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "access token",
+    "type": "Entity",
+    "aliases": [
+      "Access Token"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "smarttranslate_user",
+    "type": "Entity",
+    "aliases": [
+      "SmartTranslate_User"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "basicchatbot_admin",
+    "type": "Entity",
+    "aliases": [
+      "BasicChatbot_Admin"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "jwt",
+    "type": "Entity",
+    "aliases": [
+      "JWT"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "roles[]",
+    "type": "Entity",
+    "aliases": [
+      "roles[]"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "front door (waf)",
+    "type": "Entity",
+    "aliases": [
+      "Front Door (WAF)"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "apim",
+    "type": "Entity",
+    "aliases": [
+      "APIM"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "usecasecatalog",
+    "type": "Entity",
+    "aliases": [
+      "UseCaseCatalog"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "pgsql",
+    "type": "Entity",
+    "aliases": [
+      "PGSQL"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "get /api/usecases?roles=...&env=prod",
+    "type": "Entity",
+    "aliases": [
+      "GET /api/usecases?roles=...&env=Prod"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "post /api/session",
+    "type": "Entity",
+    "aliases": [
+      "POST /api/session"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "interactive elements",
+    "type": "Entity",
+    "aliases": [
+      "Interactive elements"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "guidance popup",
+    "type": "Entity",
+    "aliases": [
+      "Guidance popup"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "user_service",
+    "type": "Entity",
+    "aliases": [
+      "USER_SERVICE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "knowledge_base_service",
+    "type": "Entity",
+    "aliases": [
+      "KNOWLEDGE_BASE_SERVICE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "data_ingestion_service",
+    "type": "Entity",
+    "aliases": [
+      "DATA_INGESTION_SERVICE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "chat_query_service",
+    "type": "Entity",
+    "aliases": [
+      "CHAT_QUERY_SERVICE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "monitoring_service",
+    "type": "Entity",
+    "aliases": [
+      "MONITORING_SERVICE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "langfuse_logging_service",
+    "type": "Entity",
+    "aliases": [
+      "LANGFUSE_LOGGING_SERVICE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "front_door_apim",
+    "type": "Entity",
+    "aliases": [
+      "FRONT_DOOR_APIM"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "aks_app_service",
+    "type": "Entity",
+    "aliases": [
+      "AKS_APP_SERVICE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "ai_layer_api_module",
+    "type": "Entity",
+    "aliases": [
+      "AI_LAYER_API_MODULE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "azure_ai_services",
+    "type": "Entity",
+    "aliases": [
+      "AZURE_AI_SERVICES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "authentication_session_module",
+    "type": "Entity",
+    "aliases": [
+      "AUTHENTICATION_SESSION_MODULE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "msal_js_azure_ad",
+    "type": "Entity",
+    "aliases": [
+      "MSAL_JS_AZURE_AD"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "chatcompletionrequest",
+    "type": "Entity",
+    "aliases": [
+      "CHATCOMPLETIONREQUEST"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "chatcompletionresponse",
+    "type": "Entity",
+    "aliases": [
+      "CHATCOMPLETIONRESPONSE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "batchtranslationrequest",
+    "type": "Entity",
+    "aliases": [
+      "BATCHTRANSLATIONREQUEST"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "grype",
+    "type": "Entity",
+    "aliases": [
+      "GRYPE"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "snyk",
+    "type": "Entity",
+    "aliases": [
+      "SNYK"
+    ],
+    "mention_count": 2
+  },
+  {
+    "canonical_name": "trivy",
+    "type": "Entity",
+    "aliases": [
+      "TRIVY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "uv_astral",
+    "type": "Entity",
+    "aliases": [
+      "UV_ASTRAL"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "pip",
+    "type": "Entity",
+    "aliases": [
+      "PIP"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "pip_tools",
+    "type": "Entity",
+    "aliases": [
+      "PIP_TOOLS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "poetry",
+    "type": "Entity",
+    "aliases": [
+      "POETRY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "power_bi",
+    "type": "Entity",
+    "aliases": [
+      "POWER_BI"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "streamlit",
+    "type": "Entity",
+    "aliases": [
+      "STREAMLIT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "smart_translate_app",
+    "type": "Entity",
+    "aliases": [
+      "SMART_TRANSLATE_APP"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "jira_chatbot",
+    "type": "Entity",
+    "aliases": [
+      "JIRA_CHATBOT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "architecture_block_diagrams",
+    "type": "Entity",
+    "aliases": [
+      "ARCHITECTURE_BLOCK_DIAGRAMS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "layered_platform_views",
+    "type": "Entity",
+    "aliases": [
+      "LAYERED_PLATFORM_VIEWS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "uml_sequence_diagrams",
+    "type": "Entity",
+    "aliases": [
+      "UML_SEQUENCE_DIAGRAMS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "user_interaction_flows",
+    "type": "Entity",
+    "aliases": [
+      "USER_INTERACTION_FLOWS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "login_to_landing",
+    "type": "Entity",
+    "aliases": [
+      "LOGIN_TO_LANDING"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "deployment_diagrams",
+    "type": "Entity",
+    "aliases": [
+      "DEPLOYMENT_DIAGRAMS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "azure_service_topology",
+    "type": "Entity",
+    "aliases": [
+      "AZURE_SERVICE_TOPOLOGY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "technology_mapping_tables",
+    "type": "Entity",
+    "aliases": [
+      "TECHNOLOGY_MAPPING_TABLES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "solution_building_blocks",
+    "type": "Entity",
+    "aliases": [
+      "SOLUTION_BUILDING_BLOCKS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "raci_matrices",
+    "type": "Entity",
+    "aliases": [
+      "RACI_MATRICES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "adr_template",
+    "type": "Entity",
+    "aliases": [
+      "ADR_TEMPLATE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "ge_m_2ut_extension",
+    "type": "Entity",
+    "aliases": [
+      "GE_M_2UT_EXTENSION"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "uv_lock",
+    "type": "Entity",
+    "aliases": [
+      "UV_LOCK"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "pip_audit",
+    "type": "Entity",
+    "aliases": [
+      "PIP_AUDIT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "safety",
+    "type": "Entity",
+    "aliases": [
+      "SAFETY"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "ci",
+    "type": "Entity",
+    "aliases": [
+      "CI"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "syft",
+    "type": "Entity",
+    "aliases": [
+      "SYFT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "cyclone_dx_bom",
+    "type": "Entity",
+    "aliases": [
+      "CYCLONE_DX_BOM"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "black_ruff_format",
+    "type": "Entity",
+    "aliases": [
+      "BLACK_RUFF_FORMAT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "pre_commit_config_yaml",
+    "type": "Entity",
+    "aliases": [
+      "PRE_COMMIT_CONFIG_YAML"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "dev_environment",
+    "type": "Entity",
+    "aliases": [
+      "DEV_ENVIRONMENT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "qa_environment",
+    "type": "Entity",
+    "aliases": [
+      "QA_ENVIRONMENT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "production_environment",
+    "type": "Entity",
+    "aliases": [
+      "PRODUCTION_ENVIRONMENT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "config_maps",
+    "type": "Entity",
+    "aliases": [
+      "CONFIG_MAPS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "secrets",
+    "type": "Entity",
+    "aliases": [
+      "SECRETS"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "architecture review board",
+    "type": "Entity",
+    "aliases": [
+      "ARCHITECTURE REVIEW BOARD"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "platform architect",
+    "type": "Entity",
+    "aliases": [
+      "PLATFORM ARCHITECT"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "security manager",
+    "type": "Entity",
+    "aliases": [
+      "SECURITY MANAGER"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "bi-weekly cadence",
+    "type": "Entity",
+    "aliases": [
+      "BI-WEEKLY CADENCE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "dev branch",
+    "type": "Entity",
+    "aliases": [
+      "DEV BRANCH"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "main",
+    "type": "Entity",
+    "aliases": [
+      "MAIN"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "peer reviewer",
+    "type": "Entity",
+    "aliases": [
+      "PEER REVIEWER"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "tech lead",
+    "type": "Entity",
+    "aliases": [
+      "TECH LEAD"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "uv.lock",
+    "type": "Entity",
+    "aliases": [
+      "UV.LOCK"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "dependency rationale",
+    "type": "Entity",
+    "aliases": [
+      "DEPENDENCY RATIONALE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "pr description",
+    "type": "Entity",
+    "aliases": [
+      "PR DESCRIPTION"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "critical vulnerabilities",
+    "type": "Entity",
+    "aliases": [
+      "CRITICAL VULNERABILITIES"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "secret exposure",
+    "type": "Entity",
+    "aliases": [
+      "SECRET EXPOSURE"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "ge_m_requirement_doc",
+    "type": "Entity",
+    "aliases": [
+      "GE_M_REQUIREMENT_DOC"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "requirement_document_baseline",
+    "type": "Entity",
+    "aliases": [
+      "Requirement_document_baseline"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "gem platform functional view",
+    "type": "Entity",
+    "aliases": [
+      "GeM platform Functional View"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "gem platform architecture and demo outcomes",
+    "type": "Entity",
+    "aliases": [
+      "GeM Platform Architecture and demo outcomes"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "user interface flow -login to landing",
+    "type": "Entity",
+    "aliases": [
+      "User Interface Flow -Login to landing"
+    ],
+    "mention_count": 1
+  },
+  {
+    "canonical_name": "gem platform ai gateway",
+    "type": "Entity",
+    "aliases": [
+      "GeM Platform AI Gateway"
+    ],
+    "mention_count": 1
+  }
+]

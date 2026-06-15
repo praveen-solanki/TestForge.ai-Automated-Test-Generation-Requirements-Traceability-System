@@ -1,0 +1,25 @@
+#!/bin/bash
+
+# Detect staged Python files
+STAGED_PY_FILES=$(git diff --name-only --cached | grep '\.py$')
+
+if [ -z "$STAGED_PY_FILES" ]; then
+    exit 0
+fi
+
+echo "Running Unified KG Incremental Update..."
+
+# Run incremental update
+python3 unified_kg/track2/stage_d_incremental.py
+EXIT_CODE=$?
+
+if [ $EXIT_CODE -eq 0 ]; then
+    echo "Incremental update complete."
+    exit 0
+elif [ $EXIT_CODE -eq 2 ]; then
+    echo "WARNING: Significant code changes detected. Recommendation: Re-run full pipeline."
+    exit 0 # Allow commit
+else
+    echo "ERROR: Incremental update failed. Aborting commit."
+    exit 1
+fi

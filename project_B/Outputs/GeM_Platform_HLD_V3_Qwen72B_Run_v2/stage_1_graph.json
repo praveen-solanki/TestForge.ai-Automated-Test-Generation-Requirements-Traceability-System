@@ -1,0 +1,575 @@
+{
+  "metadata": {
+    "source_document": "GeM_Platform_HLD_V3_20260603-122003.pdf",
+    "total_nodes": 31,
+    "total_edges": 46
+  },
+  "nodes": [
+    {
+      "id": "doc_43f0de2163d7a19c4d182a03735ad8a6",
+      "label": "Document",
+      "properties": {
+        "name": "GeM_Platform_HLD_V3_20260603-122003.pdf",
+        "version": "1",
+        "status": "In Progress"
+      }
+    },
+    {
+      "id": "chunk_2aa2d223eadfaa43aa7eeddeef500765",
+      "label": "Chunk",
+      "properties": {
+        "chunk_id": "chunk_2aa2d223eadfaa43aa7eeddeef500765",
+        "type": "Concept Declaration",
+        "body": "The GeM Platform provides a standardized, enterprise-grade foundation for building, deploying, and operating Generative AI applications within Bosch. This High-Level Design document describes the overall architecture, subsystem decomposition, interface contracts, data design, and verification strategy for the GeM Platform. It serves as the reference architecture for all teams developing on or integrating with the platform. The platform follows a microservices architecture using Azure PaaS services, Langfuse for LLM observability, and pgvector for semantic search. The architecture supports RAG-based use cases and will evolve to accommodate additional AI services and agent workflow creation tools. Requirements baseline: GeM\\_Detailed\\_Requirements.docx.",
+        "embed_text": "Section: 1 Introduction | Subsections:  | Body: The GeM Platform provides a standardized, enterprise-grade foundation for building, deploying, and operating Generative AI applications within Bosch. ...",
+        "page": 1,
+        "ymin": 0.1289,
+        "cadence_completeness": 1.0
+      }
+    },
+    {
+      "id": "sec_8d2142fab6a831f4b2392206488d94a9",
+      "label": "Section",
+      "properties": {
+        "title": "1 Introduction",
+        "order": 1
+      }
+    },
+    {
+      "id": "chunk_d7771f59024a023faf3140279f82dfb9",
+      "label": "Chunk",
+      "properties": {
+        "chunk_id": "chunk_d7771f59024a023faf3140279f82dfb9",
+        "type": "List-Block",
+        "body": "[Subsection: **In-scope:**]\n- \\(\\bullet\\) User Interface layer (React SPA, SSO, dynamic use-case tile rendering)\n- \\(\\bullet\\) Agents & Orchestration layer (n8n, Langfuse tracing)\n- \\(\\bullet\\) AI Layer (BD LLM Farm, Azure AI Translation Service)\n- \\(\\bullet\\) Tools layer (MCP, Connectors for JIRA/Docupedia/SharePoint, Web Search)\n- \\(\\bullet\\) Data Store layer (Cosmos DB, Blob Storage, AI Search, PostgreSQL with pgvector, Redis)\n- \\(\\bullet\\) Infrastructure layer (AKS, Azure DevOps, IaC)\n- \\(\\bullet\\) Cross-cutting: Security & Compliance, Monitoring & Analytics\n\n[Subsection: **Out of scope:**]\n- \\(\\bullet\\) Individual use-case application logic (e.g., Smart Translate business rules)\n- \\(\\bullet\\) End-user training and operational runbooks\n- \\(\\bullet\\) BD LLM Farm internal architecture (consumed as a service)\n\n[Subsection: **Known constraints:**]\n- \\(\\bullet\\) Architecture is work-in-progress; subject to evolution for agent workflows and additional AI services.\n- \\(\\bullet\\) Several UI components are partially implemented for demonstration; see Implementation Status in the UI Flow specification (Ref 4).",
+        "embed_text": "Section: 2 Design Scope | Subsections: **In-scope:**, **Out of scope:**, **Known constraints:** | Body: [Subsection: **In-scope:**]\n- \\(\\bullet\\) User Interface layer (React SPA, SSO, dynamic use-case tile rendering)\n- \\(\\bullet\\) Agents & Orchestration ...",
+        "page": 1,
+        "ymin": 0.3102,
+        "cadence_completeness": 1.0
+      }
+    },
+    {
+      "id": "sec_c17bfbf5e9a4420d8c2e8dd22313f2cb",
+      "label": "Section",
+      "properties": {
+        "title": "2 Design Scope",
+        "order": 2
+      }
+    },
+    {
+      "id": "subsec_d5afb815c56a2838ba7b5163b45cc326",
+      "label": "Subsection",
+      "properties": {
+        "title": "**In-scope:**",
+        "page": 1
+      }
+    },
+    {
+      "id": "chunk_7b8f3681a781fda033ed15501ce96eef",
+      "label": "Chunk",
+      "properties": {
+        "chunk_id": "chunk_7b8f3681a781fda033ed15501ce96eef",
+        "type": "List Block",
+        "body": "The platform is developed using a microservices architecture pattern combined with DevSecOps practices and trunk-based development.\n\n[Subsection: **Development process:**]\n- \\(\\bullet\\) Trunk-based development with short-lived feature branches\n- \\(\\bullet\\) Agile/Scrum sprints with weekly platform demonstrations\n\n[Subsection: **Branch naming convention (WIP):**]\n- \\(\\bullet\\) feature/\\<ticket-id\\>--\\<short-desc\\>\n- \\(\\bullet\\) bugfix/\\<ticket-id\\>--\\<short-desc\\>\n- \\(\\bullet\\) hotfix/\\<ticket-id\\>--\\<short-desc\\>\n- \\(\\bullet\\) release/\\<version\\>\n\n[Subsection: **Guiding DevSecOps principles:**]\n- \\(\\bullet\\) Security by Design - Security controls are embedded at every stage of the SDLC -- not bolted on after development.\n- \\(\\bullet\\) Shift Left - Detect defects, vulnerabilities, and misconfigurations as early as possible.\n- \\(\\bullet\\) Automation First- Manual processes are error-prone and non-scalable. Automate everything that can be automated.\n- \\(\\bullet\\) Defence in Depth - No single control is sufficient. Layer multiple security controls.\n- \\(\\bullet\\) Immutable Infrastructure - Never patch running containers. Build new images and replace.\n- \\(\\bullet\\) Least Privilege - Grant only the minimum permissions required for a task.\n- \\(\\bullet\\) Traceability & Auditability - Every change must be traceable from commit to production.\n- \\(\\bullet\\) Environment Parity- Dev, staging, and production environments must be as identical as possible.",
+        "embed_text": "Section: 3 Design Methodology | Subsections: **Development process:**, **Branch naming convention (WIP):**, **Guiding DevSecOps principles:** | Body: The platform is developed using a microservices architecture pattern combined with DevSecOps practices and trunk-based development.\n\n[Subsection: **De...",
+        "page": 1,
+        "ymin": 0.6609,
+        "cadence_completeness": 1.0
+      }
+    },
+    {
+      "id": "sec_74cb61912b0f4c00079746a8b0cc3954",
+      "label": "Section",
+      "properties": {
+        "title": "3 Design Methodology",
+        "order": 3
+      }
+    },
+    {
+      "id": "subsec_3f9ef1006f44bfbbd5bd9eb4124dda3e",
+      "label": "Subsection",
+      "properties": {
+        "title": "**Development process:**",
+        "page": 1
+      }
+    },
+    {
+      "id": "chunk_b7c9ac1652406b7271f688b6c167c0e7",
+      "label": "Chunk",
+      "properties": {
+        "chunk_id": "chunk_b7c9ac1652406b7271f688b6c167c0e7",
+        "type": "List-Block",
+        "body": "- \\(\\bullet\\) Architecture block diagrams -- layered platform views (Section 6, 7)\n- \\(\\bullet\\) UML sequence diagrams -- user interaction flows, login-to-landing (Section 8)\n- \\(\\bullet\\) Deployment diagrams -- Azure service topology (Section 7)\n- \\(\\bullet\\) Technology mapping tables -- solution building blocks (Section 6)\n- \\(\\bullet\\) RACI matrices -- **To be updated**\n- \\(\\bullet\\) ADR template -- **To be Updated**\n\nThe following diagram types and notations are used throughout this HLD and its companion design artifacts:",
+        "embed_text": "Section: 4 Design Notations | Subsections:  | Body: - \\(\\bullet\\) Architecture block diagrams -- layered platform views (Section 6, 7)\n- \\(\\bullet\\) UML sequence diagrams -- user interaction flows, logi...",
+        "page": 2,
+        "ymin": 0.3531,
+        "cadence_completeness": 1.0
+      }
+    },
+    {
+      "id": "sec_575b87872bbf7ad83ba52f98bc265926",
+      "label": "Section",
+      "properties": {
+        "title": "4 Design Notations",
+        "order": 4
+      }
+    },
+    {
+      "id": "chunk_9974b1e792cbac627e22512f12a0bf1d",
+      "label": "Chunk",
+      "properties": {
+        "chunk_id": "chunk_9974b1e792cbac627e22512f12a0bf1d",
+        "type": "Concept Declaration",
+        "body": "[Subsection: **Functionality:**]\nOpenAI-compatible endpoints from BD LLM Farm (chat, embeddings, models), Azure Document Translation, SSO authentication, role-based access control, and LLM observability via Langfuse. Tool-calling supports agenic frameworks (LangGraph, CrewAI, LangChain).\n\n[Subsection: **Reliability:**]\nAzure Front Door provides DDoS protection (L3/L4), WAF (OWASP Top 10), and CDN caching. Redis session management with TTL-based expiration ensures cache-first lookups minimize database load.\n\n[Subsection: **Usability:**]\nSeamless SSO via MSAL.js with silent token acquisition. Dynamic, role-aware landing page: interactive tiles for accessible use cases, greyed-out tiles with guidance popups for locked ones. Optimized for minimal clicks.\n\n[Subsection: **Efficiency:**]\nRedis catalog cache (600s TTL) eliminates redundant database queries. CDN serves static assets from nearest POP. API Management enforces per user (100 req/min) and per-BU (1000 req/min) rate limiting.\n\n[Subsection: **Portability:**]\nContainerized microservices on AKS with laC-provisioned infrastructure. Environment parity: identical base images and Helm charts across Dev, Staging, and Production; environment-specific values via ConfigMaps/Secrets only.\n\n[Subsection: **Cohesion & Coupling:**]\nMicroservices are independently deployable (User, Knowledge Base, Data Ingestion, Chat/Query, Monitoring, Langfuse Logging). API Management decouples frontend from backend services. Each service owns its data boundary.\n\n[Subsection: **Reuse:**]\nLeverages Azure PaaS, BD LLM Farm, and open-source tools (Langfuse, n8n, pgvector) rather than custom- built equivalents.\n\n[Subsection: **Security:**]\nZero-trust ingress via Azure Front Door; JWT validation at APIM; RBAC and pod security at AKS level; Key Vault for secrets. Full details in Architecture Design (Section 7).\n\n[Subsection: **Database & data store considerations:**]\nMulti-store strategy with per-user scoping. Full data store catalogue and schema in Data Design (Section 10).",
+        "embed_text": "Section: 5 Design Considerations | Subsections: **Functionality:**, **Reliability:**, **Usability:**, **Efficiency:**, **Portability:**, **Cohesion & Coupling:**, **Reuse:**, **Security:**, **Database & data store considerations:** | Body: [Subsection: **Functionality:**]\nOpenAI-compatible endpoints from BD LLM Farm (chat, embeddings, models), Azure Document Translation, SSO authenticati...",
+        "page": 2,
+        "ymin": 0.4984,
+        "cadence_completeness": 1.0
+      }
+    },
+    {
+      "id": "sec_04a1765cb2a29a29d55e15576c6c58dc",
+      "label": "Section",
+      "properties": {
+        "title": "5 Design Considerations",
+        "order": 5
+      }
+    },
+    {
+      "id": "subsec_8f84695106e2baaed917e2abaed0cd04",
+      "label": "Subsection",
+      "properties": {
+        "title": "**Functionality:**",
+        "page": 2
+      }
+    },
+    {
+      "id": "chunk_a470b1d51169a002f5d54149931511f0",
+      "label": "Chunk",
+      "properties": {
+        "chunk_id": "chunk_a470b1d51169a002f5d54149931511f0",
+        "type": "List-Block",
+        "body": "[Subsection: **Error handling & resilience:**]\n- \u2022 API Management returns structured error responses (4xx/5xx) with correlation IDs for tracing\n- \u2022 Redis cache miss triggers transparent fallback to PostgreSQL with automatic cache backfill\n- \u2022 Session expiry (30 min idle) forces re-authentication; prevents stale authorization state\n- \u2022 Langfuse traces tagged with severity (error, warning, info) for differentiated retention\n\n[Subsection: **Scalability:**]\n- \u2022 AKS horizontal pod autoscaling based on CPU/memory utilization for backend services\n- \u2022 Azure Front Door distributes load across POPs globally\n- \u2022 Redis and Cosmos DB scale independently of compute tier\n- \u2022 Stateless microservices enable linear horizontal scale-out\n\n[Subsection: **Dynamic behaviour:**]\n- \u2022 Silent SSO token acquisition and refresh via MSAL.js\n- \u2022 SSE streaming for chat completions (stream: true)\n- \u2022 Rolling deployments with immutable container images\n- \u2022 Session lifecycle: created on login, flushed on logout or token expiry",
+        "embed_text": "Section: 5 Design Considerations | Subsections: **Error handling & resilience:**, **Scalability:**, **Dynamic behaviour:** | Body: [Subsection: **Error handling & resilience:**]\n- \u2022 API Management returns structured error responses (4xx/5xx) with correlation IDs for tracing\n- \u2022 Re...",
+        "page": 3,
+        "ymin": 0.2914,
+        "cadence_completeness": 1.0
+      }
+    },
+    {
+      "id": "subsec_53b6aef8db1d65d102012121ef7691cf",
+      "label": "Subsection",
+      "properties": {
+        "title": "**Error handling & resilience:**",
+        "page": 3
+      }
+    },
+    {
+      "id": "chunk_763284973fb059c804cf64dc4f9d6a9e",
+      "label": "Chunk",
+      "properties": {
+        "chunk_id": "chunk_763284973fb059c804cf64dc4f9d6a9e",
+        "type": "List Block",
+        "body": "The GeM Platform is organized into six functional layers with two cross-cutting pillars.\n\n[Subsection: **Layer 1 \u2013 User Interface**]\nEntry points for end users via Chat, API, and Application interfaces. Technology: Azure Static Web Apps, Azure App Service, REST.\n\n[Subsection: **Layer 2 \u2013 Agents & Orchestration**]\nWorkflow creation leveraging platform tools, APIs, and AI services. Technology: n8n, Langfuse.\n\n[Subsection: **Layer 3 \u2013 AI Layer**]\nLLM backbone (BD LLM Farm: GPT, Gemini, Claude etc.), Open Source LLMs and SLMs and AI services (Azure Translation). OpenAI-compatible endpoints with tool-calling support.\n\n[Subsection: **Layer 4 \u2013 Tools**]\nMCP, Connectors (JIRA, Docupedia, SharePoint), Web Search.\n\n[Subsection: **Layer 5 \u2013 Data Store**]\nPersistence via Cosmos DB, Blob Storage, AI Search, PostgreSQL/pgvector, Redis. Details in Section 10.\n\n[Subsection: **Layer 6 \u2013 Infrastructure**]\nAKS, Azure DevOps, IaC \u2014 container orchestration, CI/CD, backup & DR, autoscaling, monitoring.\n\n[Subsection: **Cross-Cutting Pillar A \u2013 Security & Compliance**]\nGuardrails, IAM (SSO, RBAC, MFA), API Management (rate limiting, policies), Key Vault.\n\n[Subsection: **Cross-Cutting Pillar B \u2013 Monitoring & Analytics**]\nUsage monitoring, cost analytics, model governance, agent tracing (self-hosted Langfuse).",
+        "embed_text": "Section: 6 Design overview | Subsections: **Layer 1 \u2013 User Interface**, **Layer 2 \u2013 Agents & Orchestration**, **Layer 3 \u2013 AI Layer**, **Layer 4 \u2013 Tools**, **Layer 5 \u2013 Data Store**, **Layer 6 \u2013 Infrastructure**, **Cross-Cutting Pillar A \u2013 Security & Compliance**, **Cross-Cutting Pillar B \u2013 Monitoring & Analytics** | Body: The GeM Platform is organized into six functional layers with two cross-cutting pillars.\n\n[Subsection: **Layer 1 \u2013 User Interface**]\nEntry points for ...",
+        "page": 3,
+        "ymin": 0.6305,
+        "cadence_completeness": 1.0
+      }
+    },
+    {
+      "id": "sec_f0ee853401940fdc3f2a4ce0f550b6f9",
+      "label": "Section",
+      "properties": {
+        "title": "6 Design overview",
+        "order": 6
+      }
+    },
+    {
+      "id": "subsec_737a6976715bb007275426bd363b0227",
+      "label": "Subsection",
+      "properties": {
+        "title": "**Layer 1 \u2013 User Interface**",
+        "page": 3
+      }
+    },
+    {
+      "id": "chunk_4df29a8a64dee0a81957f3f33216910b",
+      "label": "Chunk",
+      "properties": {
+        "chunk_id": "chunk_4df29a8a64dee0a81957f3f33216910b",
+        "type": "Concept Declaration",
+        "body": "This section decomposes the platform into its constituent subsystems and modules within the Azure deployment topology. (WIP)\n\n[Subsection: **Platform Core Services (Azure VNet)**]\n- \u2022 User Service \u2014 authentication; stores user & KB metadata (Cosmos DB)\n- \u2022 Knowledge Base Service \u2014 file uploads (Blob Storage); KB metadata (Cosmos DB)\n- \u2022 Data Ingestion Service \u2014 document processing; embeddings (PostgreSQL/pgvector); Langfuse\n- \u2022 Chat/Query Service \u2014 RAG: retrieves embeddings, calls LLM Farm, stores chat history (Cosmos DB)\n- \u2022 Monitoring Service \u2014 queries Langfuse Logging Service\n- \u2022 Langfuse Logging Service \u2014 aggregates traces from all services\n\nInputs: HTTPS requests via Front Door/APIM; Bearer tokens (JWT); user documents Outputs: JSON API responses; session tokens; cached catalog data; Langfuse traces; embeddings Scope: Platform backbone \u2014 shared across all use cases Reusability: Yes \u2014 all services expose REST APIs for authorized clients **Microservices within AKS / App Service:**\n\n[Subsection: **AI Layer API Module**]\nInputs: Authenticated requests; chat messages; embedding requests; translation documents Outputs: Chat completions (streaming/non-streaming); embedding vectors; translation status; model listings Scope: AI gateway for all use cases Reusability: Yes Provides a unified, OpenAI-compatible interface to BD LLM Farm and Azure AI Services. Supports chat\ncompletions, embeddings, model discovery, and document translation with Langfuse logging on every request.\n\n[Subsection: **Authentication & Session Module**]\nInputs: Azure AD tokens (ID, Access); session IDs; role claims Outputs: Validated user context; Redis session objects; use-case entitlement lists Scope: Shared across all use cases Reusability: Yes Handles SSO via MSAL.js/Azure AD, JWT validation at APIM, session lifecycle in Redis, and role-based\naccess control against the UseCaseCatalog.",
+        "embed_text": "Section: 7 Architecture Design | Subsections: **Platform Core Services (Azure VNet)**, **AI Layer API Module**, **Authentication & Session Module** | Body: This section decomposes the platform into its constituent subsystems and modules within the Azure deployment topology. (WIP)\n\n[Subsection: **Platform ...",
+        "page": 4,
+        "ymin": 0.5789,
+        "cadence_completeness": 1.0
+      }
+    },
+    {
+      "id": "sec_eaeab7cbd86a2431a330d00dbbb25e47",
+      "label": "Section",
+      "properties": {
+        "title": "7 Architecture Design",
+        "order": 7
+      }
+    },
+    {
+      "id": "subsec_d63693bc12516ec99b8558d5584653c5",
+      "label": "Subsection",
+      "properties": {
+        "title": "**Platform Core Services (Azure VNet)**",
+        "page": 4
+      }
+    },
+    {
+      "id": "chunk_b79abae79eef1faaee83cafba1662413",
+      "label": "Chunk",
+      "properties": {
+        "chunk_id": "chunk_b79abae79eef1faaee83cafba1662413",
+        "type": "Concept Declaration",
+        "body": "The primary use case covers the user journey from login to use-case workspace access. The sequence diagram is visible here <u>UserInterfaceFlow-Logintolanding-GeM-DocupediaII</u>\n\n[Subsection: **User Accesses the Platform**]\nHTTPS request hits Azure Front Door: TLS 1.2 termination, WAF inspection (OWASP Top 10), DDoS\nprotection (L3/L4), CDN cache check. React SPA loads; MSAL.js checks for cached Azure AD session.\n\n[Subsection: **Silent SSO & Token Issuance**]\nAzure AD recognizes the enterprise SSO session and issues ID Token (identity) and Access Token (role claims, use-case entitlements such as SmartTranslate\\_User, BasicChatbot\\_Admin). If expired, redirects to corporate login.\n\n[Subsection: Token Decode & API Request]\nMSAL.js decodes JWT, extracts roles[]. SPA calls GET /api/usecases?roles=...&env=Prod through Browser \\(\\rightarrow\\) Front Door (WAF) \\(\\rightarrow\\) APIM (JWT validation, rate limiting) \\(\\rightarrow\\) App Service.\n\n[Subsection: Catalog Query & Cache Hydration]\nBackend queries UseCaseCatalog (PGSQL) matching roles against configured\\_roles. Returns accessible and locked sets. Free use cases always accessible. Results cached in Redis (SETEX catalog:{userId} 600).\n\n[Subsection: Session Creation]\nPOST /api/session creates server-side session in Redis: { tokenRef, accessibleIds[], ttl }. Flushed on logout or 30-min idle timeout.\n\n[Subsection: Dynamic UI Rendering]\nAccessible tiles: interactive elements. Locked tiles: greyed-out with guidance popup (description, unlock steps, contact card, pre-filled email). Clicking accessible tile validates session via Redis before launching workspace.",
+        "embed_text": "Section: 8 Use case Design | Subsections: **User Accesses the Platform**, **Silent SSO & Token Issuance**, Token Decode & API Request, Catalog Query & Cache Hydration, Session Creation, Dynamic UI Rendering | Body: The primary use case covers the user journey from login to use-case workspace access. The sequence diagram is visible here <u>UserInterfaceFlow-Logint...",
+        "page": 5,
+        "ymin": 0.7891,
+        "cadence_completeness": 1.0
+      }
+    },
+    {
+      "id": "sec_dd60f9f97e1b839231762632c3c4c08f",
+      "label": "Section",
+      "properties": {
+        "title": "8 Use case Design",
+        "order": 8
+      }
+    },
+    {
+      "id": "subsec_0e046098ccadcc39a0acb93f3f288f88",
+      "label": "Subsection",
+      "properties": {
+        "title": "**User Accesses the Platform**",
+        "page": 5
+      }
+    },
+    {
+      "id": "chunk_e8abd183abfc1c6da5bcb929fdc848fd",
+      "label": "Chunk",
+      "properties": {
+        "chunk_id": "chunk_e8abd183abfc1c6da5bcb929fdc848fd",
+        "type": "Concept Declaration",
+        "body": "[Subsection: 9.1 User Interface]\nReact SPA hosted on Azure Static Web Apps.\n\n[Subsection: **Key characteristics:**]\n- \\(\\bullet\\) SSO login via MSAL.js with Azure AD; silent token acquisition\n- \\(\\bullet\\) Role-aware landing page with dynamic tile rendering\n- \\(\\bullet\\) Admin view: accessible tiles + consumption cost dashboard link\n- \\(\\bullet\\) User view: accessible tiles; locked tiles with guidance popups\n- \\(\\bullet\\) Responsive,minimal click count\n- \\(\\bullet\\) Dynamic UI generation from access token claims (minimal hardcoding)\n\n[Subsection: **API Gateway (Azure API Management):**]\n- \\(\\bullet\\) Deployed in VNet; inbound policies: validate-jwt, rate-limit-by-key, cors, set-header\n- \\(\\bullet\\) Path-based versioning (/v1/, /v2/); per-BU subscription keys for chargeback\n- \\(\\bullet\\) Throttling: 100 req/min per user, 1000 req/min per BU\n- \\(\\bullet\\) Application Insights integration for request tracing\n\n[Subsection: **Authentication:**]\n- \\(\\bullet\\) GET /api/v1/auth/guide -- Public integration guide (tenant, client IDs, flows)\n- \\(\\bullet\\) POST /api/v1/auth/login -- Validate Bearer token; return user context (delegated + app-only)\n- \\(\\bullet\\) GET /api/v1/auth/me -- Authenticated user profile from JWT\n\n[Subsection: **LLM:**]\n- \\(\\bullet\\) GET /api/v1/llm/models -- List registered models (OpenAI-compatible format)\n- \\(\\bullet\\) POST /api/v1/llm/chat/completions -- Chat completion via LLM Farm; supports stream:true (SSE)\n\n[Subsection: **Translation:**]\n- \\(\\bullet\\) POST /api/v1/translate/{full_path:path} -- Proxy to Azure Document Translation; Langfuse traced\n\n[Subsection: **Secrets Management (Key Vault):**]\n- \\(\\bullet\\) Stores connection strings, Redis keys, API keys, TLS certificates\n- \\(\\bullet\\) Diagnostic logging to Log Analytics; auto-rotation every 90 days (production)",
+        "embed_text": "Section: 9 Interface Design | Subsections: 9.1 User Interface, **Key characteristics:**, **API Gateway (Azure API Management):**, **Authentication:**, **LLM:**, **Translation:**, **Secrets Management (Key Vault):** | Body: [Subsection: 9.1 User Interface]\nReact SPA hosted on Azure Static Web Apps.\n\n[Subsection: **Key characteristics:**]\n- \\(\\bullet\\) SSO login via MSAL.j...",
+        "page": 6,
+        "ymin": 0.4773,
+        "cadence_completeness": 1.0
+      }
+    },
+    {
+      "id": "sec_d28d8a2d6b1a6774647b6321598229b2",
+      "label": "Section",
+      "properties": {
+        "title": "9 Interface Design",
+        "order": 9
+      }
+    },
+    {
+      "id": "subsec_59213fe5dd295b1c28556d0068aed4e0",
+      "label": "Subsection",
+      "properties": {
+        "title": "9.1 User Interface",
+        "page": 6
+      }
+    },
+    {
+      "id": "chunk_cab208bde19f73da2e09a055bb55b824",
+      "label": "Chunk",
+      "properties": {
+        "chunk_id": "chunk_cab208bde19f73da2e09a055bb55b824",
+        "type": "List Block",
+        "body": "[Subsection: 10.1 Database (applicable if Database Design involved)]\nThe platform uses a polyglot persistence strategy. Each store is selected for its data access pattern:\n\n[Subsection: **Azure Cosmos DB (NoSQL):**]\nUser profiles, Knowledge Base metadata, chat history. Chosen for flexible schema, global distribution, and low-latency point reads.\n\n[Subsection: **Azure Database for PostgreSQL with pgvector:**]\nVector embeddings for semantic search/RAG. Langfuse persistent logging. Chosen for pgvector extension support and relational query capability.\n\n[Subsection: **Azure Blob Storage:**]\nUploaded documents, hourly Langfuse trace exports. Chosen for cost-effective unstructured data storage.\n\n[Subsection: **Azure Cache for Redis:**]\nSession store (session:{sessionId} \u2192 tokenRef, accessibleIds[], TTL) and catalog cache (catalog:{userId}, 600s TTL). Chosen for sub-millisecond latency.\n\n[Subsection: **Azure AI Search:**]\nKnowledge base search index. Chosen for integrated vector + keyword hybrid search.\n\n[Subsection: **UseCaseCatalog schema (PGSQL):**]\n- \\(\\bullet\\) id (INT PK) -- unique identifier\n- \\(\\bullet\\) name (VARCHAR) -- display name\n- \\(\\bullet\\) category (VARCHAR) -- grouping\n- \\(\\bullet\\) configured_roles (JSON) -- roles granting access\n- \\(\\bullet\\) message (TEXT) -- denial guidance\n- \\(\\bullet\\) environment (TEXT) -- Dev / QA / Prod\n- \\(\\bullet\\) pricing_model (TEXT) -- Free / Paid\n\n[Subsection: 10.2 Data structure (data types, arrays, and structures)]\nPrincipal data contracts exchanged across service boundaries:\n\n[Subsection: **UserInfoResponse (/auth/login, /auth/me):**]\n{ oid, name, email, roles[], scopes, token_type, claims{} }",
+        "embed_text": "Section: 10Data design | Subsections: 10.1 Database (applicable if Database Design involved), **Azure Cosmos DB (NoSQL):**, **Azure Database for PostgreSQL with pgvector:**, **Azure Blob Storage:**, **Azure Cache for Redis:**, **Azure AI Search:**, **UseCaseCatalog schema (PGSQL):**, 10.2 Data structure (data types, arrays, and structures), **UserInfoResponse (/auth/login, /auth/me):** | Body: [Subsection: 10.1 Database (applicable if Database Design involved)]\nThe platform uses a polyglot persistence strategy. Each store is selected for its...",
+        "page": 7,
+        "ymin": 0,
+        "cadence_completeness": 1.0
+      }
+    },
+    {
+      "id": "sec_51bbf85781487d73aa172ae0d1aef541",
+      "label": "Section",
+      "properties": {
+        "title": "10Data design",
+        "order": 10
+      }
+    },
+    {
+      "id": "subsec_491f5f9b20485ec9cd739bae43ae073b",
+      "label": "Subsection",
+      "properties": {
+        "title": "10.1 Database (applicable if Database Design involved)",
+        "page": 7
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "doc_43f0de2163d7a19c4d182a03735ad8a6",
+      "to": "sec_8d2142fab6a831f4b2392206488d94a9",
+      "type": "CONTAINS_SECTION"
+    },
+    {
+      "from": "sec_8d2142fab6a831f4b2392206488d94a9",
+      "to": "chunk_2aa2d223eadfaa43aa7eeddeef500765",
+      "type": "CONTAINS_CHUNK"
+    },
+    {
+      "from": "doc_43f0de2163d7a19c4d182a03735ad8a6",
+      "to": "sec_c17bfbf5e9a4420d8c2e8dd22313f2cb",
+      "type": "CONTAINS_SECTION"
+    },
+    {
+      "from": "sec_c17bfbf5e9a4420d8c2e8dd22313f2cb",
+      "to": "subsec_d5afb815c56a2838ba7b5163b45cc326",
+      "type": "HAS_SUBSECTION"
+    },
+    {
+      "from": "subsec_d5afb815c56a2838ba7b5163b45cc326",
+      "to": "chunk_d7771f59024a023faf3140279f82dfb9",
+      "type": "CONTAINS_CHUNK"
+    },
+    {
+      "from": "chunk_2aa2d223eadfaa43aa7eeddeef500765",
+      "to": "chunk_d7771f59024a023faf3140279f82dfb9",
+      "type": "NEXT",
+      "properties": {
+        "cross_page": false
+      }
+    },
+    {
+      "from": "chunk_d7771f59024a023faf3140279f82dfb9",
+      "to": "subsec_d5afb815c56a2838ba7b5163b45cc326",
+      "type": "ENUMERATES"
+    },
+    {
+      "from": "doc_43f0de2163d7a19c4d182a03735ad8a6",
+      "to": "sec_74cb61912b0f4c00079746a8b0cc3954",
+      "type": "CONTAINS_SECTION"
+    },
+    {
+      "from": "sec_74cb61912b0f4c00079746a8b0cc3954",
+      "to": "subsec_3f9ef1006f44bfbbd5bd9eb4124dda3e",
+      "type": "HAS_SUBSECTION"
+    },
+    {
+      "from": "subsec_3f9ef1006f44bfbbd5bd9eb4124dda3e",
+      "to": "chunk_7b8f3681a781fda033ed15501ce96eef",
+      "type": "CONTAINS_CHUNK"
+    },
+    {
+      "from": "chunk_d7771f59024a023faf3140279f82dfb9",
+      "to": "chunk_7b8f3681a781fda033ed15501ce96eef",
+      "type": "NEXT",
+      "properties": {
+        "cross_page": false
+      }
+    },
+    {
+      "from": "chunk_7b8f3681a781fda033ed15501ce96eef",
+      "to": "subsec_3f9ef1006f44bfbbd5bd9eb4124dda3e",
+      "type": "ENUMERATES"
+    },
+    {
+      "from": "doc_43f0de2163d7a19c4d182a03735ad8a6",
+      "to": "sec_575b87872bbf7ad83ba52f98bc265926",
+      "type": "CONTAINS_SECTION"
+    },
+    {
+      "from": "sec_575b87872bbf7ad83ba52f98bc265926",
+      "to": "chunk_b7c9ac1652406b7271f688b6c167c0e7",
+      "type": "CONTAINS_CHUNK"
+    },
+    {
+      "from": "chunk_7b8f3681a781fda033ed15501ce96eef",
+      "to": "chunk_b7c9ac1652406b7271f688b6c167c0e7",
+      "type": "NEXT",
+      "properties": {
+        "cross_page": true
+      }
+    },
+    {
+      "from": "chunk_b7c9ac1652406b7271f688b6c167c0e7",
+      "to": "sec_575b87872bbf7ad83ba52f98bc265926",
+      "type": "ENUMERATES"
+    },
+    {
+      "from": "doc_43f0de2163d7a19c4d182a03735ad8a6",
+      "to": "sec_04a1765cb2a29a29d55e15576c6c58dc",
+      "type": "CONTAINS_SECTION"
+    },
+    {
+      "from": "sec_04a1765cb2a29a29d55e15576c6c58dc",
+      "to": "subsec_8f84695106e2baaed917e2abaed0cd04",
+      "type": "HAS_SUBSECTION"
+    },
+    {
+      "from": "subsec_8f84695106e2baaed917e2abaed0cd04",
+      "to": "chunk_9974b1e792cbac627e22512f12a0bf1d",
+      "type": "CONTAINS_CHUNK"
+    },
+    {
+      "from": "chunk_b7c9ac1652406b7271f688b6c167c0e7",
+      "to": "chunk_9974b1e792cbac627e22512f12a0bf1d",
+      "type": "NEXT",
+      "properties": {
+        "cross_page": false
+      }
+    },
+    {
+      "from": "sec_04a1765cb2a29a29d55e15576c6c58dc",
+      "to": "subsec_53b6aef8db1d65d102012121ef7691cf",
+      "type": "HAS_SUBSECTION"
+    },
+    {
+      "from": "subsec_53b6aef8db1d65d102012121ef7691cf",
+      "to": "chunk_a470b1d51169a002f5d54149931511f0",
+      "type": "CONTAINS_CHUNK"
+    },
+    {
+      "from": "chunk_9974b1e792cbac627e22512f12a0bf1d",
+      "to": "chunk_a470b1d51169a002f5d54149931511f0",
+      "type": "NEXT",
+      "properties": {
+        "cross_page": true
+      }
+    },
+    {
+      "from": "chunk_a470b1d51169a002f5d54149931511f0",
+      "to": "subsec_53b6aef8db1d65d102012121ef7691cf",
+      "type": "ENUMERATES"
+    },
+    {
+      "from": "doc_43f0de2163d7a19c4d182a03735ad8a6",
+      "to": "sec_f0ee853401940fdc3f2a4ce0f550b6f9",
+      "type": "CONTAINS_SECTION"
+    },
+    {
+      "from": "sec_f0ee853401940fdc3f2a4ce0f550b6f9",
+      "to": "subsec_737a6976715bb007275426bd363b0227",
+      "type": "HAS_SUBSECTION"
+    },
+    {
+      "from": "subsec_737a6976715bb007275426bd363b0227",
+      "to": "chunk_763284973fb059c804cf64dc4f9d6a9e",
+      "type": "CONTAINS_CHUNK"
+    },
+    {
+      "from": "chunk_a470b1d51169a002f5d54149931511f0",
+      "to": "chunk_763284973fb059c804cf64dc4f9d6a9e",
+      "type": "NEXT",
+      "properties": {
+        "cross_page": false
+      }
+    },
+    {
+      "from": "chunk_763284973fb059c804cf64dc4f9d6a9e",
+      "to": "subsec_737a6976715bb007275426bd363b0227",
+      "type": "ENUMERATES"
+    },
+    {
+      "from": "doc_43f0de2163d7a19c4d182a03735ad8a6",
+      "to": "sec_eaeab7cbd86a2431a330d00dbbb25e47",
+      "type": "CONTAINS_SECTION"
+    },
+    {
+      "from": "sec_eaeab7cbd86a2431a330d00dbbb25e47",
+      "to": "subsec_d63693bc12516ec99b8558d5584653c5",
+      "type": "HAS_SUBSECTION"
+    },
+    {
+      "from": "subsec_d63693bc12516ec99b8558d5584653c5",
+      "to": "chunk_4df29a8a64dee0a81957f3f33216910b",
+      "type": "CONTAINS_CHUNK"
+    },
+    {
+      "from": "chunk_763284973fb059c804cf64dc4f9d6a9e",
+      "to": "chunk_4df29a8a64dee0a81957f3f33216910b",
+      "type": "NEXT",
+      "properties": {
+        "cross_page": true
+      }
+    },
+    {
+      "from": "doc_43f0de2163d7a19c4d182a03735ad8a6",
+      "to": "sec_dd60f9f97e1b839231762632c3c4c08f",
+      "type": "CONTAINS_SECTION"
+    },
+    {
+      "from": "sec_dd60f9f97e1b839231762632c3c4c08f",
+      "to": "subsec_0e046098ccadcc39a0acb93f3f288f88",
+      "type": "HAS_SUBSECTION"
+    },
+    {
+      "from": "subsec_0e046098ccadcc39a0acb93f3f288f88",
+      "to": "chunk_b79abae79eef1faaee83cafba1662413",
+      "type": "CONTAINS_CHUNK"
+    },
+    {
+      "from": "chunk_4df29a8a64dee0a81957f3f33216910b",
+      "to": "chunk_b79abae79eef1faaee83cafba1662413",
+      "type": "NEXT",
+      "properties": {
+        "cross_page": true
+      }
+    },
+    {
+      "from": "doc_43f0de2163d7a19c4d182a03735ad8a6",
+      "to": "sec_d28d8a2d6b1a6774647b6321598229b2",
+      "type": "CONTAINS_SECTION"
+    },
+    {
+      "from": "sec_d28d8a2d6b1a6774647b6321598229b2",
+      "to": "subsec_59213fe5dd295b1c28556d0068aed4e0",
+      "type": "HAS_SUBSECTION"
+    },
+    {
+      "from": "subsec_59213fe5dd295b1c28556d0068aed4e0",
+      "to": "chunk_e8abd183abfc1c6da5bcb929fdc848fd",
+      "type": "CONTAINS_CHUNK"
+    },
+    {
+      "from": "chunk_b79abae79eef1faaee83cafba1662413",
+      "to": "chunk_e8abd183abfc1c6da5bcb929fdc848fd",
+      "type": "NEXT",
+      "properties": {
+        "cross_page": true
+      }
+    },
+    {
+      "from": "doc_43f0de2163d7a19c4d182a03735ad8a6",
+      "to": "sec_51bbf85781487d73aa172ae0d1aef541",
+      "type": "CONTAINS_SECTION"
+    },
+    {
+      "from": "sec_51bbf85781487d73aa172ae0d1aef541",
+      "to": "subsec_491f5f9b20485ec9cd739bae43ae073b",
+      "type": "HAS_SUBSECTION"
+    },
+    {
+      "from": "subsec_491f5f9b20485ec9cd739bae43ae073b",
+      "to": "chunk_cab208bde19f73da2e09a055bb55b824",
+      "type": "CONTAINS_CHUNK"
+    },
+    {
+      "from": "chunk_e8abd183abfc1c6da5bcb929fdc848fd",
+      "to": "chunk_cab208bde19f73da2e09a055bb55b824",
+      "type": "NEXT",
+      "properties": {
+        "cross_page": true
+      }
+    },
+    {
+      "from": "chunk_cab208bde19f73da2e09a055bb55b824",
+      "to": "subsec_491f5f9b20485ec9cd739bae43ae073b",
+      "type": "ENUMERATES"
+    }
+  ]
+}

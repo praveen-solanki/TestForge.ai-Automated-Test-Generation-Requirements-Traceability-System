@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "source_document": "GeM_Platform_HLD_V1_...pdf",
+    "total_nodes": 52,
+    "total_edges": 80
+  },
+  "nodes": [
+    {
+      "id": "doc_64077e16a1751599cda6ab7dcabffcd0",
+      "label": "Document",
+      "properties": {"name": "GeM_Platform_HLD_V1_...pdf", "version": "1"}
+    },
+    {
+      "id": "chunk_f556bd05dd640ce0418ad50dde936db4",
+      "label": "Chunk",
+      "properties": {"chunk_id": "chunk_f556bd05dd640ce0418ad50dde936db4", "page": 1, "body": "..."}
+    },
+    {
+      "id": "sec_8d2142fab6a831f4b2392206488d94a9",
+      "label": "Section",
+      "properties": {"title": "1 Introduction", "order": 1}
+    },
+    {
+      "id": "Entity_3384f3f3",
+      "label": "Entity",
+      "properties": {"name": "azure static web apps", "mention_count": 1}
+    }
+  ],
+  "edges": [
+    {
+      "from": "doc_64077e16a1751599cda6ab7dcabffcd0",
+      "to": "sec_8d2142fab6a831f4b2392206488d94a9",
+      "type": "CONTAINS_SECTION"
+    },
+    {
+      "from": "sec_8d2142fab6a831f4b2392206488d94a9",
+      "to": "chunk_d12c0734d4bd0e469d9cfce547f48296",
+      "type": "CONTAINS_CHUNK"
+    },
+    {
+      "from": "chunk_f556bd05dd640ce0418ad50dde936db4",
+      "to": "Entity_5841a96c",
+      "type": "MENTIONS"
+    }
+  ]
+}

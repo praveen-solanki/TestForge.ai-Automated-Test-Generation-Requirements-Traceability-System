@@ -1,0 +1,6 @@
+{
+  "total_paths": 59,
+  "total_clusters": 33,
+  "test_cases_generated": 33,
+  "model_used": "Qwen/Qwen2.5-72B-Instruct-AWQ"
+}

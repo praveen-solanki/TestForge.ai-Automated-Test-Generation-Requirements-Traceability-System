@@ -1,0 +1,31 @@
+{
+  "changed_function": "process_data",
+  "impact": {
+    "data_handler": [
+      {
+        "path": ["data_handler", "process_data"],
+        "hops": 1,
+        "confidence": 0.9
+      }
+    ],
+    "main_controller": [
+      {
+        "path": ["main_controller", "data_handler", "process_data"],
+        "hops": 2,
+        "confidence": 0.81
+      }
+    ]
+  },
+  "graph": {
+    "nodes": ["process_data", "data_handler", "main_controller"],
+    "edges": [
+      {"from": "data_handler", "to": "process_data", "type": "CALLS"},
+      {"from": "main_controller", "to": "data_handler", "type": "CALLS"}
+    ]
+  },
+  "functions": {
+    "process_data": {"file": "app.py", "line": 10},
+    "data_handler": {"file": "utils.py", "line": 45},
+    "main_controller": {"file": "main.py", "line": 100}
+  }
+}

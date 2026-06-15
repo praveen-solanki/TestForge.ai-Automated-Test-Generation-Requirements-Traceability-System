@@ -1,0 +1,300 @@
+test_converts_single_bmp_to_png | Verify BMP images are converted to PNG format
+test_converts_multiple_bmps | Verify multiple BMP images are converted
+test_preserves_image_content | Verify conversion preserves image content
+test_generates_lr_from_hr | Verify LR images are generated from HR images
+test_downsampling_preserves_aspect_ratio | Verify downsampling preserves aspect ratio
+test_downsampling_multiple_images | Verify downsampling works for multiple images
+test_maintains_split_counts | Verify original train/val/test splits are maintained
+test_no_data_leakage_between_splits | Verify no images appear in multiple splits
+test_copies_masks_to_output | Verify mask files are copied to processed directory
+test_mask_names_match_images | Verify mask filenames match corresponding images
+test_generates_metadata_csv | Verify metadata CSV file is generated
+test_metadata_contains_required_fields | Verify metadata CSV contains all required fields
+test_validates_hr_dimensions | Verify HR images have correct dimensions
+test_detects_incorrect_dimensions | Verify validation detects incorrect dimensions
+test_validates_lr_hr_alignment | Verify LR and HR images are properly aligned
+test_resizes_to_512x512 | Verify images are resized to 512x512 for SegFormer
+test_complete_pipeline | Verify complete dataset preparation pipeline
+test_end_to_end_inference | Verify complete inference workflow runs
+test_inference_with_multiple_images | Verify inference handles multiple images
+test_batch_inference_processing | Verify batch inference processes multiple images efficiently
+test_load_model_for_inference | Verify model can be loaded for inference
+test_export_results_to_csv | Verify inference results can be exported to CSV
+test_export_results_with_visualizations | Verify inference results with visualizations can be exported
+test_complete_pipeline_flow | Verify complete LR → SR → Segmentation flow
+test_sr_output_shape | Verify SR output has correct shape
+test_segmentation_output_shape | Verify segmentation output has correct shape
+test_sr_to_segmentation_resizing | Verify SR output is properly resized for segmentation
+test_batch_processing | Verify pipeline processes batches correctly
+test_batch_vs_individual_processing | Verify batch processing matches individual processing
+test_invalid_input_handling | Verify pipeline handles invalid inputs gracefully
+test_error_recovery_in_batch | Verify pipeline continues processing after error in batch
+test_sr_result_caching | Verify SR results are cached
+test_pipeline_with_ground_truth | Verify pipeline computes metrics with ground truth
+test_compute_sr_metrics | Verify SR metrics are computed correctly
+test_compute_segmentation_metrics | Verify segmentation metrics are computed correctly
+test_generate_visualization | Verify pipeline generates visualization
+test_visualization_format | Verify visualization has correct format
+test_stage1_training_runs | Verify Stage 1 training completes without errors
+test_stage1_encoder_frozen | Verify encoder is frozen during Stage 1
+test_stage2_training_runs | Verify Stage 2 training completes without errors
+test_stage2_all_unfrozen | Verify all layers are unfrozen during Stage 2
+test_stage3_training_runs | Verify Stage 3 training completes without errors
+test_stage3_uses_low_lr | Verify Stage 3 uses low learning rate
+test_validation_runs | Verify validation runs without errors
+test_validation_returns_metrics | Verify validation returns expected metrics
+test_save_best_model | Verify best model checkpoint is saved
+test_save_periodic_checkpoint | Verify periodic checkpoints are saved
+test_tensorboard_logging | Verify TensorBoard logging works
+test_early_stopping_triggers | Verify early stopping triggers when validation doesn't improve
+test_ema_weight_updates | Verify EMA weights are updated
+test_multi_gpu_training | Verify multi-GPU training works
+test_dataset_length_matches_image_count | Property: len(dataset) == number of valid image pairs
+test_item_has_required_keys | Property: Every item has 'lr' and 'hr' keys
+test_hr_dimensions_match_lr_scaled | Property: HR.shape == LR.shape × scale_factor
+test_normalized_values_in_zero_one | Property: After normalization, all values in [0, 1]
+test_patch_size_relationship | Property: HR_patch_size == LR_patch_size × scale_factor
+test_augmentation_preserves_spatial_relationship | Property: Augmentation preserves LR-HR spatial correspondence
+test_shuffle_produces_different_orders | Property: Different seeds produce different shuffle orders
+test_bicubic_approximate_invertibility | Property: Downsample → Upsample ≈ Original
+test_mask_dimensions_match_hr | Property: mask.shape[2:] == hr.shape[2:]
+test_dice_loss_non_negative | Property: DiceLoss(pred, target) >= 0 for all pred, target
+test_focal_loss_non_negative | Property: FocalLoss(pred, target) >= 0 for all pred, target
+test_combined_loss_non_negative | Property: CombinedLoss(pred, target) >= 0 for all pred, target
+test_dice_loss_zero_for_perfect_prediction | Property: DiceLoss(target, target) ≈ 0
+test_focal_loss_small_for_perfect_prediction | Property: FocalLoss(target, target) ≈ 0
+test_dice_loss_increases_with_error | Property: DiceLoss(worse_pred, target) > DiceLoss(better_pred, target)
+test_masked_loss_weights_masked_regions | Property: Masked loss should be affected by mask weight
+test_dice_loss_symmetric | Property: DiceLoss(pred, target) ≈ DiceLoss(1-pred, 1-target)
+test_focal_loss_focuses_on_hard_examples | Property: Focal loss should be higher for hard examples
+test_perceptual_loss_scale_invariant | Property: Perceptual loss should be approximately scale-invariant
+test_combined_loss_bounded_by_components | Property: Combined loss should be weighted sum of components
+test_swinir_output_shape_matches_upscale | Property: output.shape == (B, C, H*upscale, W*upscale)
+test_upsampling_factor_exact | Property: output_size == input_size × upscale
+test_padding_preserves_output_dimensions | Property: After padding and forward pass, output matches expected size
+test_segformer_output_matches_input_size | Property: output.shape == (B, num_classes, H, W)
+test_deterministic_forward_pass | Property: model(x) == model(x) for same x in eval mode
+test_batch_processing_independence | Property: model([x1, x2]) == [model(x1), model(x2)]
+test_output_channels_match_input | Property: output.channels == input.channels
+test_output_value_range_reasonable | Property: For input in [0, 1], output should be in reasonable range
+test_gradients_flow_through_model | Property: All parameters should receive gradients
+test_parameter_count_consistent | Property: Same config should produce same parameter count
+test_memory_usage_predictable | Property: Similar input sizes should use similar memory
+test_attention_weights_sum_to_one | Property: Attention weights should sum to 1 along last dimension
+test_sr_segmentation_pipeline_composition | Property: SR(x) → Segmentation produces valid output
+test_batch_equals_sequential_processing | Property: process_batch([x1, x2, ...]) == [process(x1), process(x2), ...]
+test_checkpoint_round_trip_preserves_state | Property: load(save(model)) == model
+test_psnr_consistency | Property: PSNR should be consistent for same inputs
+test_psnr_perfect_prediction | Property: PSNR should be infinite for perfect prediction
+test_detection_count_non_negative | Property: count_detections(mask) >= 0
+test_bounding_box_coordinates_valid | Property: For any bbox, x1 <= x2 and y1 <= y2
+test_confidence_scores_in_valid_range | Property: For any detection, 0 <= confidence <= 1
+test_visualization_generates_valid_image | Property: visualize(image, mask) produces valid RGB image
+test_csv_export_contains_required_fields | Property: CSV should contain all required fields for each detection
+test_pipeline_handles_small_inputs | Property: Pipeline should handle or reject small inputs gracefully
+test_pipeline_handles_wrong_channels | Property: Pipeline should handle or reject wrong channel counts
+test_stage1_lr_positive | Verify that STAGE1_LR must be positive
+test_stage1_lr_zero | Verify that STAGE1_LR cannot be zero
+test_stage2_lr_start_positive | Verify that STAGE2_LR_START must be positive
+test_stage2_lr_end_positive | Verify that STAGE2_LR_END must be positive
+test_stage3_lr_positive | Verify that STAGE3_LR must be positive
+test_all_learning_rates_valid | Verify that valid learning rates pass validation
+test_batch_size_zero | Verify that batch size cannot be zero
+test_batch_size_negative | Verify that batch size cannot be negative
+test_batch_size_positive | Verify that positive batch size passes validation
+test_patch_size_relationship | Verify that HR patch size must equal LR patch size * scale factor
+test_patch_size_lr_zero | Verify that LR patch size cannot be zero
+test_patch_size_lr_negative | Verify that LR patch size cannot be negative
+test_patch_sizes_valid | Verify that valid patch sizes pass validation
+test_nonexistent_dds3_root | Verify that missing DDS3_ROOT raises FileNotFoundError
+test_nonexistent_processed_data | Verify that missing PROCESSED_DATA_ROOT raises FileNotFoundError
+test_nonexistent_pretrained_weights | Verify that missing PRETRAINED_WEIGHTS raises FileNotFoundError
+test_skip_data_check | Verify that data check can be skipped
+test_skip_pretrained_check | Verify that pretrained check can be skipped
+test_create_checkpoint_dir | Verify that checkpoint directory is created
+test_create_output_dir | Verify that output directory is created
+test_create_log_dir | Verify that log directory is created
+test_create_all_directories | Verify that all necessary directories are created
+test_idempotent_directory_creation | Verify that creating directories multiple times is safe
+test_model_config_contains_required_keys | Verify that model config dict contains all required parameters
+test_model_config_upscale_factor | Verify that upscale factor is correct
+test_model_config_window_size | Verify that window size is correct
+test_model_config_embed_dim | Verify that embedding dimension is correct
+test_model_config_depths | Verify that depths are correct
+test_model_config_num_heads | Verify that number of heads are correct
+test_grad_clip_norm_negative | Verify that invalid gradient clipping norm raises ValueError
+test_grad_clip_norm_zero | Verify that zero gradient clipping norm raises ValueError
+test_grad_clip_norm_positive | Verify that positive gradient clipping norm passes validation
+test_mask_weight_less_than_one | Verify that mask weight must be >= 1.0
+test_mask_weight_equal_one | Verify that mask weight of 1.0 is valid
+test_mask_weight_greater_than_one | Verify that mask weight > 1.0 is valid
+test_val_frequency_zero | Verify that validation frequency must be positive
+test_val_frequency_negative | Verify that validation frequency cannot be negative
+test_val_frequency_positive | Verify that positive validation frequency passes validation
+test_stage1_epochs_negative | Verify that epoch counts must be non-negative
+test_stage2_epochs_negative | Verify that stage 2 epochs must be non-negative
+test_stage3_epochs_negative | Verify that stage 3 epochs must be non-negative
+test_epochs_zero_valid | Verify that zero epochs is valid (allows skipping stages)
+test_epochs_positive_valid | Verify that positive epochs pass validation
+test_scale_factor_zero | Verify that scale factor cannot be zero
+test_scale_factor_negative | Verify that scale factor cannot be negative
+test_scale_factor_positive | Verify that positive scale factor passes validation
+test_segformer_num_classes | Verify that SegFormer is configured for binary segmentation
+test_segformer_image_size | Verify that SegFormer image size is 512
+test_segformer_model_name | Verify that SegFormer model name is correct
+test_segformer_batch_size_positive | Verify that batch size is positive
+test_segformer_learning_rate_positive | Verify that learning rate is positive
+test_segformer_confidence_threshold_range | Verify that confidence threshold is in valid range
+test_dataset_init_with_paths | Verify dataset initializes with correct paths
+test_dataset_init_with_mask_dir | Verify dataset initializes with mask directory
+test_dataset_init_without_mask_dir | Verify dataset initializes without mask directory
+test_dataset_discovers_images | Verify dataset discovers all image files
+test_dataset_length_matches_files | Verify dataset returns correct length
+test_empty_dataset_length | Verify empty dataset has length 0
+test_dataset_length_with_masks | Verify dataset length with masks
+test_item_contains_lr_and_hr | Verify dataset returns correct item structure
+test_item_lr_is_tensor | Verify LR image is a tensor
+test_item_hr_is_tensor | Verify HR image is a tensor
+test_item_has_rgb_channels | Verify images have 3 RGB channels
+test_item_with_mask | Verify item contains mask when available
+test_hr_lr_dimension_relationship | Verify LR and HR images correspond to same source
+test_mask_hr_dimension_match | Verify mask dimensions match HR dimensions
+test_mask_loaded_when_available | Verify masks are loaded correctly when available
+test_mask_not_loaded_when_unavailable | Verify mask is not in item when mask_dir is None
+test_mask_is_binary | Verify mask contains binary values
+test_lr_normalized_to_01_range | Verify LR images are normalized to [0, 1]
+test_hr_normalized_to_01_range | Verify HR images are normalized to [0, 1]
+test_mask_normalized_to_01_range | Verify masks are normalized to [0, 1]
+test_augmentation_preserves_shape | Verify augmentation preserves tensor shapes
+test_augmentation_preserves_channels | Verify augmentation preserves RGB channels
+test_augmentation_preserves_scale_relationship | Verify augmentation preserves LR/HR scale relationship
+test_horizontal_flip_applied | Verify horizontal flip can be applied
+test_vertical_flip_applied | Verify vertical flip can be applied
+test_rotation_applied | Verify 90-degree rotation can be applied
+test_lr_patch_size_correct | Verify LR patches are extracted with correct size
+test_hr_patch_size_correct | Verify HR patches are extracted with correct size
+test_patch_scale_relationship | Verify patch sizes maintain scale relationship
+test_dataloader_batching | Verify dataset works with PyTorch DataLoader
+test_dataloader_iteration | Verify DataLoader can iterate through entire dataset
+test_shuffle_changes_order | Verify dataset shuffles between epochs
+test_missing_lr_file | Verify dataset handles missing LR files
+test_empty_dataset | Verify dataset handles empty directories
+test_invalid_index | Verify dataset raises error for invalid index
+test_l1_loss_is_non_negative | Verify L1 loss is always non-negative
+test_l1_loss_zero_for_perfect_prediction | Verify L1 loss is zero when prediction equals target
+test_l1_loss_increases_with_error | Verify L1 loss increases as prediction diverges from target
+test_l1_loss_symmetric | Verify L1 loss is symmetric
+test_l1_loss_with_different_shapes | Verify L1 loss works with different tensor shapes
+test_masked_loss_is_non_negative | Verify masked L1 loss is non-negative
+test_masked_loss_higher_with_weighting | Verify masked regions contribute more to loss
+test_masked_loss_with_no_mask | Verify masked loss works when mask is all zeros
+test_masked_loss_with_full_mask | Verify masked loss works when mask is all ones
+test_masked_loss_zero_for_perfect_prediction | Verify masked loss is zero for perfect prediction
+test_dice_loss_is_non_negative | Verify Dice loss is non-negative
+test_dice_loss_zero_for_perfect_prediction | Verify Dice loss is zero for perfect prediction
+test_dice_loss_symmetric | Verify Dice loss is symmetric
+test_dice_loss_bounded | Verify Dice loss is bounded between 0 and 1
+test_dice_loss_with_all_zeros | Verify Dice loss handles all-zero predictions
+test_focal_loss_is_non_negative | Verify Focal loss is non-negative
+test_focal_loss_zero_for_perfect_prediction | Verify Focal loss is near zero for perfect prediction
+test_focal_loss_downweights_easy_examples | Verify Focal loss down-weights easy examples
+test_focal_loss_with_different_gamma | Verify Focal loss works with different gamma values
+test_combined_loss_is_non_negative | Verify combined loss is non-negative
+test_combined_loss_zero_for_perfect_prediction | Verify combined loss is near zero for perfect prediction
+test_combined_loss_with_different_weights | Verify combined loss works with different weight combinations
+test_combined_loss_bounded_by_components | Verify combined loss is bounded by sum of components
+test_perceptual_loss_placeholder | Placeholder for perceptual loss tests
+test_l1_loss_gradients_flow | Verify L1 loss allows gradient flow
+test_masked_l1_loss_gradients_flow | Verify masked L1 loss allows gradient flow
+test_dice_loss_gradients_flow | Verify Dice loss allows gradient flow
+test_focal_loss_gradients_flow | Verify Focal loss allows gradient flow
+test_l1_loss_no_nan | Verify L1 loss doesn't produce NaN
+test_dice_loss_no_nan_with_zeros | Verify Dice loss handles all-zero inputs without NaN
+test_focal_loss_no_nan_with_extreme_values | Verify Focal loss handles extreme values without NaN
+test_init_with_default_params | Verify SegFormer initializes with default parameters
+test_init_with_custom_num_classes | Verify SegFormer initializes with custom number of classes
+test_init_with_different_model_variants | Verify SegFormer initializes with different model variants
+test_model_has_required_attributes | Verify SegFormer model has all required attributes
+test_forward_pass_output_shape | Verify forward pass produces correct output shape
+test_forward_pass_with_single_image | Verify forward pass works with single image
+test_forward_pass_with_batch | Verify forward pass works with batch of images
+test_forward_pass_output_type | Verify forward pass output is a tensor
+test_forward_pass_gradient_flow | Verify gradients flow through the model
+test_load_pretrained_weights | Verify pretrained weights can be loaded
+test_pretrained_vs_random_init | Verify pretrained model differs from random initialization
+test_pretrained_model_inference | Verify pretrained model can perform inference
+test_decoder_output_channels | Verify decoder produces correct number of output channels
+test_decoder_head_exists | Verify decoder head is properly configured
+test_decoder_upsampling | Verify decoder upsamples to input resolution
+test_training_mode_enabled | Verify model can be set to training mode
+test_eval_mode_enabled | Verify model can be set to evaluation mode
+test_eval_mode_deterministic | Verify evaluation mode produces deterministic outputs
+test_model_initializes_with_default_params | Verify SwinIR model initializes with default parameters
+test_model_has_correct_window_size | Verify model stores correct window size
+test_model_has_correct_embed_dim | Verify model stores correct embedding dimension
+test_model_has_correct_num_layers | Verify model has correct number of layers
+test_model_has_upsampler | Verify model has upsampler component
+test_model_parameters_are_trainable | Verify model parameters are trainable by default
+test_forward_pass_4x_upscaling | Verify SwinIR produces correct output shape for 4x upscaling
+test_forward_pass_single_image | Verify forward pass works with single image
+test_forward_pass_preserves_batch_size | Verify forward pass preserves batch dimension
+test_forward_pass_preserves_channels | Verify forward pass preserves RGB channels
+test_forward_pass_output_is_tensor | Verify forward pass returns a tensor
+test_forward_pass_on_gpu | Verify forward pass works on GPU if available
+test_load_pretrained_from_checkpoint | Verify pretrained weights load correctly
+test_load_pretrained_preserves_architecture | Verify loading pretrained weights preserves architecture
+test_load_pretrained_incompatible_raises_error | Verify loading incompatible weights raises error
+test_upsample_4x_spatial_increase | Verify pixel shuffle achieves 4x upsampling
+test_upsample_output_channels | Verify upsampler outputs 3 RGB channels
+test_upsample_preserves_batch_size | Verify upsampler preserves batch dimension
+test_upsample_2x_factor | Verify upsampler works with 2x factor
+test_window_attention_output_shape | Verify window attention mechanism works correctly
+test_window_attention_preserves_dimensions | Verify attention preserves input dimensions
+test_window_attention_with_different_heads | Verify attention works with different number of heads
+test_handles_non_multiple_of_8_width | Verify model handles arbitrary input sizes with padding
+test_handles_odd_dimensions | Verify model handles odd-sized inputs
+test_padding_removed_correctly | Verify padding is removed from output
+test_model_starts_in_training_mode | Verify model starts in training mode by default
+test_model_switches_to_eval_mode | Verify model can switch to eval mode
+test_model_switches_to_train_mode | Verify model can switch to train mode
+test_forward_pass_in_train_mode | Verify forward pass works in training mode
+test_forward_pass_in_eval_mode | Verify forward pass works in eval mode
+test_trainer_init_with_model | Verify trainer initializes with model
+test_trainer_init_with_config | Verify trainer initializes with config
+test_trainer_has_required_methods | Verify trainer has all required methods
+test_freeze_all_layers | Verify all layers can be frozen
+test_freeze_specific_layers | Verify specific layers can be frozen
+test_freeze_preserves_model_structure | Verify freezing doesn't change model structure
+test_unfreeze_all_layers | Verify all layers can be unfrozen
+test_unfreeze_specific_layers | Verify specific layers can be unfrozen
+test_optimizer_setup_adam | Verify Adam optimizer can be set up
+test_optimizer_setup_sgd | Verify SGD optimizer can be set up
+test_optimizer_only_trainable_params | Verify optimizer only includes trainable parameters
+test_scheduler_setup_cosine | Verify cosine annealing scheduler can be set up
+test_scheduler_setup_step | Verify step scheduler can be set up
+test_scheduler_learning_rate_decay | Verify scheduler decreases learning rate
+test_psnr_identical_images | Verify PSNR is infinite for identical images
+test_psnr_different_images | Verify PSNR is finite for different images
+test_psnr_with_noise | Verify PSNR decreases with added noise
+test_psnr_batch_processing | Verify PSNR works with batches
+test_psnr_value_range | Verify PSNR is in expected range
+test_ssim_identical_images | Verify SSIM is 1.0 for identical images
+test_ssim_different_images | Verify SSIM is less than 1.0 for different images
+test_ssim_with_noise | Verify SSIM decreases with added noise
+test_ssim_value_range | Verify SSIM is in [0, 1] range
+test_batch_metrics_structure | Verify batch metrics returns correct structure
+test_batch_metrics_values | Verify batch metrics are in valid ranges
+test_gradient_clipping_reduces_norm | Verify gradient clipping reduces gradient norm
+test_gradient_clipping_preserves_small_gradients | Verify gradient clipping doesn't affect small gradients
+test_normalize_to_zero_one | Verify normalization maps to [0, 1] range
+test_denormalize_inverts_normalize | Verify denormalization inverts normalization
+test_normalize_preserves_shape | Verify normalization preserves image shape
+test_tensor_to_numpy_conversion | Verify tensor to numpy conversion
+test_numpy_to_tensor_conversion | Verify numpy to tensor conversion
+test_round_trip_conversion | Verify round-trip conversion preserves data
+test_save_checkpoint | Verify checkpoint can be saved
+test_load_checkpoint | Verify checkpoint can be loaded
+test_checkpoint_round_trip | Verify checkpoint save/load preserves model state
+test_generate_visualization | Verify visualization can be generated
+test_export_metrics_to_csv | Verify metrics can be exported to CSV
+test_csv_content_correctness | Verify CSV contains correct data

@@ -1,0 +1,156 @@
+REQ-001 | The system must convert DDS3 BMP images to 400x400 PNG format without data loss.
+REQ-002 | The system must generate 100x100 low-resolution images using bicubic downsampling from high-resolution images.
+REQ-003 | The system must maintain the original train/validation/test splits with 6000/1000/1000 images respectively.
+REQ-004 | The system must preserve bacilli mask alignment with corresponding images during preprocessing.
+REQ-005 | The system must generate a metadata CSV file containing image names, split assignments, bacilli presence indicators, and bacilli counts.
+REQ-006 | The system must validate that HR, LR, and mask files are properly aligned and have correct dimensions.
+REQ-007 | The system must resize images to 512x512 pixels for SegFormer training while preserving aspect ratios.
+REQ-008 | The system must load corresponding high-resolution and low-resolution images with their optional masks for training.
+REQ-009 | The system must apply random horizontal flips, random vertical flips, and random 90-degree rotations for data augmentation.
+REQ-010 | The system must extract 96x96 pixel patches from LR images and corresponding 384x384 pixel patches from HR images during training.
+REQ-011 | The system must normalize all pixel values to the range [0, 1].
+REQ-012 | The system must shuffle training data at the end of each epoch.
+REQ-013 | The system must support multi-threaded data loading with configurable worker count.
+
+REQ-014 | The SwinIR model must be configured with window size 8, depths [6,6,6,6], embed dimension 60, and 6 attention heads per layer.
+REQ-015 | The SwinIR model must load pretrained weights from DIV2K 4x super-resolution checkpoint.
+REQ-016 | The SwinIR model must accept 100x100 pixel low-resolution images as input and output 400x400 pixel super-resolved images.
+REQ-017 | The SwinIR model must use pixel shuffle layers to achieve 4x spatial resolution increase.
+REQ-018 | The SwinIR model must verify that all layer dimensions are compatible with 4x upscaling factor.
+REQ-019 | The SwinIR model must pad inputs to multiples of 8 pixels and remove padding from outputs.
+
+REQ-020 | The SegFormer model must load the pretrained SegFormer-B3 architecture from ImageNet weights.
+REQ-021 | The SegFormer model must configure the output layer for binary segmentation with 1 class (bacilli vs background).
+REQ-022 | The SegFormer model must accept 512x512 pixel RGB images as input and output 512x512 pixel binary masks.
+REQ-023 | The SegFormer model must use multi-scale feature fusion for improved segmentation accuracy.
+REQ-024 | The SegFormer model must verify that the decoder head is properly configured for binary segmentation.
+
+REQ-025 | Stage 1 training must freeze all layers except the reconstruction head and train for the configured number of epochs.
+REQ-026 | Stage 2 training must unfreeze the last 2 RSTB blocks and train with reduced learning rate.
+REQ-027 | Stage 3 training must unfreeze all layers and perform full model finetuning.
+REQ-028 | The system must load the best checkpoint from the previous stage when transitioning between training stages.
+REQ-029 | The system must apply 2x weight to pixels within bacilli regions and 1x weight to background pixels during Stage 2 and Stage 3 training.
+REQ-030 | The system must save the best model from each training stage with stage identifier in the checkpoint filename.
+
+REQ-031 | SwinIR training must use L1 loss between predicted super-resolved images and ground truth high-resolution images.
+REQ-032 | SwinIR mask-weighted loss must multiply L1 loss by 2.0 for pixels inside bacilli masks and 1.0 for background pixels.
+REQ-033 | SegFormer training must use combined Dice loss and Focal loss with equal weighting.
+REQ-034 | SwinIR optimizer must use AdamW with initial learning rate 2e-4, weight decay 0, and betas (0.9, 0.99).
+REQ-035 | SegFormer optimizer must use AdamW with initial learning rate 6e-5 and weight decay 0.01.
+REQ-036 | The learning rate scheduler must use cosine annealing with warm restarts (T_0=50, T_mult=2).
+REQ-037 | Dice loss computation must use smooth Dice coefficient with smoothing factor 1e-5 to avoid division by zero.
+REQ-038 | Focal loss computation must use alpha=0.25 and gamma=2.0 to handle class imbalance.
+REQ-039 | Gradient clipping must clip gradients to maximum norm 1.0 when enabled.
+
+REQ-040 | The system must create timestamped directories for checkpoints, logs, and visualizations when training starts.
+REQ-041 | The system must log training loss, learning rate, and epoch duration at the end of each training epoch.
+REQ-042 | The system must compute and log validation loss, PSNR (for SwinIR), and IoU (for SegFormer) at the end of each validation epoch.
+REQ-043 | The system must save a checkpoint marked as "best_model" when validation loss improves.
+REQ-044 | Saved checkpoints must include model state dict, optimizer state dict, epoch number, and best metric value.
+REQ-045 | The system must save sample visualizations comparing predictions to ground truth at the end of each training epoch.
+REQ-046 | The system must log scalar metrics, learning rate schedules, and sample images to TensorBoard every N iterations.
+REQ-047 | The system must trigger early stopping after 20 epochs of validation performance plateau when early stopping is enabled.
+REQ-048 | The system must save a final checkpoint with training state for resumption when training completes or crashes.
+
+REQ-049 | SwinIR evaluation must compute PSNR, SSIM, and LPIPS metrics between super-resolved and high-resolution images.
+REQ-050 | SegFormer evaluation must compute IoU, Dice coefficient, precision, recall, and F1-score for segmentation performance.
+REQ-051 | Test set evaluation must process all test samples and aggregate metrics with mean and standard deviation.
+REQ-052 | The system must save a JSON file containing all metrics with per-image and aggregate statistics when evaluation completes.
+REQ-053 | The system must create side-by-side visualizations comparing LR/SR/HR for SwinIR and image/prediction/ground truth for SegFormer.
+REQ-054 | The system must separately report per-class metrics for bacilli and background classes.
+REQ-055 | The system must compute super-resolution quality metrics specifically within bacilli mask regions.
+REQ-056 | The evaluation script must output a formatted evaluation report to both console and text file.
+
+REQ-057 | The pipeline must load both trained SwinIR and SegFormer models from specified checkpoint paths during initialization.
+REQ-058 | Single image processing must apply SwinIR for super-resolution followed by SegFormer for segmentation sequentially.
+REQ-059 | Batch processing must process all input images and return corresponding segmentation masks.
+REQ-060 | The system must resize SwinIR output from 400x400 to 512x512 pixels before passing to SegFormer.
+REQ-061 | The system must resize SegFormer output mask from 512x512 back to 400x400 pixels to match super-resolution output.
+REQ-062 | The system must save original low-resolution image, generated super-resolved image, and final segmentation mask with aligned filenames.
+REQ-063 | Inference completion must return detection results including bacilli count, bounding boxes, and confidence scores.
+REQ-064 | Large batch processing must use sub-batches to avoid GPU memory overflow.
+REQ-065 | The system must fallback to CPU inference with appropriate warning when GPU is unavailable.
+
+REQ-066 | The system must apply connected component analysis to segmentation masks to identify individual bacilli instances.
+REQ-067 | Detection filtering must remove components smaller than minimum area threshold (default: 10 pixels).
+REQ-068 | The system must calculate tight bounding boxes around each detected component.
+REQ-069 | Confidence score computation must use mean probability within each component region.
+REQ-070 | Bacilli count computation must return the total number of detected components after filtering.
+REQ-071 | Detection visualizations must overlay bounding boxes and confidence scores on the super-resolved image.
+REQ-072 | The system must save detection results as JSON file containing bacilli count, bounding box coordinates, areas, and confidence scores for each detection.
+
+REQ-073 | The system must load configuration from a central Config class or YAML file during initialization.
+REQ-074 | Configuration must define PROJECT_ROOT, DATA_DIR, CHECKPOINT_DIR, and LOG_DIR paths.
+REQ-075 | Configuration must specify SwinIR window size, depths, embed dimension, and SegFormer variant.
+REQ-076 | Configuration must specify batch size, learning rates, number of epochs, and optimization settings.
+REQ-077 | Configuration loading must validate that all required fields are present and values are within acceptable ranges.
+REQ-078 | The system must raise ConfigurationError with descriptive message when invalid configuration is detected.
+
+REQ-079 | The system must use PyTorch AMP (Automatic Mixed Precision) with GradScaler when mixed precision training is enabled.
+REQ-080 | AMP must perform forward pass in float16 precision and backward pass with scaled gradients.
+REQ-081 | The system must maintain shadow copies of model weights with decay rate 0.999 when EMA (Exponential Moving Average) is enabled.
+REQ-082 | Checkpoint saving with EMA must save both standard model weights and EMA weights.
+REQ-083 | Test-Time Augmentation must apply horizontal flip, vertical flip, and 90-degree rotation augmentations during inference when enabled.
+REQ-084 | TTA prediction aggregation must average predictions after reversing augmentation transforms.
+REQ-085 | Gradient accumulation must accumulate gradients over N mini-batches before performing optimizer step when enabled.
+
+REQ-086 | The system must configure Python logging with INFO level to console and DEBUG level to file during initialization.
+REQ-087 | The system must log dataset loading, model initialization, checkpoint saving/loading, and training/evaluation start/end events.
+REQ-088 | The system must log full exception traceback with ERROR level when errors occur.
+REQ-089 | The system must create TensorBoard SummaryWriter in timestamped log directory when TensorBoard is used.
+REQ-090 | The system must log scalar metrics (loss, PSNR, IoU) to TensorBoard every batch or epoch.
+REQ-091 | The system must log sample images to TensorBoard every N epochs when visualizations are generated.
+REQ-092 | The system must display tqdm progress bars showing iteration count, loss, and estimated time remaining during training.
+
+REQ-093 | The system must log warning and continue with random initialization when checkpoint loading fails and checkpoint is optional.
+REQ-094 | The system must catch GPU OutOfMemoryError, log helpful message, and suggest batch size reduction.
+REQ-095 | The system must retry file I/O operations up to 3 times with exponential backoff before raising exception.
+REQ-096 | Training resumption must load model state dict, optimizer state dict, scheduler state, and resume from saved epoch number.
+REQ-097 | The system must log problematic file path and skip the sample when data loading error occurs and skipping is configured.
+REQ-098 | The system must log error but continue training without crashing when validation fails mid-training.
+REQ-099 | The system must catch KeyboardInterrupt, save emergency checkpoint, and exit gracefully when user interrupts training.
+
+REQ-100 | Directory processing must scan recursively for image files, process all images, and preserve directory structure in results.
+REQ-101 | Batch processing must display overall progress with estimated time remaining.
+REQ-102 | Results saving must create subdirectories for super-resolved images, segmentation masks, visualizations, and detection JSON files.
+REQ-103 | Batch processing completion must generate summary CSV file listing all processed images with bacilli counts and processing times.
+REQ-104 | Deployment script must provide command-line interface accepting input directory, output directory, and checkpoint paths as arguments.
+REQ-105 | The system must validate input images have correct format and dimensions before processing in production mode.
+REQ-106 | Parallel processing must support multi-GPU inference using DataParallel or DistributedDataParallel when enabled.
+
+REQ-107 | SwinIR inference must process a single 100x100 pixel image in less than 100 milliseconds on GPU.
+REQ-108 | SegFormer inference must process a single 512x512 pixel image in less than 200 milliseconds on GPU.
+REQ-109 | End-to-end pipeline must process a single image in less than 300 milliseconds on GPU.
+REQ-110 | Training data loading must achieve greater than 90% GPU utilization during training.
+REQ-111 | Batch processing must support throughput of greater than 100 images per minute.
+
+REQ-112 | SwinIR must achieve PSNR (Peak Signal-to-Noise Ratio) greater than 28 dB on DDS3 test set.
+REQ-113 | SwinIR must achieve SSIM (Structural Similarity Index) greater than 0.85 on DDS3 test set.
+REQ-114 | SegFormer must achieve IoU (Intersection over Union) greater than 0.75 on bacilli class.
+REQ-115 | SegFormer must achieve F1-score greater than 0.80 on bacilli class.
+REQ-116 | Bacilli detection must achieve greater than 90% true positive rate for bacilli count.
+
+REQ-117 | The system must handle training interruptions with checkpoint recovery mechanism.
+REQ-118 | The system must continue operation after encountering non-critical errors.
+REQ-119 | The system must validate all inputs before processing to prevent runtime errors.
+REQ-120 | The system must provide meaningful error messages for all failure modes.
+
+REQ-121 | Configuration must be modifiable via single YAML file without requiring code changes.
+REQ-122 | Command-line interface must provide --help documentation for all commands and arguments.
+REQ-123 | Training progress must be visible through both console output and TensorBoard dashboard.
+REQ-124 | Results must be saved in human-readable formats (JSON for data, CSV for summaries, PNG for images).
+
+REQ-125 | Code must follow PEP 8 Python style guidelines.
+REQ-126 | All functions must have docstrings describing purpose, arguments, and return values.
+REQ-127 | Code must achieve greater than 90% line coverage in unit tests.
+REQ-128 | The system must use modular architecture with clear component boundaries and interfaces.
+
+REQ-129 | The system must run on Linux, Windows, and macOS operating systems with Python 3.8 or higher.
+REQ-130 | The system must support execution on both CUDA-enabled GPU and CPU.
+REQ-131 | The system must use relative paths for portability across different file systems.
+
+REQ-132 | The system must use PyTorch 2.0 or higher framework.
+REQ-133 | The system must use Python 3.8 or higher.
+REQ-134 | The system must use Hugging Face Transformers library for model implementations.
+REQ-135 | GPU with minimum 8GB VRAM is recommended for training.
+REQ-136 | Minimum 16GB system RAM is recommended for optimal performance.
