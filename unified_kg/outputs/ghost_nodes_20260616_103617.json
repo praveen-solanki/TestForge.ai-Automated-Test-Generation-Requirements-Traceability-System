@@ -1,0 +1,239 @@
+{
+  "generated_at": "2026-06-16T10:36:17.459300",
+  "total_requirements": 33,
+  "unimplemented_count": 33,
+  "unimplemented_fraction": 1.0,
+  "ghost_nodes": [
+    {
+      "req_id": "REQ-006",
+      "description": "The candidate should read all parts of the assessment before starting to plan their approach.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-013",
+      "description": "Maintain the ability to create nodes with different text, content, and input/output connections.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-014",
+      "description": "Ensure the abstraction is flexible and efficient.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-017",
+      "description": "Use VectorShift\u2019s existing styles as inspiration for the design.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-018",
+      "description": "Create a new design from the ground-up if desired.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-019",
+      "description": "Utilize any React packages or libraries for the styling process.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-003",
+      "description": "The candidate may make any changes to the provided files, including adding new files, deleting existing files, installing new packages, and modifying any provided code.",
+      "priority": "Low",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-009",
+      "description": "The candidate may contact recruiting@vectorshift.ai if they have any questions.",
+      "priority": "Low",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-015",
+      "description": "Do not focus excessively on the specific functionality of the new nodes.",
+      "priority": "Low",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-001",
+      "description": "The candidate shall complete a frontend technical assessment.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-002",
+      "description": "The candidate shall find all necessary files for the assignment in the /frontend/src and /backend folders.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-004",
+      "description": "The candidate shall use JavaScript/React for the frontend development.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-005",
+      "description": "The candidate shall use Python/FastAPI for the backend development.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-007",
+      "description": "The candidate can run the frontend code by navigating to the /frontend directory and running npm i followed by npm start.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-008",
+      "description": "The candidate can run the backend code by navigating to the /backend directory and running uvicorn main:app --reload.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-010",
+      "description": "Create an abstraction for nodes to speed up creation and apply styles.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-011",
+      "description": "Ensure the abstraction reduces code duplication when creating new nodes.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-012",
+      "description": "Demonstrate the abstraction by creating five new nodes.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-016",
+      "description": "Style the frontend components into an appealing, unified design.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-020",
+      "description": "The Text node shall dynamically adjust its width and height based on the amount of text entered by the user.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-021",
+      "description": "The Text node shall allow users to define variables within the text input using double curly brackets (e.g., {{ input }}).",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-022",
+      "description": "When a valid JavaScript variable name is entered within double curly brackets, the Text node shall create a new Handle on the left side corresponding to the variable.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-023",
+      "description": "Update /frontend/src/submit.js to send nodes and edges to /pipelines/parse endpoint when the button is clicked.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-024",
+      "description": "Update /pipelines/parse endpoint in /backend/main.py to calculate the number of nodes and edges in the pipeline.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-025",
+      "description": "Check if the nodes and edges in the pipeline form a directed acyclic graph (DAG) in the /pipelines/parse endpoint.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-026",
+      "description": "Return a response from the /pipelines/parse endpoint in the format {num_nodes: int, num_edges: int, is_dag: bool}.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-027",
+      "description": "Create an alert that triggers when the frontend receives a response from the backend.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-028",
+      "description": "Display the values of num_nodes, num_edges, and is_dag in a user-friendly manner in the alert.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-029",
+      "description": "The system shall allow users to create a pipeline.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-030",
+      "description": "The system shall provide a submit button for the pipeline.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-031",
+      "description": "The system shall send an alert to the user after the pipeline is submitted.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-032",
+      "description": "The alert shall include the number of nodes and edges in the pipeline.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-033",
+      "description": "The alert shall indicate whether the pipeline is a DAG.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    }
+  ]
+}

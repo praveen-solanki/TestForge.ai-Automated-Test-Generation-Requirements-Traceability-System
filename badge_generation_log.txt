@@ -1,0 +1,4 @@
+Received notification from DBMS server: <GqlStatusObject gql_status='01N51', status_description='warn: unknown relationship type. The relationship type `VERIFIED_BY` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=1, column=25, offset=24>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_status_parameters': {'reltype': 'VERIFIED_BY'}, '_severity': 'WARNING', '_position': {'offset': 24, 'line': 1, 'column': 25}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: 'MATCH (r:Requirement)-[:VERIFIED_BY]->(:TestCase) RETURN count(DISTINCT r) as test_covered'
+Badge SVG saved to: unified_kg/outputs/coverage_badge.svg
+Add this line to your README.md:
+![Req Coverage](unified_kg/outputs/coverage_badge.svg)

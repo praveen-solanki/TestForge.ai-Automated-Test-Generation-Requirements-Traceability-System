@@ -1,0 +1,79 @@
+{
+  "fgdgds": {
+    "running": false,
+    "current_stage": "extract_data",
+    "progress": 46,
+    "last_completed": "Never",
+    "error": "{neo4j_code: Neo.ClientError.Schema.ConstraintValidationFailed} {message: Node(305) already exists with label `Requirement` and property `id` = 'req:REQ-001'} {gql_status: 50N42} {gql_status_description: error: general processing exception - unexpected error. Node(305) already exists with label `Requirement` and property `id` = 'req:REQ-001'}"
+  },
+  "heee": {
+    "running": true,
+    "current_stage": "canonicalize",
+    "progress": 53,
+    "last_completed": "Never",
+    "error": null
+  },
+  "sample-project-1": {
+    "running": false,
+    "current_stage": "canonicalize",
+    "progress": 53,
+    "last_completed": "Never",
+    "error": "'name'"
+  },
+  "fd": {
+    "running": false,
+    "current_stage": "Wipe",
+    "progress": 0,
+    "last_completed": "Never",
+    "error": "DATABASE WIPE FAILED: 14 nodes still exist."
+  },
+  "fgdsg": {
+    "running": false,
+    "current_stage": "Validation",
+    "progress": 0,
+    "last_completed": "Never",
+    "error": "Invalid GitHub URL"
+  },
+  "pypa-sample": {
+    "running": false,
+    "current_stage": "Complete",
+    "progress": 100,
+    "last_completed": "2026-06-16T04:56:16Z",
+    "error": null
+  },
+  "another-project": {
+    "running": true,
+    "current_stage": "gen_summaries",
+    "progress": 15,
+    "last_completed": "Never",
+    "error": null
+  },
+  "project-1": {
+    "running": false,
+    "current_stage": "Complete",
+    "progress": 100,
+    "last_completed": "2026-06-16T05:02:01Z",
+    "error": null
+  },
+  "baseline": {
+    "running": false,
+    "current_stage": "Complete",
+    "progress": 100,
+    "last_completed": "2026-06-16T05:06:17Z",
+    "error": null
+  },
+  "swapped": {
+    "running": true,
+    "current_stage": "canonicalize",
+    "progress": 53,
+    "last_completed": "Never",
+    "error": null
+  },
+  "gfdgfdgfdg": {
+    "running": false,
+    "current_stage": "Complete",
+    "progress": 100,
+    "last_completed": "2026-06-16T05:22:55Z",
+    "error": null
+  }
+}

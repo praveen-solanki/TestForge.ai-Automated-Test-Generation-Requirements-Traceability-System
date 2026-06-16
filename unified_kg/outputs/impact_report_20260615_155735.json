@@ -1,0 +1,6 @@
+{
+  "changed_function": "fn:../Assesment/backend/main.py::parse_pipeline",
+  "directly_affected_functions": [],
+  "transitively_affected_functions": [],
+  "affected_requirements": []
+}

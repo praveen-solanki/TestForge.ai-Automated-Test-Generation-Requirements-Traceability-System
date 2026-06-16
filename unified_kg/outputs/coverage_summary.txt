@@ -1,0 +1,6 @@
+  Total Requirements : 32
+  Implemented        : 10  (31.2%)
+  Ghost Nodes        : 22  (68.8%)
+  Test Coverage      : 0  (0.0%)
+  Badge Color        : red
+  Generated At       : 2026-06-16T10:52:55.159868

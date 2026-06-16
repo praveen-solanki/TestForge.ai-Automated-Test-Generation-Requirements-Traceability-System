@@ -1,0 +1,90 @@
+--- GET /health ---
+{
+  "neo4j": "ok",
+  "vllm": "ok",
+  "ollama": "ok",
+  "message": "Health check complete"
+}
+
+--- GET /metrics ---
+{
+  "total_requirements": 434,
+  "implemented_requirements": 318,
+  "ghost_requirements": 116,
+  "coverage_percentage": 73.3,
+  "total_functions": 185,
+  "total_edges": 3285,
+  "test_coverage_percentage": 0.0,
+  "drift_flagged_count": 0,
+  "total_sections": 35,
+  "pipeline_last_run": "Never"
+}
+
+--- GET /ghosts?limit=5 ---
+{
+  "total": 116,
+  "ghosts": [
+    {
+      "id": "REQ-012",
+      "description": "The document must be marked as an uncontrolled copy if printed.",
+      "section": "Unknown",
+      "page": 1,
+      "priority": "Medium",
+      "chunk_body": ""
+    },
+    {
+      "id": "REQ-029",
+      "description": "The system should have a database design if applicable.",
+      "section": "Unknown",
+      "page": 1,
+      "priority": "Medium",
+      "chunk_body": ""
+    },
+    {
+      "id": "REQ-113",
+      "description": "The User microservice shall manage user-related data and operations.",
+      "section": "Unknown",
+      "page": 1,
+      "priority": "Medium",
+      "chunk_body": ""
+    },
+    {
+      "id": "REQ-114",
+      "description": "The Knowledge Base microservice shall manage knowledge base data and operations.",
+      "section": "Unknown",
+      "page": 1,
+      "priority": "Medium",
+      "chunk_body": ""
+    },
+    {
+      "id": "REQ-116",
+      "description": "The Chat/Query microservice shall handle chat and query functionalities.",
+      "section": "Unknown",
+      "page": 1,
+      "priority": "Medium",
+      "chunk_body": ""
+    }
+  ]
+}
+
+--- POST /impact ---
+{
+  "changed_function": "parse_pipeline",
+  "affected_functions": [],
+  "affected_requirements": [],
+  "subgraph": {
+    "nodes": [
+      {
+        "id": "fn:../Assesment/backend/main.py::parse_pipeline",
+        "label": "Function",
+        "name": "parse_pipeline",
+        "properties": {},
+        "is_ghost": false,
+        "is_drift_flagged": false
+      }
+    ],
+    "edges": []
+  },
+  "risk_level": "Low"
+}
+

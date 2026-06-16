@@ -1,0 +1,1723 @@
+{
+  "generated_at": "2026-06-15T11:28:07.750498",
+  "total_requirements": 434,
+  "unimplemented_count": 245,
+  "unimplemented_fraction": 0.5645161290322581,
+  "ghost_nodes": [
+    {
+      "req_id": "REQ-012",
+      "description": "The document must be marked as an uncontrolled copy if printed.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-029",
+      "description": "The system should have a database design if applicable.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-071",
+      "description": "Hotfix branches shall be named using the convention 'hotfix/<ticket-id>-<short-desc>'.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-074",
+      "description": "The user should be able to upload files in PDF, DOCX, and TXT formats.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-089",
+      "description": "The HLD should include an ADR template, which needs to be updated.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-113",
+      "description": "The User microservice shall manage user-related data and operations.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-114",
+      "description": "The Knowledge Base microservice shall manage knowledge base data and operations.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-115",
+      "description": "The Data Ingestion microservice shall handle data ingestion processes.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-116",
+      "description": "The Chat/Query microservice shall handle chat and query functionalities.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-118",
+      "description": "The Langfuse Logging microservice shall handle logging using Langfuse.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-198",
+      "description": "The system shall be reusable.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-221",
+      "description": "Azure Front Door shall check the CDN cache for content delivery optimization.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-299",
+      "description": "Accept that role management will grow linearly with use cases and environments.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-300",
+      "description": "Acknowledge that token size will increase due to use-case-specific AD roles.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-311",
+      "description": "The system should support customizable dashboards.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-333",
+      "description": "Utilize Github Copilot for development assistance.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-388",
+      "description": "If the document is printed, it shall be considered an uncontrolled copy.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-396",
+      "description": "The system should use Azure Front Door for load balancing and security.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-397",
+      "description": "The system should use MSAL.js for authentication and authorization.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-402",
+      "description": "If the document is printed, it should be considered an uncontrolled copy.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-406",
+      "description": "The candidate may modify any provided files, including adding new files, deleting existing files, and installing new packages.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-409",
+      "description": "The candidate should read all parts of the assessment before starting to plan their approach.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-414",
+      "description": "Maintain the ability to create nodes with different text, content, and input/output connections.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-415",
+      "description": "Ensure the abstraction is flexible and efficient.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-418",
+      "description": "Use VectorShift\u2019s existing styles as inspiration for the design.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-419",
+      "description": "Create a new design from the ground-up if desired.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-420",
+      "description": "Utilize any React packages or libraries for the styling process.",
+      "priority": "Medium",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-061",
+      "description": "The system shall not include end-user training and operational runbooks.",
+      "priority": "Low",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-075",
+      "description": "The application may display a progress bar during file uploads.",
+      "priority": "Low",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-172",
+      "description": "The current version of the HLD document is 1.",
+      "priority": "Low",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-398",
+      "description": "The system may use Langfuse for language processing and integration.",
+      "priority": "Low",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-410",
+      "description": "The candidate may contact recruiting@vectorshift.ai if they have any questions.",
+      "priority": "Low",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-416",
+      "description": "Do not focus excessively on the specific functionality of the new nodes.",
+      "priority": "Low",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-004",
+      "description": "The document shall be versioned to track changes.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-005",
+      "description": "The document shall include the date of the last modification.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-006",
+      "description": "The document shall record who made the modifications.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-007",
+      "description": "The document shall maintain a log of all modifications.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-008",
+      "description": "The initial high-level design (HLD) shall be based on baseline architecture documents.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-009",
+      "description": "The document must not be reproduced or given to third parties without BGSW/BGSV's consent.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-011",
+      "description": "The document must not be reproduced or given to third parties without BGSW/BGSV's consent.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-013",
+      "description": "The system shall use an object-oriented design approach.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-014",
+      "description": "The high-level design (HLD) document shall be versioned.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-015",
+      "description": "The system shall include an introduction section.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-016",
+      "description": "The system shall define the design scope.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-017",
+      "description": "The system shall outline the design methodology.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-018",
+      "description": "The system shall specify design notations.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-019",
+      "description": "The system shall consider various design factors.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-020",
+      "description": "The system shall provide a design overview.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-021",
+      "description": "The system shall have an architecture design.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-022",
+      "description": "Subsystem 1 shall be included in the architecture design.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-023",
+      "description": "Module 1 shall be part of Subsystem 1.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-024",
+      "description": "Module 2 shall be part of Subsystem 1.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-025",
+      "description": "The system shall include use case design.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-026",
+      "description": "The system shall include interface design.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-027",
+      "description": "The system shall include a user interface.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-028",
+      "description": "The system shall include a component interface.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-031",
+      "description": "The system shall use 13 design tools.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-033",
+      "description": "The system shall define verification criteria.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-034",
+      "description": "The system shall include a testing strategy.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-035",
+      "description": "The system shall include a review strategy.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-036",
+      "description": "The system shall provide a traceability matrix.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-037",
+      "description": "The system shall list references.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-042",
+      "description": "The high-level design (HLD) document shall be versioned.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-044",
+      "description": "The High-Level Design document shall describe the overall architecture, subsystem decomposition, interface contracts, data design, and verification strategy for the GeM Platform.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-045",
+      "description": "The High-Level Design document shall serve as the reference architecture for all teams developing on or integrating with the platform.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-046",
+      "description": "The platform shall follow a microservices architecture using Azure PaaS services.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-049",
+      "description": "The architecture shall support RAG-based use cases.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-054",
+      "description": "The system shall utilize BD LLM Farm and Azure AI Translation Service in the AI Layer.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-056",
+      "description": "The system shall use Cosmos DB, Blob Storage, AI Search, PostgreSQL with pgvector, and Redis in the Data Store layer.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-057",
+      "description": "The system shall be deployed on AKS, with Azure DevOps and Infrastructure as Code (IaC) in the Infrastructure layer.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-059",
+      "description": "The system shall include monitoring and analytics across all layers.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-068",
+      "description": "The development process shall follow Agile/Scrum sprints with weekly platform demonstrations.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-073",
+      "description": "The system shall process the input data within 5 seconds.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-077",
+      "description": "Defects, vulnerabilities, and misconfigurations shall be detected as early as possible.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-079",
+      "description": "Multiple layers of security controls shall be implemented to ensure robust defense.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-080",
+      "description": "Running containers shall never be patched; new images shall be built and deployed instead.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-082",
+      "description": "Every change must be traceable from commit to production.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-087",
+      "description": "The HLD shall include technology mapping tables for solution building blocks.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-092",
+      "description": "Implement SSO authentication using MSAL.js with silent token acquisition.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-093",
+      "description": "Implement role-based access control.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-094",
+      "description": "Provide LLM observability via Langfuse.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-095",
+      "description": "Support tool-calling for agentic frameworks such as LangGraph, CrewAI, and LangChain.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-098",
+      "description": "Use Azure Front Door to provide CDN caching.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-099",
+      "description": "Implement Redis session management with TTL-based expiration.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-100",
+      "description": "Ensure cache-first lookups to minimize database load.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-101",
+      "description": "Create a dynamic, role-aware landing page with interactive tiles for accessible use cases.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-102",
+      "description": "Display greyed-out tiles with guidance popups for locked use cases.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-103",
+      "description": "Optimize the user interface for minimal clicks.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-104",
+      "description": "Implement a Redis catalog cache with a 600-second TTL to eliminate redundant database queries.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-108",
+      "description": "Containerized microservices shall be deployed on AKS.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-109",
+      "description": "Infrastructure shall be provisioned using Infrastructure as Code (IaC).",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-110",
+      "description": "Base images and Helm charts shall be identical across Development, Staging, and Production environments.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-112",
+      "description": "Microservices shall be independently deployable.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-120",
+      "description": "Each microservice shall own its data boundary.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-122",
+      "description": "The system shall implement zero-trust ingress using Azure Front Door.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-123",
+      "description": "The system shall validate JWT tokens at the API Management layer.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-125",
+      "description": "The system shall use Azure Key Vault for managing secrets.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-126",
+      "description": "The system shall employ a multi-store strategy with per-user scoping.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-127",
+      "description": "The system shall provide structured error responses (4xx/5xx) with correlation IDs for tracing.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-130",
+      "description": "The system shall tag Langfuse traces with severity levels (error, warning, info) for differentiated retention.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-131",
+      "description": "AKS shall horizontally auto-scale backend services based on CPU and memory utilization.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-132",
+      "description": "Azure Front Door shall distribute load across global POPs.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-134",
+      "description": "Stateless microservices shall enable linear horizontal scale-out.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-136",
+      "description": "SSE streaming shall be used for chat completions with stream set to true.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-137",
+      "description": "Rolling deployments shall use immutable container images.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-138",
+      "description": "Session lifecycle shall be managed such that sessions are created on login and flushed on logout or token expiry.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-144",
+      "description": "The system shall process the document to extract requirements.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-147",
+      "description": "The system shall provide entry points for end users via Chat, API, and Application interfaces.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-149",
+      "description": "The system shall use REST for API interactions.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-150",
+      "description": "The system shall support workflow creation using platform tools, APIs, and AI services.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-154",
+      "description": "The AI layer shall provide Azure Translation services.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-155",
+      "description": "The AI layer shall offer OpenAI-compatible endpoints with tool-calling support.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-156",
+      "description": "The system shall include MCP and connectors for JIRA, Docupedia, and SharePoint.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-157",
+      "description": "The system shall support web search capabilities.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-158",
+      "description": "The data store shall use Cosmos DB, Blob Storage, AI Search, PostgreSQL/pgvector, and Redis.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-159",
+      "description": "The infrastructure shall include AKS, Azure DevOps, and IaC for container orchestration, CI/CD, backup & DR, autoscaling, and monitoring.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-160",
+      "description": "The system shall implement security and compliance measures including guardrails, IAM (SSO, RBAC, MFA), API management (rate limiting, policies), and Key Vault.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-161",
+      "description": "The system shall provide usage monitoring.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-162",
+      "description": "The system shall provide cost analytics.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-164",
+      "description": "The system shall include agent tracing using self-hosted Langfuse.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-165",
+      "description": "The platform shall be decomposed into its constituent subsystems and modules.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-166",
+      "description": "The decomposition of the platform shall be performed within the Azure deployment topology.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-169",
+      "description": "If the document is printed, it shall be considered an uncontrolled copy.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-170",
+      "description": "The system shall use object-oriented design principles.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-174",
+      "description": "The platform shall authenticate users using Bearer tokens (JWT).",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-178",
+      "description": "The platform shall cache catalog data.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-185",
+      "description": "The Data Ingestion Service shall process documents, generate embeddings, and log activities using Langfuse.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-189",
+      "description": "The system shall accept authenticated requests.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-191",
+      "description": "The system shall handle embedding requests.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-192",
+      "description": "The system shall process translation documents.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-194",
+      "description": "The system shall generate embedding vectors.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-196",
+      "description": "The system shall list available models.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-202",
+      "description": "The system shall support model discovery.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-203",
+      "description": "The system shall support document translation.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-205",
+      "description": "The system shall accept Azure AD ID and Access tokens as inputs.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-206",
+      "description": "The system shall accept session IDs as inputs.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-207",
+      "description": "The system shall accept role claims as inputs.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-208",
+      "description": "The system shall output a validated user context.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-210",
+      "description": "The system shall output use-case entitlement lists.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-211",
+      "description": "The system shall be shared across all use cases.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-213",
+      "description": "The system shall validate JWT tokens at the API Management layer.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-215",
+      "description": "The system shall enforce role-based access control against the UseCaseCatalog.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-216",
+      "description": "The system shall support a user journey from login to accessing the use-case workspace.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-222",
+      "description": "The system shall load a React Single Page Application (SPA) for the user interface.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-225",
+      "description": "Azure AD shall recognize the enterprise SSO session and issue ID Token and Access Token.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-227",
+      "description": "MSAL.js shall decode the JWT and extract the roles.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-228",
+      "description": "The SPA shall call the API endpoint GET /api/usecases with roles and environment parameters.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-232",
+      "description": "Free use cases shall always be accessible.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-234",
+      "description": "POST /api/session shall create a server-side session in Redis with token reference, accessible IDs, and time-to-live.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-235",
+      "description": "The server-side session in Redis shall be flushed on logout or after a 30-minute idle timeout.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-236",
+      "description": "The system shall render dynamic UI with accessible and locked tiles.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-237",
+      "description": "Accessible tiles shall be interactive elements.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-238",
+      "description": "Locked tiles shall be displayed as greyed-out.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-239",
+      "description": "Locked tiles shall display a guidance popup containing a description, unlock steps, contact card, and pre-filled email.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-242",
+      "description": "The React SPA shall be hosted on Azure Static Web Apps.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-243",
+      "description": "The application shall implement SSO login using MSAL.js with Azure AD.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-250",
+      "description": "The API Gateway shall be deployed in a VNet.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-251",
+      "description": "Inbound policies for the API Gateway shall include validate-jwt, rate-limit-by-key, cors, and set-header.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-258",
+      "description": "The POST /api/v1/auth/login endpoint shall validate a Bearer token and return the user context, including delegated and application-only permissions.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-259",
+      "description": "The GET /api/v1/auth/me endpoint shall return the authenticated user's profile from the JWT.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-260",
+      "description": "The system shall provide an endpoint to list registered models in OpenAI-compatible format.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-262",
+      "description": "The chat completion endpoint shall support streaming responses using Server-Sent Events (SSE).",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-263",
+      "description": "The system shall provide a proxy endpoint for document translation to Azure Document Translation.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-268",
+      "description": "Azure Cosmos DB shall be chosen for its flexible schema, global distribution, and low-latency point reads.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-269",
+      "description": "The platform shall use Azure Database for PostgreSQL with pgvector for vector embeddings and Langfuse persistent logging.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-270",
+      "description": "Azure Database for PostgreSQL with pgvector shall be chosen for its support of the pgvector extension and relational query capability.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-274",
+      "description": "Azure Cache for Redis shall provide sub-millisecond latency for session and catalog caching.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-276",
+      "description": "Azure AI Search shall be chosen for its integrated vector and keyword hybrid search capabilities.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-277",
+      "description": "The system shall store a unique identifier for each use case.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-279",
+      "description": "The system shall store a category for each use case to facilitate grouping.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-280",
+      "description": "The system shall store configured roles that grant access to each use case.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-281",
+      "description": "The system shall store a denial guidance message for each use case.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-282",
+      "description": "The system shall store the environment (Dev, QA, Prod) for each use case.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-283",
+      "description": "The system shall store the pricing model (Free, Paid) for each use case.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-285",
+      "description": "The UserInfoResponse data contract shall contain the fields oid, name, email, roles, scopes, token_type, and claims.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-293",
+      "description": "The catalog cache in Redis for a user shall store a list of accessible and locked items with a TTL of 600 seconds.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-294",
+      "description": "The ChatCompletionRequest shall include a model, a list of messages, and a boolean indicating if the response should be streamed.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-295",
+      "description": "The ChatCompletionResponse shall include an ID, an object type, and a list of choices, each containing an index, a message, and a finish reason.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-301",
+      "description": "Select Grype or Snyk for vulnerability scanning tooling.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-303",
+      "description": "Select uv (Astral) for Python package management.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-304",
+      "description": "Ensure deterministic locking with the selected Python package manager.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-305",
+      "description": "Achieve 10-100x faster resolution with the selected Python package manager.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-306",
+      "description": "Implement a unified workflow with the selected Python package manager.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-307",
+      "description": "Maintain an auditable lock file with the selected Python package manager.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-310",
+      "description": "The system must prevent external data egress.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-313",
+      "description": "All significant decisions must be documented as ADRs in the docs/adr/ directory.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-319",
+      "description": "The application shall include a Smart Translate feature using platform translation endpoints.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-321",
+      "description": "The AI layer capabilities shall include OpenAI-compatible chat, embeddings (text-embedding-ada-002), and tool-calling.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-322",
+      "description": "The application shall support text and document translation with glossary support.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-326",
+      "description": "Draw architecture and deployment diagrams using draw.io.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-331",
+      "description": "Containerize build and deployment processes using Docker and AKS.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-332",
+      "description": "Configure Kubernetes deployments using Helm.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-334",
+      "description": "Use GeM code2UT extensions to create test cases and generate coverage reports.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-337",
+      "description": "All infrastructure shall run on Azure.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-338",
+      "description": "The system shall use AKS for microservices.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-340",
+      "description": "The system shall use Static Web Apps for SPAs.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-342",
+      "description": "The system shall use Front Door for CDN, WAF, and DDoS protection.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-347",
+      "description": "The system shall use Defender for Cloud for security monitoring.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-351",
+      "description": "The system shall use Redis Cache for caching.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-356",
+      "description": "The system shall integrate with Application Insights for monitoring purposes.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-358",
+      "description": "The unit testing framework shall be pytest.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-359",
+      "description": "The minimum line coverage for unit tests shall be 80%.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-362",
+      "description": "Dependencies shall be pinned in the uv.lock file.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-364",
+      "description": "The CI process shall block merges if there are CRITICAL or HIGH CVEs detected by Grype or Snyk.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-365",
+      "description": "An SBOM shall be generated for each build using syft or cyclonedx-bom.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-366",
+      "description": "Linting shall be performed using ruff.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-367",
+      "description": "Code formatting shall be performed using black and ruff-format.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-368",
+      "description": "Type checking shall be performed using mypy.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-369",
+      "description": "SonarQube quality gate shall ensure zero new bugs or vulnerabilities.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-370",
+      "description": "SonarQube quality gate shall ensure code duplication is less than or equal to 3%.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-375",
+      "description": "The CI process shall run pre-commit run --all-files as a backstop.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-378",
+      "description": "Environment-specific values shall be managed via ConfigMaps and Secrets.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-380",
+      "description": "Approval of the document requires sign-off from the Platform Architect and Security Manager.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-381",
+      "description": "Pull requests shall target the dev branch and not push directly to the main branch.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-382",
+      "description": "Each pull request shall have at least one peer reviewer and one Tech Lead approver.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-383",
+      "description": "Changes to uv.lock files must include a documented rationale for dependencies in the pull request description.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-384",
+      "description": "Waivers for quality gates shall require ARB approval and are valid for a maximum of 90 days.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-389",
+      "description": "Maintain a detailed requirement-to-design traceability matrix as a separate artifact.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-390",
+      "description": "Link the requirement-to-design traceability matrix to this document.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-399",
+      "description": "The system shall use the GeM Code2UT release 1.1.2 for code generation and unit testing.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-400",
+      "description": "The document shall not be reproduced without BGSW/BGSV's consent.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-401",
+      "description": "The document shall not be given to third parties without BGSW/BGSV's consent.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-403",
+      "description": "The candidate shall complete a frontend technical assessment.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-404",
+      "description": "The candidate shall use JavaScript/React for the frontend development.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-405",
+      "description": "The candidate shall use Python/FastAPI for the backend development.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-407",
+      "description": "The candidate shall navigate to the /frontend directory and run npm i and npm start to run the frontend code.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-408",
+      "description": "The candidate shall navigate to the /backend directory and run uvicorn main:app --reload to run the backend code.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-411",
+      "description": "Create an abstraction for nodes to speed up creation and apply styles.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-412",
+      "description": "Ensure the abstraction reduces code duplication when creating new nodes.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-413",
+      "description": "Demonstrate the abstraction by creating five new nodes.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-417",
+      "description": "Style the frontend components into an appealing, unified design.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-421",
+      "description": "The Text node shall dynamically adjust its width and height based on the amount of text entered by the user.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-422",
+      "description": "The Text node shall allow users to define variables within the text input using double curly brackets (e.g., {{ input }}).",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-423",
+      "description": "When a valid JavaScript variable name is entered within double curly brackets, the Text node shall create a new Handle on the left side corresponding to the variable.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-424",
+      "description": "Update /frontend/src/submit.js to send nodes and edges to /pipelines/parse endpoint when the button is clicked.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-425",
+      "description": "Update /pipelines/parse endpoint in /backend/main.py to calculate the number of nodes and edges in the pipeline.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-426",
+      "description": "Check if the nodes and edges in the pipeline form a directed acyclic graph (DAG) in the /pipelines/parse endpoint.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-427",
+      "description": "Return a response from the /pipelines/parse endpoint in the format {num_nodes: int, num_edges: int, is_dag: bool}.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-428",
+      "description": "Create an alert that triggers when the frontend receives a response from the backend.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-429",
+      "description": "Display the values of num_nodes, num_edges, and is_dag in a user-friendly manner in the alert.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-430",
+      "description": "The system shall allow users to create a pipeline.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-431",
+      "description": "The system shall provide a submit button for the pipeline.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-432",
+      "description": "The system shall send an alert to the user after the pipeline is submitted.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-433",
+      "description": "The alert shall include the number of nodes and edges in the pipeline.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    },
+    {
+      "req_id": "REQ-434",
+      "description": "The alert shall indicate whether the pipeline is a DAG.",
+      "priority": "High",
+      "source": "extracted",
+      "chunk_source": null
+    }
+  ]
+}

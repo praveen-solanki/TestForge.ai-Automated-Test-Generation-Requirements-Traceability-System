@@ -1,0 +1,5 @@
+REQUIREMENTS:
+1. The project shall support Python 3.
+2. The system shall provide a setup.py file for installation.
+3. The package name shall be 'sampleproject'.
+4. It must contain a 'sample' module.

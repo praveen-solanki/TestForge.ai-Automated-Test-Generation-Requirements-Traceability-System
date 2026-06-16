@@ -1,338 +1,44 @@
 [
   {
-    "body": "Page 1 of 14\nQST-SWE-20",
-    "vlm_summary": "Page number Document identifier",
+    "body": "Thank you for taking the time to interview with us at VectorShift! As part of the interview process, we would like you to complete a frontend technical assessment. You can find all files necessary for the assignment in the /frontend/src and /backend folders. Feel free to make any changes to the provided files, including adding new files, deleting existing files, installing new packages, and modifying any provided code. Please use JavaScript/React for the frontend and Python/FastAPI for the backend.\nThe assessment consists of four parts, which are detailed below. You are encouraged to read all parts of the assessment before starting so that you can plan your approach. You can run the frontend code by navigating to the /frontend directory and running (1) npm i and (2) npm start. You can run the backend code by navigating to the /backend directory and running uvicorn main:app --reload. Feel free to reach out to recruiting@vectorshift.ai if you have any questions.",
+    "vlm_summary": "Overview of the interview process and instructions for accessing and modifying the provided files. Details on the structure of the assessment and instructions for running the frontend and backend code.",
     "page": 1,
-    "breadcrumb": "Quality System Template"
+    "breadcrumb": "VectorShift Frontend Technical Assessment Instructions"
   },
   {
-    "body": "Version 1\nStatus: In Progress",
-    "vlm_summary": "Document version Current status of the document",
+    "body": "",
+    "vlm_summary": "",
     "page": 1,
-    "breadcrumb": "Object Orientated Design - HLD"
+    "breadcrumb": "Part 1: Node Abstraction"
   },
   {
-    "body": "Internal / Confidential / Strictly Confidential",
-    "vlm_summary": "Confidentiality level",
+    "body": "In /frontend/src, you will find a folder called nodes. This folder contains JavaScript files for four types of nodes (inputs, outputs, LLMs, and text). Each of these nodes contains different text, content, and input/output connections (called \u201cHandles\u201d), but there is also a significant amount of shared code between nodes. Currently, you could create a new node by copying an existing node into a new file and making modifications, but this approach ends up rewriting significant amounts of code. While this approach is tractable for a small number of nodes, it becomes difficult to maintain as the number of nodes increases. Your task is to create an abstraction for these nodes that speeds up your ability to create new nodes and apply styles across nodes in the future. Once you have created your abstraction, make five new nodes of your choosing to demonstrate how it works. Don\u2019t spend too long worrying about what the nodes actually do; you should use this as an opportunity to showcase the flexibility/efficiency of your node abstraction.",
+    "vlm_summary": "Detailed description of the task to create an abstraction for nodes and demonstrate its effectiveness.",
     "page": 1,
-    "breadcrumb": "Released by:"
+    "breadcrumb": "Part 1: Node Abstraction"
   },
   {
-    "body": "Ver. Date Changed by Modifications\n1.0 14/04/2026 GeM Platform Team Initial HLD from baseline architecture documents",
-    "vlm_summary": "Table showing document revisions",
+    "body": "The frontend files you receive do not apply any significant styling. Your task is to style the various components into an appealing, unified design. You can use the VectorShift\u2019s existing styles as inspiration if you\u2019d like, but you are also free to create your own design from the ground-up. You can use whatever React packages/libraries that you would like.",
+    "vlm_summary": "Detailed description of the task to style the frontend components and create a unified design.",
     "page": 1,
-    "breadcrumb": "Document Revision History"
+    "breadcrumb": "Part 2: Styling"
   },
   {
-    "body": "AD Azure Active Directory\nADR Architecture Decision Record\nAKS Azure Kubernetes Service\nAPI Application Programming Interface\nAPIM Azure API Management\nARB Architecture Review Board\nCDN Content Delivery Network\nCI/CD Continuous Integration / Continuous Deployment\nCORS Cross-Origin Resource Sharing\nCVE Common Vulnerabilities and Exposures\nDDoS Distributed Denial of Service\nDR Disaster Recovery\nHLD High Level Design\nIaC Infrastructure as Code\nIAM Identity and Access Management\nJWT JSON Web Token\nLLM Large Language Model\nMCP Model Context Protocol\nMFA Multi-Factor Authentication\nMSAL Microsoft Authentication Library\nOOD Object Oriented Design\nOWASP Open Worldwide Application Security Project\n\u00a9 This is the exclusive property of BGSW/BGSV. Without their consent, it may not be reproduced or given to third parties.\nIf printed, this document is an uncontrolled copy.\n14/04/2026 Internal GeM_Platform_HLD_V1.docx",
-    "vlm_summary": "Table of abbreviations and their meanings Copyright notice Notice about uncontrolled copies File name and date",
+    "body": "The Text node included in the /frontend/src/nodes has a field for text input. We want to improve the functionality of this text input in two ways.\nFirst, we want the width and height of the Text node to change as the user enters more text into the text input, improving visibility for what the user types in.\nSecond, we want to allow users to define variables in their text input. When a user enters a valid JavaScript variable name surrounded by double curly brackets (e.g., \u201c{{ input }}\u201d), we want to create a new Handle on the left side of the Text node that corresponds to the variable. For examples of what this should look like, you can try using a VectorShift Text node or watching Tutorials using the VectorShift Text node.",
+    "vlm_summary": "Introduction to the improvements needed for the Text node. First improvement: dynamic resizing of the Text node. Second improvement: variable definition in text input.",
     "page": 1,
-    "breadcrumb": "Abbreviations"
+    "breadcrumb": "Part 3: Text Node Logic"
   },
   {
-    "body": "Page 2 of 14\nQST-SWE-20 Object Orientated Design - HLD Version 1\nPOP Point of Presence\nRACI Responsible, Accountable, Consulted, Informed\nRAG Retrieval Augmented Generation\nRBAC Role-Based Access Control\nREST Representational State Transfer\nSAST Static Application Security Testing\nSBOM Software Bill of Materials\nSDLC Software Development Life Cycle\nSPA Single Page Application\nSSE Server-Sent Events\nSSO Single Sign-On\nTLS Transport Layer Security\nTTL Time To Live\nVNet Virtual Network\nWAF Web Application Firewall\nXSS Cross-Site Scripting\n\u00a9 This is the exclusive property of BGSW/BGSV. Without their consent, it may not be reproduced or given to third parties.\nIf printed, this document is an uncontrolled copy.\n14/04/2026 Internal GeM_Platform_HLD_V1.docx",
-    "vlm_summary": "Page number Document identifier and version Acronym definition Acronym definition Acronym definition Acronym definition Acronym definition Acronym definition Acronym definition Acronym definition Acronym definition Acronym definition Acronym definition Acronym definition Acronym definition Acronym definition Acronym definition Acronym definition Copyright notice Document control notice File name and date",
+    "body": "In the /backend folder, you will find a very simple Python/FastAPI backend. Your task is to build an integration between the frontend you completed and this simple backend.\nOn the frontend, you should update /frontend/src/submit.js to send the nodes and edges of the pipeline to the /pipelines/parse endpoint in the backend when the button is clicked.\nOn the backend, you should update the /pipelines/parse endpoint in /backend/main.py to calculate the number of nodes and edges in the pipeline. You should also check whether the nodes and edges in the pipeline form a directed acyclic graph (DAG). The response from this endpoint should be in the following format: {num_nodes: int, num_edges: int, is_dag: bool}.\nOnce you have updated the button and the endpoint, you should create an alert that triggers when the frontend receives a response from the backend. This alert should display the values of num_nodes, num_edges, and is_dag in a user-friendly manner.",
+    "vlm_summary": "Overview of the backend and the integration task. Frontend task: updating submit.js to send data to the backend. Backend task: updating the parse endpoint to process pipeline data. Task to create a user-friendly alert for the frontend.",
     "page": 1,
-    "breadcrumb": "Quality System Template"
+    "breadcrumb": "Part 4: Backend Integration"
   },
   {
-    "body": "Page 3 of 14\nQST-SWE-20\nObject Orientated Design - HLD\nVersion 1",
-    "vlm_summary": "Page number Document identifier Document type Document version",
-    "page": 1,
-    "breadcrumb": "Quality System Template"
-  },
-  {
-    "body": "1 INTRODUCTION ........................................................................................................................................... 4\n2 DESIGN SCOPE ........................................................................................................................................... 4\n3 DESIGN METHODOLOGY ........................................................................................................................... 4\n4 DESIGN NOTATIONS .................................................................................................................................. 5\n5 DESIGN CONSIDERATIONS ....................................................................................................................... 5\n6 DESIGN OVERVIEW .................................................................................................................................... 6",
-    "vlm_summary": "Introduction section Design scope section Design methodology section Design notations section Design considerations section Design overview section",
-    "page": 1,
-    "breadcrumb": "TABLE OF CONTENTS"
-  },
-  {
-    "body": "7 ARCHITECTURE DESIGN ........................................................................................................................... 7\n7.1 Subsystem 1 ........................................................................................................................................ 8\n7.1.1 Module 1 ....................................................................................................................................... 8\n7.1.2 Module 2 ....................................................................................................................................... 8\n8 USE CASE DESIGN ..................................................................................................................................... 8\n9 INTERFACE DESIGN ................................................................................................................................... 9",
-    "vlm_summary": "Architecture design section Subsystem 1 section Module 1 section Module 2 section Use case design section Interface design section",
-    "page": 3,
-    "breadcrumb": "TABLE OF CONTENTS"
-  },
-  {
-    "body": "9.1 User Interface ...................................................................................................................................... 9\n9.2 Component Interface .......................................................................................................................... 9\n10 DATA DESIGN ......................................................................................................................................... 10\n10.1 Database (applicable if Database Design involved) ...................................................................... 10\n10.2 Data structure (data types, arrays, and structures) ...................................................................... 10\n11 DESIGN ALTERNATIVES ....................................................................................................................... 11\n12 DESIGN FEASIBILITY ............................................................................................................................. 11",
-    "vlm_summary": "User interface section Component interface section Data design section Database design section Data structure section Design alternatives section Design feasibility section",
-    "page": 3,
-    "breadcrumb": "TABLE OF CONTENTS"
-  },
-  {
-    "body": "13 DESIGN TOOLS USED............................................................................................................................ 12\n14 ADDITIONAL HARDWARE AND SOFTWARE REQUIRED .................................................................. 12\n15 VERIFICATION CRITERIA ...................................................................................................................... 13\n15.1 Testing Strategy ..................................................................................... Error! Bookmark not defined.\n15.2 Review Strategy ..................................................................................... Error! Bookmark not defined.\n16 TRACEABILITY MATRIX ........................................................................................................................ 13\n17 REFERENCES ......................................................................................................................................... 14",
-    "vlm_summary": "Design tools used section Additional hardware and software required section Verification criteria section Testing strategy section Review strategy section Traceability matrix section References section",
-    "page": 3,
-    "breadcrumb": "TABLE OF CONTENTS"
-  },
-  {
-    "body": "\u00a9 This is the exclusive property of BGSW/BGSV. Without their consent, it may not be reproduced or given to third parties.\nIf printed, this document is an uncontrolled copy.\n14/04/2026 Internal GeM_Platform_HLD_V1.docx",
-    "vlm_summary": "Copyright notice Print notice Document metadata",
-    "page": 3,
-    "breadcrumb": "TABLE OF CONTENTS"
-  },
-  {
-    "body": "Page 4 of 14\nQST-SWE-20\nObject Orientated Design - HLD\nVersion 1",
-    "vlm_summary": "Document metadata",
-    "page": 3,
-    "breadcrumb": "Quality System Template"
-  },
-  {
-    "body": "The GeM Platform provides a standardized, enterprise-grade foundation for building, deploying, and operating Generative AI applications within Bosch.\nThis High-Level Design document describes the overall architecture, subsystem decomposition, interface contracts, data design, and verification strategy for the GeM Platform. It serves as the reference architecture for all teams developing on or integrating with the platform.\nThe platform follows a microservices architecture using Azure PaaS services, Langfuse for LLM observability, and pgvector for semantic search. The architecture supports RAG-based use cases and will evolve to accommodate additional AI services and agent workflow creation tools.\nRequirements baseline: GeM_Detailed_Requirements.docx.",
-    "vlm_summary": "Introduction content",
-    "page": 3,
-    "breadcrumb": "1 Introduction"
-  },
-  {
-    "body": "In-scope:\n\u2022 User Interface layer (React SPA, SSO, dynamic use-case tile rendering)\n\u2022 Agents & Orchestration layer (n8n, Langfuse tracing)\n\u2022 AI Layer (BD LLM Farm, Azure AI Translation Service)\n\u2022 Tools layer (MCP, Connectors for JIRA/Docupedia/SharePoint, Web Search)\n\u2022 Data Store layer (Cosmos DB, Blob Storage, AI Search, PostgreSQL with pgvector, Redis)\n\u2022 Infrastructure layer (AKS, Azure DevOps, IaC)\n\u2022 Cross-cutting: Security & Compliance, Monitoring & Analytics\nOut of scope:\n\u2022 Individual use-case application logic (e.g., Smart Translate business rules)\n\u2022 End-user training and operational runbooks\n\u2022 BD LLM Farm internal architecture (consumed as a service)\nKnown constraints:\n\u2022 Architecture is work-in-progress; subject to evolution for agent workflows and additional AI services.\n\u2022 Several UI components are partially implemented for demonstration; see Implementation Status in the UI Flow specification (Ref 4).",
-    "vlm_summary": "Design Scope content",
-    "page": 3,
-    "breadcrumb": "2 Design Scope"
-  },
-  {
-    "body": "The platform is developed using a microservices architecture pattern combined with DevSecOps practices and trunk-based development.\nDevelopment process:\n\u2022 Trunk-based development with short-lived feature branches\n\u2022 Agile/Scrum sprints with weekly platform demonstrations\nBranch naming convention (WIP):\n\u2022 feature/<ticket-id>-<short-desc>\n\u2022 bugfix/<ticket-id>-<short-desc>\n\u2022 hotfix/<ticket-id>-<short-desc>\n\u2022 release/<version>",
-    "vlm_summary": "Design Methodology content",
-    "page": 3,
-    "breadcrumb": "3 Design Methodology"
-  },
-  {
-    "body": "Page 5 of 14\nQST-SWE-20",
-    "vlm_summary": "Page number Document identifier",
-    "page": 3,
-    "breadcrumb": "Quality System Template"
-  },
-  {
-    "body": "Version 1",
-    "vlm_summary": "Version number",
-    "page": 3,
-    "breadcrumb": "Object Orientated Design - HLD"
-  },
-  {
-    "body": "\u2022 Security by Design - Security controls are embedded at every stage of the SDLC \u2014 not bolted on after development.\n\u2022 Shift Left - Detect defects, vulnerabilities, and misconfigurations as early as possible.\n\u2022 Automation First- Manual processes are error-prone and non-scalable. Automate everything that can be automated.\n\u2022 Defence in Depth - No single control is sufficient. Layer multiple security controls.\n\u2022 Immutable Infrastructure - Never patch running containers. Build new images and replace.\n\u2022 Least Privilege - Grant only the minimum permissions required for a task.\n\u2022 Traceability & Auditability - Every change must be traceable from commit to production.\n\u2022 Environment Parity- Dev, staging, and production environments must be as identical as possible.",
-    "vlm_summary": "DevSecOps principle: Security by Design DevSecOps principle: Shift Left DevSecOps principle: Automation First DevSecOps principle: Defence in Depth DevSecOps principle: Immutable Infrastructure DevSecOps principle: Least Privilege DevSecOps principle: Traceability & Auditability DevSecOps principle: Environment Parity",
-    "page": 3,
-    "breadcrumb": "Guiding DevSecOps principles:"
-  },
-  {
-    "body": "The following diagram types and notations are used throughout this HLD and its companion design artifacts:\n\u2022 Architecture block diagrams \u2014 layered platform views (Section 6, 7)\n\u2022 UML sequence diagrams \u2014 user interaction flows, login-to-landing (Section 8)\n\u2022 Deployment diagrams \u2014 Azure service topology (Section 7)\n\u2022 Technology mapping tables \u2014 solution building blocks (Section 6)\n\u2022 RACI matrices \u2014 To be updated\n\u2022 ADR template \u2014 To be Updated",
-    "vlm_summary": "Introduction to design notations Design notation: Architecture block diagrams Design notation: UML sequence diagrams Design notation: Deployment diagrams Design notation: Technology mapping tables Design notation: RACI matrices Design notation: ADR template",
-    "page": 3,
-    "breadcrumb": "4 Design Notations"
-  },
-  {
-    "body": "Functionality: OpenAI-compatible endpoints from BD LLM Farm (chat, embeddings, models), Azure Document Translation, SSO authentication, role-based access control, and LLM observability via Langfuse. Tool-calling supports agentic frameworks (LangGraph, CrewAI, LangChain).\nReliability: Azure Front Door provides DDoS protection (L3/L4), WAF (OWASP Top 10), and CDN caching. Redis session management with TTL-based expiration ensures cache-first lookups minimize database load.\nUsability: Seamless SSO via MSAL.js with silent token acquisition. Dynamic, role-aware landing page: interactive tiles for accessible use cases, greyed-out tiles with guidance popups for locked ones. Optimized for minimal clicks.\nEfficiency: Redis catalog cache (600s TTL) eliminates redundant database queries. CDN serves static assets from nearest POP. API Management enforces per-user (100 req/min) and per-BU (1000 req/min) rate limiting.",
-    "vlm_summary": "Design consideration: Functionality Design consideration: Reliability Design consideration: Usability Design consideration: Efficiency",
-    "page": 3,
-    "breadcrumb": "5 Design Considerations"
-  },
-  {
-    "body": "Portability: Containerized microservices on AKS with IaC-provisioned infrastructure. Environment parity: identical base images and Helm charts across Dev, Staging, and Production; environment-specific values via ConfigMaps/Secrets only.\nCohesion & Coupling: Microservices are independently deployable (User, Knowledge Base, Data Ingestion, Chat/Query, Monitoring, Langfuse Logging). API Management decouples frontend from backend services. Each service owns its data boundary.\n\u00a9 This is the exclusive property of BGSW/BGSV. Without their consent, it may not be reproduced or given to third parties. If printed, this document is an uncontrolled copy. 14/04/2026 Internal GeM_Platform_HLD_V1.docx",
-    "vlm_summary": "Design consideration: Portability Design consideration: Cohesion & Coupling Legal and copyright information",
-    "page": 5,
-    "breadcrumb": "5 Design Considerations"
-  },
-  {
-    "body": "Page 6 of 14\nQST-SWE-20 Object Orientated Design - HLD Version 1\nReuse: Leverages Azure PaaS, BD LLM Farm, and open-source tools (Langfuse, n8n, pgvector) rather than custom-built equivalents.\nSecurity: Zero-trust ingress via Azure Front Door; JWT validation at APIM; RBAC and pod security at AKS level; Key Vault for secrets. Full details in Architecture Design (Section 7).\nDatabase & data store considerations: Multi-store strategy with per-user scoping. Full data store catalogue and schema in Data Design (Section 10).\nError handling & resilience: \u2022 API Management returns structured error responses (4xx/5xx) with correlation IDs for tracing \u2022 Redis cache miss triggers transparent fallback to PostgreSQL with automatic cache backfill \u2022 Session expiry (30 min idle) forces re-authentication; prevents stale authorization state \u2022 Langfuse traces tagged with severity (error, warning, info) for differentiated retention",
-    "vlm_summary": "Page number Document version and type Description of reuse strategy Security measures and reference to detailed section Database and data store strategy and reference to detailed section Error handling and resilience strategies",
-    "page": 5,
-    "breadcrumb": "Quality System Template"
-  },
-  {
-    "body": "Scalability: \u2022 AKS horizontal pod autoscaling based on CPU/memory utilization for backend services \u2022 Azure Front Door distributes load across POPs globally \u2022 Redis and Cosmos DB scale independently of compute tier \u2022 Stateless microservices enable linear horizontal scale-out\nDynamic behaviour: \u2022 Silent SSO token acquisition and refresh via MSAL.js \u2022 SSE streaming for chat completions (stream: true) \u2022 Rolling deployments with immutable container images \u2022 Session lifecycle: created on login, flushed on logout or token expiry",
-    "vlm_summary": "Scalability strategies Dynamic behavior features",
-    "page": 6,
-    "breadcrumb": "Quality System Template"
-  },
-  {
-    "body": "The GeM Platform is organized into six functional layers with two cross-cutting pillars.\n\u00a9 This is the exclusive property of BGSW/BGSV. Without their consent, it may not be reproduced or given to third parties. If printed, this document is an uncontrolled copy. 14/04/2026 Internal GeM_Platform_HLD_V1.docx",
-    "vlm_summary": "Overview of the platform's architecture Copyright and document control information",
-    "page": 6,
-    "breadcrumb": "6 Design overview"
-  },
-  {
-    "body": "Page 7 of 14\nQST-SWE-20",
-    "vlm_summary": "Page number Document identifier",
-    "page": 6,
-    "breadcrumb": "Quality System Template"
-  },
-  {
-    "body": "Version 1\nLayer 1 \u2013 User Interface\nEntry points for end users via Chat, API, and Application interfaces. Technology: Azure Static Web Apps, Azure App Service, REST.\nLayer 2 \u2013 Agents & Orchestration\nWorkflow creation leveraging platform tools, APIs, and AI services. Technology: n8n, Langfuse.\nLayer 3 \u2013 AI Layer\nLLM backbone (BD LLM Farm: GPT, Gemini, Claude etc.), Open Source LLMs and SLMs and AI services (Azure Translation). OpenAI-compatible endpoints with tool-calling support.\nLayer 4 \u2013 Tools\nMCP, Connectors (JIRA, Docupedia, SharePoint), Web Search.\nLayer 5 \u2013 Data Store\nPersistence via Cosmos DB, Blob Storage, AI Search, PostgreSQL/pgvector, Redis. Details in Section 10.\nLayer 6 \u2013 Infrastructure\nAKS, Azure DevOps, IaC \u2014 container orchestration, CI/CD, backup & DR, autoscaling, monitoring.\nCross-Cutting Pillar A \u2013 Security & Compliance\nGuardrails, IAM (SSO, RBAC, MFA), API Management (rate limiting, policies), Key Vault.",
-    "vlm_summary": "Version information Description of Layer 1 - User Interface Description of Layer 2 - Agents & Orchestration Description of Layer 3 - AI Layer Description of Layer 4 - Tools Description of Layer 5 - Data Store Description of Layer 6 - Infrastructure Description of Cross-Cutting Pillar A - Security & Compliance",
-    "page": 6,
-    "breadcrumb": "Object Orientated Design - HLD"
-  },
-  {
-    "body": "Cross-Cutting Pillar B \u2013 Monitoring & Analytics\nUsage monitoring, cost analytics, model governance, agent tracing (self-hosted Langfuse).",
-    "vlm_summary": "Description of Cross-Cutting Pillar B - Monitoring & Analytics",
-    "page": 7,
-    "breadcrumb": "Object Orientated Design - HLD"
-  },
-  {
-    "body": "This section decomposes the platform into its constituent subsystems and modules within the Azure deployment topology. (WIP)\n\u00a9 This is the exclusive property of BGSW/BGSV. Without their consent, it may not be reproduced or given to third parties. If printed, this document is an uncontrolled copy.\n14/04/2026 Internal GeM_Platform_HLD_V1.docx",
-    "vlm_summary": "Overview of the architecture design section Copyright and distribution notice Document metadata",
-    "page": 7,
-    "breadcrumb": "7 Architecture Design"
-  },
-  {
-    "body": "Page 8 of 14\nQST-SWE-20 Object Orientated Design - HLD Version 1",
-    "vlm_summary": "Page number Document version and type",
-    "page": 7,
-    "breadcrumb": "Quality System Template"
-  },
-  {
-    "body": "Platform Core Services (Azure VNet) Inputs: HTTPS requests via Front Door/APIM; Bearer tokens (JWT); user documents Outputs: JSON API responses; session tokens; cached catalog data; Langfuse traces; embeddings Scope: Platform backbone \u2014 shared across all use cases Reusability: Yes \u2014 all services expose REST APIs for authorized clients Microservices within AKS / App Service: \u2022 User Service \u2014 authentication; stores user & KB metadata (Cosmos DB) \u2022 Knowledge Base Service \u2014 file uploads (Blob Storage); KB metadata (Cosmos DB) \u2022 Data Ingestion Service \u2014 document processing; embeddings (PostgreSQL/pgvector); Langfuse logging \u2022 Chat/Query Service \u2014 RAG: retrieves embeddings, calls LLM Farm, stores chat history (Cosmos DB) \u2022 Monitoring Service \u2014 queries Langfuse Logging Service \u2022 Langfuse Logging Service \u2014 aggregates traces from all services",
-    "vlm_summary": "Description of Platform Core Services and its microservices",
-    "page": 7,
-    "breadcrumb": "7.1 Subsystem 1"
-  },
-  {
-    "body": "AI Layer API Module Inputs: Authenticated requests; chat messages; embedding requests; translation documents Outputs: Chat completions (streaming/non-streaming); embedding vectors; translation status; model listings Scope: AI gateway for all use cases Reusability: Yes Provides a unified, OpenAI-compatible interface to BD LLM Farm and Azure AI Services. Supports chat completions, embeddings, model discovery, and document translation with Langfuse logging on every request.",
-    "vlm_summary": "Description of the AI Layer API Module",
-    "page": 7,
-    "breadcrumb": "7.1.1 Module 1"
-  },
-  {
-    "body": "Authentication & Session Module Inputs: Azure AD tokens (ID, Access); session IDs; role claims Outputs: Validated user context; Redis session objects; use-case entitlement lists Scope: Shared across all use cases Reusability: Yes Handles SSO via MSAL.js/Azure AD, JWT validation at APIM, session lifecycle in Redis, and role-based access control against the UseCaseCatalog.",
-    "vlm_summary": "Description of the Authentication & Session Module",
-    "page": 7,
-    "breadcrumb": "7.1.2 Module 2"
-  },
-  {
-    "body": "The primary use case covers the user journey from login to use-case workspace access. The sequence diagram is visible here User Interface Flow -Login to landing - GeM - Docupedia II User Accesses the Platform HTTPS request hits Azure Front Door: TLS 1.2 termination, WAF inspection (OWASP Top 10), DDoS protection (L3/L4), CDN cache check. React SPA loads; MSAL.js checks for cached Azure AD session. Silent SSO & Token Issuance",
-    "vlm_summary": "Description of the primary use case and user access process",
-    "page": 7,
-    "breadcrumb": "8 Use case Design"
-  },
-  {
-    "body": "Page 9 of 14\nQST-SWE-20 Object Orientated Design - HLD Version 1\nAzure AD recognizes the enterprise SSO session and issues ID Token (identity) and Access Token (role claims, use-case entitlements such as SmartTranslate_User, BasicChatbot_Admin). If expired, redirects to corporate login.\nToken Decode & API Request MSAL.js decodes JWT, extracts roles[]. SPA calls GET /api/usecases?roles=...&env=Prod through Browser \u2192 Front Door (WAF) \u2192 APIM (JWT validation, rate limiting) \u2192 App Service.\nCatalog Query & Cache Hydration Backend queries UseCaseCatalog (PGSQL) matching roles against configured_roles. Returns accessible and locked sets. Free use cases always accessible. Results cached in Redis (SETEX catalog:{userId} 600).\nSession Creation POST /api/session creates server-side session in Redis: { tokenRef, accessibleIds[], ttl }. Flushed on logout or 30-min idle timeout.",
-    "vlm_summary": "Page number Document identifier and version Description of Azure AD SSO session and token issuance Process of token decoding and API request Process of querying and caching the catalog Process of creating and managing sessions",
-    "page": 7,
-    "breadcrumb": "Quality System Template"
-  },
-  {
-    "body": "Dynamic UI Rendering Accessible tiles: interactive elements. Locked tiles: greyed-out with guidance popup (description, unlock steps, contact card, pre-filled email). Clicking accessible tile validates session via Redis before launching workspace.",
-    "vlm_summary": "Description of dynamic UI rendering",
-    "page": 9,
-    "breadcrumb": "Quality System Template"
-  },
-  {
-    "body": "React SPA hosted on Azure Static Web Apps. Key characteristics: \u2022 SSO login via MSAL.js with Azure AD; silent token acquisition \u2022 Role-aware landing page with dynamic tile rendering \u2022 Admin view: accessible tiles + consumption cost dashboard link \u2022 User view: accessible tiles; locked tiles with guidance popups \u2022 Responsive,minimal click count \u2022 Dynamic UI generation from access token claims (minimal hardcoding)",
-    "vlm_summary": "Description of the user interface and its key characteristics",
-    "page": 9,
-    "breadcrumb": "9.1 User Interface"
-  },
-  {
-    "body": "API Gateway (Azure API Management): \u2022 Deployed in VNet; inbound policies: validate-jwt, rate-limit-by-key, cors, set-header \u2022 Path-based versioning (/v1/, /v2/); per-BU subscription keys for chargeback \u2022 Throttling: 100 req/min per user, 1000 req/min per BU \u2022 Application Insights integration for request tracing\nAPI Endpoints: Authentication: \u2022 GET /api/v1/auth/guide \u2014 Public integration guide (tenant, client IDs, flows) \u2022 POST /api/v1/auth/login \u2014 Validate Bearer token; return user context (delegated + app-only) \u2022 GET /api/v1/auth/me \u2014 Authenticated user profile from JWT\nLLM: \u00a9 This is the exclusive property of BGSW/BGSV. Without their consent, it may not be reproduced or given to third parties. If printed, this document is an uncontrolled copy. 14/04/2026 Internal GeM_Platform_HLD_V1.docx",
-    "vlm_summary": "Description of the API Gateway and its configurations List of authentication API endpoints Legal and copyright information",
-    "page": 9,
-    "breadcrumb": "9.2 Component Interface"
-  },
-  {
-    "body": "Page 10 of 14\nQST-SWE-20\nObject Orientated Design - HLD\nVersion 1\n\u2022 GET /api/v1/llm/models \u2014 List registered models (OpenAI-compatible format)\n\u2022 POST /api/v1/llm/chat/completions \u2014 Chat completion via LLM Farm; supports stream:true (SSE)\nTranslation:\n\u2022 POST /api/v1/translate/{full_path:path} \u2014 Proxy to Azure Document Translation; Langfuse traced\nSecrets Management (Key Vault):\n\u2022 Stores connection strings, Redis keys, API keys, TLS certificates\n\u2022 Diagnostic logging to Log Analytics; auto-rotation every 90 days (production)",
-    "vlm_summary": "Document metadata API endpoints for model management and chat completions API endpoint for document translation Secrets management and logging details",
-    "page": 9,
-    "breadcrumb": "Quality System Template"
-  },
-  {
-    "body": "The platform uses a polyglot persistence strategy. Each store is selected for its data access pattern:\nAzure Cosmos DB (NoSQL):\nUser profiles, Knowledge Base metadata, chat history. Chosen for flexible schema, global distribution, and low-latency point reads.\nAzure Database for PostgreSQL with pgvector:\nVector embeddings for semantic search/RAG. Langfuse persistent logging. Chosen for pgvector extension support and relational query capability.\nAzure Blob Storage:\nUploaded documents, hourly Langfuse trace exports. Chosen for cost-effective unstructured data storage.\nAzure Cache for Redis:\nSession store (session:{sessionId} \u2192 tokenRef, accessibleIds[], TTL) and catalog cache (catalog:{userId}, 600s TTL). Chosen for sub-millisecond latency.\nAzure AI Search:\nKnowledge base search index. Chosen for integrated vector + keyword hybrid search.",
-    "vlm_summary": "Detailed description of the database design and storage strategies",
-    "page": 9,
-    "breadcrumb": "10.1 Database (applicable if Database Design involved)"
-  },
-  {
-    "body": "UseCaseCatalog schema (PGSQL):\n\u2022 id (INT PK) \u2014 unique identifier\n\u2022 name (VARCHAR) \u2014 display name\n\u2022 category (VARCHAR) \u2014 grouping\n\u2022 configured_roles (JSON) \u2014 roles granting access\n\u2022 message (TEXT) \u2014 denial guidance\n\u2022 environment (TEXT) \u2014 Dev / QA / Prod\n\u2022 pricing_model (TEXT) \u2014 Free / Paid",
-    "vlm_summary": "Schema definition for the UseCaseCatalog table",
-    "page": 10,
-    "breadcrumb": "10.1 Database (applicable if Database Design involved)"
-  },
-  {
-    "body": "Principal data contracts exchanged across service boundaries:\nUserInfoResponse (/auth/login, /auth/me):\n{ oid, name, email, roles[], scopes, token_type, claims{} }\n\u00a9 This is the exclusive property of BGSW/BGSV. Without their consent, it may not be reproduced or given to third parties.\nIf printed, this document is an uncontrolled copy.\n14/04/2026 Internal GeM_Platform_HLD_V1.docx",
-    "vlm_summary": "Description of principal data contracts and their structure Legal and copyright information",
-    "page": 10,
-    "breadcrumb": "10.2 Data structure (data types, arrays, and structures)"
-  },
-  {
-    "body": "Page 11 of 14\nQST-SWE-20\nObject Orientated Design - HLD\nVersion 1\nUseCaseResponse (/api/usecases):\n{ accessibleUseCases: [{ id, name, category }], lockedUseCases: [{ id, name, category }] }\nSession Object (Redis):\nsession:{sessionId} \u2192 { tokenRef, accessibleIds[], ttl }\nCatalog Cache (Redis):\ncatalog:{userId} \u2192 { accessible: [...], locked: [...] } (TTL: 600s)\nChatCompletionRequest:\n{ model, messages: [{ role, content }], stream: bool }\nChatCompletionResponse:\n{ id, object, choices: [{ index, message: { role, content }, finish_reason }] }\nBatchTranslationRequest:\n{ inputs: [{ source: { sourceUrl }, targets: [{ targetUrl, language }] }] }",
-    "vlm_summary": "Page number Document identifier Document type and purpose Document version API response structure for use cases Redis session object structure Redis catalog cache structure Chat completion request structure Chat completion response structure Batch translation request structure",
-    "page": 10,
-    "breadcrumb": "Quality System Template"
-  },
-  {
-    "body": "Decision 1 \u2014 Role format (decided 23/02/2026):\nOption A \u2013 Use-case-specific AD roles (SELECTED): Avoids additional mapping tables; roles like SmartTranslate_User assigned directly in Azure AD. Trade-off: role management grows linearly with use cases and environments; token size increases.\nOption B \u2013 Generic user/admin roles with DB mapping: Simpler role maintenance but requires a user-to-usecase mapping table and manual updates that scale poorly.\nDecision 2 \u2014 Vulnerability scanning tooling:\nGrype / Snyk selected over Trivy. Rationale: Trivy has had its own published CVEs (CVE-2022-23648, CVE-2023-1767). To be validated with Security Team.\nDecision 3 \u2014 Python package management:\nuv (Astral) selected over pip/pip-tools/poetry. Rationale: deterministic locking, 10\u2013100\u00d7 faster resolution, unified workflow, auditable lock file.",
-    "vlm_summary": "Decision on role format Decision on vulnerability scanning tooling Decision on Python package management",
-    "page": 10,
-    "breadcrumb": "11 Design Alternatives"
-  },
-  {
-    "body": "Decision 4 \u2014 LLM observability:\nSelf-hosted Langfuse on Azure VM selected over vendor SaaS alternatives. Rationale: data residency control, no external data egress, customizable dashboards. Power BI under evaluation for business-user reporting layer.\nNote: All significant decisions are documented as ADRs in docs/adr/ per the governance model (Section 3).",
-    "vlm_summary": "Decision on LLM observability Note on documentation of decisions",
-    "page": 11,
-    "breadcrumb": "11 Design Alternatives"
-  },
-  {
-    "body": "Feasibility has been validated through prototyping and incremental delivery:\nPrototypes delivered:\n\u2022 Streamlit chat app with SSO login and model selection (GPT-4o, GPT-4o-mini)\n\u00a9 This is the exclusive property of BGSW/BGSV. Without their consent, it may not be reproduced or given to third parties.\nIf printed, this document is an uncontrolled copy.\n14/04/2026 Internal GeM_Platform_HLD_V1.docx",
-    "vlm_summary": "Validation of design feasibility through prototypes Copyright and reproduction notice Document metadata",
-    "page": 11,
-    "breadcrumb": "12 Design Feasibility"
-  },
-  {
-    "body": "Page 12 of 14\nQST-SWE-20\nObject Orientated Design - HLD\nVersion 1\n\u2022 React SPA with dynamic tile rendering (admin + user views)\n\u2022 Smart Translate app using platform translation endpoints\n\u2022 JIRA chatbot using platform LLM endpoints with Langfuse logging\nCapabilities verified in production-like environment:\n\u2022 AI layer: OpenAI-compatible chat, embeddings (text-embedding-ada-002), tool-calling\n\u2022 Translation: text and document translation with glossary support\n\u2022 Auth: SSO with role-based access control via Azure AD App Roles\n\u2022 Observability: Langfuse tracing with hourly Blob export; Swagger UI for all endpoints\nArchitectural precedent:\nThe microservices-on-AKS pattern, Redis session management, and APIM gateway topology follow established Azure reference architectures with proven production track records.",
-    "vlm_summary": "Document metadata Key features of the system Verified capabilities in a production-like environment Architectural precedents and references",
-    "page": 11,
-    "breadcrumb": "Quality System Template"
-  },
-  {
-    "body": "Design & Documentation:\n\u2022 draw.io \u2014 architecture and deployment diagrams\n\u2022 Swagger UI \u2014 API documentation (GeM Platform AI Gateway)\n\u2022 Docupedia (Confluence) \u2014 design specifications and ADRs\nDevelopment & Build:\n\u2022 Github Enterprise \u2014 CI/CD pipelines, work item tracking, branch policies\n\u2022 uv (Astral) \u2014 Python package management and deterministic locking\n\u2022 Docker / AKS \u2014 containerized build and deployment\n\u2022 Helm \u2014 Kubernetes deployment configuration\n\u2022 Github Copilot \u2014 For development assistance\n\u2022 GeM code2UT extensions \u2014 For creating test cases and generating coverage report\nQuality & Security:\nSee Verification Criteria (Section 15) for the complete toolchain. Key tools: ruff, mypy, pytest, SonarQube, Grype/Snyk, gitleaks, GeM Code2UT.",
-    "vlm_summary": "Design and documentation tools Development and build tools Quality and security tools",
-    "page": 11,
-    "breadcrumb": "13 Design Tools used"
-  },
-  {
-    "body": "All infrastructure runs on Azure. The following services are required beyond standard development tooling:\nCompute:\nAKS (microservices), App Service (backend API), Static Web Apps (SPA), VM (Langfuse host)\nNetworking & Security:\nFront Door (CDN/WAF/DDoS), API Management (gateway), VNet, Key Vault, AI Guardrails, Defender for Cloud\nData:\nCosmos DB, PostgreSQL (pgvector), Blob Storage, Redis Cache, AI Search\n\u00a9 This is the exclusive property of BGSW/BGSV. Without their consent, it may not be reproduced or given to third parties.\nIf printed, this document is an uncontrolled copy.\n14/04/2026 Internal GeM_Platform_HLD_V1.docx",
-    "vlm_summary": "Required hardware and software Legal and copyright information",
-    "page": 11,
-    "breadcrumb": "14 Additional Hardware and Software required"
-  },
-  {
-    "body": "Page 13 of 14\nQST-SWE-20\nObject Orientated Design - HLD\nVersion 1\nAI: BD LLM Farm (GPT-4o, GPT-4o-mini, Gemini, Claude, Mistral), Azure AI Service (Translation)\nMonitoring: Langfuse (self-hosted, VM + PostgreSQL), Application Insights, Log Analytics Workspace",
-    "vlm_summary": "Page number Document identifier Document title Document version AI tools used Monitoring tools used",
-    "page": 11,
-    "breadcrumb": "Quality System Template"
-  },
-  {
-    "body": "Unit Testing: Framework: pytest. Minimum 80% line coverage enforced as CI quality gate. GeM Code2UT extension used for AI-assisted test generation.\nDependency & Vulnerability Scanning: Dependencies pinned via uv.lock. pip-audit / safety run pre-push. CI blocks merge on CRITICAL/HIGH CVEs (Grype / Snyk). SBOM generated per build (syft / cyclonedx-bom).\nStatic Analysis & Code Quality: Linting (ruff), formatting (black/ruff-format), type checking (mypy). SonarQube quality gate: 0 new bugs/vulnerabilities, \u22643% duplication, maintainability \u2265 A. Cyclomatic complexity \u226410, cognitive complexity \u226415.\nPre-Commit Hooks: Mandatory .pre-commit-config.yaml: ruff, ruff-format, mypy, gitleaks, pytest (coverage gate). CI also runs pre-commit run --all-files as a backstop.\nTest Environments: Dev, QA, Production with environment parity (same base images, Helm charts). Environment-specific values only via ConfigMaps/Secrets.",
-    "vlm_summary": "Details of unit testing strategy Details of dependency and vulnerability scanning Details of static analysis and code quality Details of pre-commit hooks Details of test environments",
-    "page": 11,
-    "breadcrumb": "15.1 Testing Strategy"
-  },
-  {
-    "body": "HLD Review: This document is reviewed by the Architecture Review Board (ARB) as part of the bi-weekly cadence. Approval requires sign-off from Platform Architect and Security Manager.\nPull Request Requirements: \u2022 Target dev branch; never push directly to main \u2022 Minimum: 1 peer reviewer + 1 Tech Lead approver \u2022 uv.lock changes must document dependency rationale in PR description\nException process: Waivers for quality gates require ARB approval (max 90 days). CRITICAL vulnerabilities and secret exposure are non-negotiable blockers with no waiver path.",
-    "vlm_summary": "Details of HLD review process Details of pull request requirements Details of exception process",
-    "page": 11,
-    "breadcrumb": "15.2 Review Strategy"
-  },
-  {
-    "body": "Requirements baseline: GeM_Requirement_doc Traceability mechanisms: (TO be updated) \u2022 \u2022\n\u00a9 This is the exclusive property of BGSW/BGSV. Without their consent, it may not be reproduced or given to third parties. If printed, this document is an uncontrolled copy. 14/04/2026 Internal GeM_Platform_HLD_V1.docx",
-    "vlm_summary": "Details of traceability matrix Legal and copyright information",
-    "page": 11,
-    "breadcrumb": "16 Traceability Matrix"
-  },
-  {
-    "body": "Page 14 of 14\nQST-SWE-20\nObject Orientated Design - HLD\nVersion 1\nA detailed requirement-to-design traceability matrix is maintained as a separate artifact and linked to this document.",
-    "vlm_summary": "Page number Document identifier Document title Document version Traceability matrix information",
-    "page": 11,
-    "breadcrumb": "Quality System Template"
-  },
-  {
-    "body": "Ref 1. GeM_Detailed_Requirements.docx \u2014 Requirements baseline (Requirement_document_baseline)\nRef 2. GeM platform Functional View (Docupedia, v12, Apr 2026) \u2014 Functional architecture (GeM platform Functional View - GeM - Docupedia II)\nRef 3. GeM Platform Architecture and demo outcomes (Docupedia, v56, Apr 2026) \u2014 Architecture & DevSecOps (GeM Platform Architecture and demo outcomes - GeM - Docupedia II)\nRef 4. User Interface Flow \u2013 Login to landing (Docupedia, v26, Apr 2026) \u2014 UI flow specification (User Interface Flow -Login to landing - GeM - Docupedia II)\nRef 5. GeM Platform AI Gateway \u2013 Swagger UI \u2014 API documentation (GeM Platform AI Gateway - Swagger UI)\nRef 6. Azure Front Door \u2014 https://learn.microsoft.com/en-us/azure/frontdoor/\nRef 7. MSAL.js \u2014 https://learn.microsoft.com/en-us/azure/active-directory/develop/msal-js-overview\nRef 8. Langfuse \u2014 https://langfuse.com/docs\nRef 9. GeM Code2UT \u2014 Release 1.1.2 (GeM/GeM-Releases)",
-    "vlm_summary": "Reference 1 Reference 2 Reference 3 Reference 4 Reference 5 Reference 6 Reference 7 Reference 8 Reference 9",
-    "page": 11,
-    "breadcrumb": "17 References"
-  },
-  {
-    "body": "\u00a9 This is the exclusive property of BGSW/BGSV. Without their consent, it may not be reproduced or given to third parties. If printed, this document is an uncontrolled copy.\n14/04/2026 Internal GeM_Platform_HLD_V1.docx",
-    "vlm_summary": "Copyright and distribution notice Document creation date and filename",
-    "page": 14,
-    "breadcrumb": "17 References"
+    "body": "The final result should allow a user to create a pipeline, click submit, and then receive an alert with the number of nodes/edges as well as whether the pipeline is a DAG.",
+    "vlm_summary": "Final expected outcome of the integration.",
+    "page": 2,
+    "breadcrumb": "Part 4: Backend Integration"
   }
 ]

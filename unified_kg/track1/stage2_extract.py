@@ -92,7 +92,7 @@ def run():
     print(f"Processing {len(chunks)} chunks in parallel for extraction...")
     
     # Parallel processing of chunks
-    with ThreadPoolExecutor(max_workers=8) as executor:
+    with ThreadPoolExecutor(max_workers=16) as executor:
         results = list(executor.map(lambda c: process_chunk(c, 0), chunks))
     
     req_counter = 1

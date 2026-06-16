@@ -1,0 +1,28 @@
+Mocking user input: What breaks if I change parse_pipeline? Show me functions that call it or requirements it implements.
+Translating to Cypher...
+Executing Cypher:
+[90mMATCH (f:Function {name: 'parse_pipeline'})<-[:CALLS*1..3]-(caller:Function)
+OPTIONAL MATCH (f)-[:IMPLEMENTS]->(req:Requirement)
+RETURN caller.name AS caller_function, req.req_id AS implemented_requirement
+LIMIT 10[0m
+Formatting answer...
+
+A: No matching information was found in the graph.
+Mocking user input: Which functions implement requirements with 'authentication' in their description? Limit 5.
+Translating to Cypher...
+Executing Cypher:
+[90mMATCH (f:Function)-[:IMPLEMENTS]->(r:Requirement)
+WHERE toLower(r.description) CONTAINS 'authentication'
+RETURN f.name, r.req_id, r.description
+LIMIT 5[0m
+Formatting answer...
+
+A: The following functions implement requirements with 'authentication' in their description:
+
+1. **`get_token_count`** - Implements requirement **REQ-092**: "Implement SSO authentication using MSAL.js with silent token acquisition."
+2. **`compute_lineage_id`** - Implements requirement **REQ-129**: "The system shall force re-authentication after a 30-minute idle session to prevent stale authorization states."
+3. **`compute_similarity`** - Implements requirement **REQ-129**: "The system shall force re-authentication after a 30-minute idle session to prevent stale authorization states."
+4. **`children_of_type`** - Implements requirement **REQ-129**: "The system shall force re-authentication after a 30-minute idle session to prevent stale authorization states."
+5. **`_index`** - Implements requirement **REQ-183**: "The User Service shall handle authentication and store user and knowledge base metadata in Cosmos DB."
+
+Exiting Query Agent.

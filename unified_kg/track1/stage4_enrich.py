@@ -41,17 +41,25 @@ def process_pair(record):
     return None
 
 def run():
-    # Find entity pairs in the same chunk
+    # Find UNIQUE entity pairs that share at least one chunk
+    # We aggregate the chunk bodies to provide context for the unique pair
     query = """
     MATCH (e1:Entity)<-[:MENTIONS]-(c:Chunk)-[:MENTIONS]->(e2:Entity)
     WHERE e1.id < e2.id
-    RETURN e1, e2, c.body as body
+    WITH e1, e2, collect(c.body)[0] as sample_body 
+    RETURN e1, e2, sample_body as body
     """
     pairs = driver.run_query(query)
     
-    print(f"Processing {len(pairs)} entity pairs in parallel for relation enrichment...")
+    print(f"Optimized: Found {len(pairs)} UNIQUE entity pairs for relation enrichment (Deduplicated from original chunk-based count).")
     
-    with ThreadPoolExecutor(max_workers=8) as executor:
+    if not pairs:
+        print("No entity pairs found for enrichment.")
+        return
+
+    print(f"Processing {len(pairs)} unique pairs in parallel...")
+    
+    with ThreadPoolExecutor(max_workers=16) as executor:
         results = list(executor.map(process_pair, pairs))
     
     for res in results:
@@ -59,7 +67,7 @@ def run():
             e1_id, e2_id, rel_type, confidence = res
             driver.upsert_edge(e1_id, e2_id, rel_type, {
                 "confidence": confidence,
-                "method": "llm_classification"
+                "method": "llm_classification_deduplicated"
             })
     
     print("Enrichment complete.")

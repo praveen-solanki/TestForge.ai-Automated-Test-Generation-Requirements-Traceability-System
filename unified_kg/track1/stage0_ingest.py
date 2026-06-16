@@ -61,7 +61,7 @@ def ingest_pdf(pdf_path):
                 page_tasks.append((page_num, text))
 
             # Run parallel inference (adjust max_workers based on vLLM capacity)
-            with ThreadPoolExecutor(max_workers=8) as executor:
+            with ThreadPoolExecutor(max_workers=16) as executor:
                 results = list(executor.map(lambda p: process_page(*p), page_tasks))
             
             for page_blocks in results:

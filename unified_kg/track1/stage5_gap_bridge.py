@@ -45,7 +45,7 @@ def run():
     
     print(f"Processing {len(pairs)} entity pairs for semantic inference...")
     
-    with ThreadPoolExecutor(max_workers=8) as executor:
+    with ThreadPoolExecutor(max_workers=16) as executor:
         results = list(executor.map(lambda p: process_entity_pair(*p), pairs))
     
     for res in results:

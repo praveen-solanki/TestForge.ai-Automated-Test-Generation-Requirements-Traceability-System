@@ -1,0 +1,9 @@
+--- Project Swap Test ---
+Initial (Project 1) nodes: 24
+
+Starting Project 2 (Triggering WIPE)
+Blocked by concurrency (Good!) - waiting for first to finish...
+Project 1 finished. Starting Project 2 again...
+Nodes during/after swap: 111
+
+FAILURE: Node count did not drop.
